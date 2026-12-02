@@ -1,0 +1,3628 @@
+[
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il display è spento e il tasto Avvio / Aggiungi bucato lampeggia",
+    "descrizione": [
+      "La modalità di risparmio energetico è attiva"
+    ],
+    "soluzione": [
+      "Premere un tasto qualsiasi",
+      "Il display si illumina di nuovo"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:30 / -80",
+    "descrizione": [
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è otturato",
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è piegato o schiacciato",
+      "La pompa di scarico è otturata",
+      "Il tubo flessibile di scarico dell'acqua è stato collegato troppo in alto",
+      "Il coperchio della pompa non è montato correttamente",
+      "Il dosaggio del detersivo è troppo elevato",
+      "È stata montata una prolunga non consentita al tubo flessibile di scarico dell'acqua",
+      "La copertura della pompa non è avvitata completamente"
+    ],
+    "soluzione": [
+      "Pulire il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua",
+      "Accertarsi che il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua non siano piegati o incastrati",
+      "Pulire la pompa di scarico (vedi 'Pulizia della pompa di scarico', pagina 35)",
+      "Montare il tubo flessibile di scarico dell'acqua a max. 1 metro di altezza",
+      "Montare correttamente il coperchio della pompa",
+      "Misura immediata: diluire un cucchiaio di ammorbidente in 0,5 litro d'acqua e versarlo nello scomparto di sinistra (non per indumenti outdoor, capi sportivi e piumini); al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo",
+      "Rimuovere prolunghe non consentite dal tubo flessibile di scarico dell'acqua (vedi 'Allacciamento dell'apparecchio', pagina 16)",
+      "Accertarsi che la copertura della pompa sia avvitata finché non si innesta nell'apparecchio e che l'impugnatura sia in posizione verticale"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:36 / -25 / -26",
+    "descrizione": [
+      "La pompa di scarico è otturata"
+    ],
+    "soluzione": [
+      "Pulire la pompa di scarico (vedi 'Pulizia della pompa di scarico', pagina 35)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:60 / -2B",
+    "descrizione": [
+      "Il controllo antisbilanciamento ha interrotto la centrifuga a causa di una distribuzione irregolare del bucato"
+    ],
+    "soluzione": [
+      "Distribuire nuovamente il bucato nel cestello",
+      "Nota: introdurre nel cestello il più possibile capi piccoli e grandi insieme, perché capi di diverse dimensioni si suddividono meglio durante la centrifuga"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:30 / -10 e/o simbolo rubinetto sul display",
+    "descrizione": [
+      "La pressione dell'acqua è insufficiente (nessuna rimozione possibile)",
+      "I filtri del raccordo di carico acqua sono otturati",
+      "Il rubinetto dell'acqua è chiuso",
+      "Il tubo flessibile di carico acqua è piegato o incastrato",
+      "Sistema di misurazione del livello dell'acqua difettoso (con il messaggio di errore l'apparecchio avvia un ciclo di scarico)"
+    ],
+    "soluzione": [
+      "Pulire il filtro nel raccordo di carico acqua",
+      "Aprire il rubinetto dell'acqua",
+      "Accertarsi che il tubo flessibile di carico acqua non sia piegato o incastrato",
+      "In caso di sistema di misurazione difettoso: attendere circa 5 minuti fino al termine del ciclo di scarico",
+      "Spegnere l'apparecchio per ripristinare il messaggio di errore",
+      "Riaccendere l'apparecchio",
+      "Se il messaggio di errore viene visualizzato nuovamente, contattare il servizio di assistenza clienti (vedi pagina 49)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Simbolo sul display acceso (accanto a E:30 / -10)",
+    "descrizione": [
+      "La temperatura è troppo elevata",
+      "Il livello dell'acqua è troppo elevato"
+    ],
+    "soluzione": [
+      "Attendere finché la temperatura non si è abbassata (vedi 'Annullare il programma', pagina 31)",
+      "Selezionare un programma idoneo allo scarico dell'acqua (vedi 'Programmi', pagina 25)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Simbolo sul display lampeggiante (accanto a E:30 / -10)",
+    "descrizione": [
+      "L'oblò non è chiuso",
+      "La biancheria è incastrata nell'oblò"
+    ],
+    "soluzione": [
+      "Se l'oblò non è chiuso: chiudere l'oblò e premere Avvio / Aggiungi bucato per avviare il programma",
+      "Se la biancheria è incastrata: aprire nuovamente l'oblò, rimuovere la biancheria incastrata, chiudere l'oblò e premere Avvio / Aggiungi bucato per avviare il programma"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Tutti gli altri codici errori",
+    "descrizione": [
+      "Anomalia di funzionamento"
+    ],
+    "soluzione": [
+      "Rivolgersi al servizio di assistenza clienti (vedi 'Servizio di assistenza clienti', pagina 49)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:30 / -20",
+    "descrizione": [
+      "Elettrovalvola difettosa",
+      "Il dosaggio del detersivo è troppo elevato",
+      "Aggiunta di ulteriore acqua"
+    ],
+    "soluzione": [
+      "Rivolgersi al servizio di assistenza clienti (vedi 'Servizio di assistenza clienti', pagina 49)",
+      "Al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo",
+      "Non inserire ulteriore acqua nell'apparecchio durante il funzionamento"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "L'apparecchio non funziona",
+    "descrizione": [
+      "La spina non è inserita nella rete elettrica",
+      "Il fusibile nel contatore elettrico si è attivato",
+      "Alimentazione di corrente guasta"
+    ],
+    "soluzione": [
+      "Collegare l'apparecchio alla rete elettrica",
+      "Controllare il fusibile nella scatola corrispondente",
+      "Verificare che l'illuminazione interna o altri apparecchi nel locale funzionino correttamente"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il programma non si avvia",
+    "descrizione": [
+      "Avvio / Aggiungi bucato non è stato premuto",
+      "L'oblò non è chiuso",
+      "È attivata la sicurezza bambini",
+      "Fine fra è attivata",
+      "La biancheria è incastrata nell'oblò"
+    ],
+    "soluzione": [
+      "Premere Avvio / Aggiungi bucato",
+      "Chiudere l'oblò e premere Avvio / Aggiungi bucato per avviare il programma",
+      "Disattivare la sicurezza bambini (vedi 'Disattivazione della sicurezza bambini', pagina 32)",
+      "Verificare se Fine fra è attivato (vedi 'Tasti', pagina 24)",
+      "Aprire nuovamente l'oblò, rimuovere la biancheria incastrata, chiudere l'oblò e premere Avvio / Aggiungi bucato"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Non è possibile aprire l'oblò",
+    "descrizione": [
+      "Ammollo fine lavaggio (simbolo – –– ) è attivato",
+      "La temperatura è troppo elevata",
+      "Il livello dell'acqua è troppo elevato",
+      "Interruzione di corrente"
+    ],
+    "soluzione": [
+      "Proseguire il programma selezionando Centrifuga o Scarico acqua e premendo Avvio / Aggiungi bucato (vedi 'Proseguimento del programma con ammollo fine lavaggio', pagina 31)",
+      "Attendere finché la temperatura non si è abbassata (vedi 'Annullare il programma', pagina 31)",
+      "Selezionare un programma idoneo allo scarico dell'acqua (vedi 'Programmi', pagina 25)",
+      "In caso di interruzione di corrente aprire l'oblò con lo sbloccaggio di emergenza (vedi 'Sbloccaggio di emergenza', pagina 48)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "L'acqua di lavaggio non viene scaricata",
+    "descrizione": [
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è otturato",
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è piegato o schiacciato",
+      "La pompa di scarico è otturata",
+      "Ammollo fine lavaggio (simbolo – –– ) è attivato",
+      "Il tubo flessibile di scarico dell'acqua è stato collegato troppo in alto",
+      "Il coperchio della pompa non è montato correttamente",
+      "Il dosaggio del detersivo è troppo elevato",
+      "È stata montata una prolunga non consentita al tubo flessibile di scarico dell'acqua",
+      "La copertura della pompa non è avvitata completamente"
+    ],
+    "soluzione": [
+      "Pulire il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua",
+      "Accertarsi che il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua non siano piegati o incastrati",
+      "Pulire la pompa di scarico (vedi 'Pulizia della pompa di scarico', pagina 35)",
+      "Proseguire il programma selezionando Centrifuga o Scarico acqua e premendo Avvio / Aggiungi bucato (vedi 'Proseguimento del programma con ammollo fine lavaggio', pagina 31)",
+      "Montare il tubo flessibile di scarico dell'acqua a max. 1 metro di altezza",
+      "Montare correttamente il coperchio della pompa",
+      "Misura immediata: diluire un cucchiaio di ammorbidente in 0,5 litro d'acqua e versarlo nello scomparto di sinistra (non per indumenti outdoor, capi sportivi e piumini); al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo",
+      "Rimuovere prolunghe non consentite dal tubo flessibile di scarico dell'acqua (vedi 'Allacciamento dell'apparecchio', pagina 16)",
+      "Accertarsi che la copertura della pompa sia avvitata finché non si innesta nell'apparecchio e che l'impugnatura sia in posizione verticale"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "L'acqua non scorre via. Il detersivo è rimasto nel cassetto",
+    "descrizione": [
+      "Avvio / Aggiungi bucato non è stato premuto",
+      "I filtri del raccordo di carico acqua sono otturati",
+      "Il rubinetto dell'acqua è chiuso",
+      "Il tubo flessibile di carico acqua è piegato o incastrato"
+    ],
+    "soluzione": [
+      "Premere Avvio / Aggiungi bucato",
+      "Pulire il filtro nel raccordo di carico acqua",
+      "Aprire il rubinetto dell'acqua",
+      "Accertarsi che il tubo flessibile di carico acqua non sia piegato o incastrato"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Centrifuga ripetuta",
+    "descrizione": [
+      "Il controllo antisbilanciamento compensa lo sbilanciamento mediante una ripetuta distribuzione del bucato"
+    ],
+    "soluzione": [
+      "Nessun errore, nessun trattamento necessario",
+      "Nota: introdurre il più possibile capi di abbigliamento grandi e piccoli insieme all'interno del cestello, perché capi di diverse dimensioni si suddividono meglio durante la centrifuga"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "La durata del programma varia durante il processo di lavaggio",
+    "descrizione": [
+      "L'andamento del programma viene ottimizzato elettronicamente, il che può portare alla modifica della durata del programma",
+      "Il controllo antisbilanciamento compensa lo sbilanciamento mediante una ripetuta distribuzione del bucato",
+      "Se la formazione della schiuma è eccessiva, il sistema di controllo schiuma aggiunge un risciacquo"
+    ],
+    "soluzione": [
+      "Nessun errore, nessun trattamento necessario",
+      "Nota: introdurre il più possibile capi di abbigliamento grandi e piccoli insieme all'interno del cestello, perché capi di diverse dimensioni si suddividono meglio durante la centrifuga"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nel cestello non si vede acqua",
+    "descrizione": [
+      "L'acqua è al di sotto della zona visibile"
+    ],
+    "soluzione": [
+      "Nessun errore, nessun trattamento necessario",
+      "Non inserire ulteriore acqua nell'apparecchio durante il funzionamento"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il cestello si muove a scatti dopo l'avvio del programma",
+    "descrizione": [
+      "Ciò è causato da un test del motore interno"
+    ],
+    "soluzione": [
+      "Nessun errore, nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nello scomparto potrebbe trovarsi dell'acqua residua",
+    "descrizione": [
+      "L'alloggiamento nello scomparto è otturato"
+    ],
+    "soluzione": [
+      "Pulire il cassetto del detersivo (vedi 'Pulizia del cassetto del detersivo', pagina 34)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Vibrazioni e spostamento dell'apparecchio durante la centrifuga",
+    "descrizione": [
+      "L'apparecchio non è esattamente in piano",
+      "I piedini dell'apparecchio non sono fissati",
+      "I fermi di trasporto non sono stati rimossi"
+    ],
+    "soluzione": [
+      "Livellare l'apparecchio (vedi 'Livellamento dell'apparecchio', pagina 17)",
+      "Fissare i piedini dell'apparecchio (vedi 'Livellamento dell'apparecchio', pagina 17)",
+      "Rimuovere i blocchi di trasporto (vedi 'Rimozione dei blocchi di trasporto', pagina 15)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il cestello non gira, l'acqua non viene aspirata",
+    "descrizione": [
+      "Il riconoscimento del carico è attivo"
+    ],
+    "soluzione": [
+      "Nessun errore, nessun trattamento necessario",
+      "Nota: il riconoscimento del carico può durare fino a 2 minuti"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Intensa formazione di schiuma",
+    "descrizione": [
+      "Il dosaggio del detersivo è troppo elevato"
+    ],
+    "soluzione": [
+      "Misura immediata: diluire un cucchiaio di ammorbidente in 0,5 litro d'acqua e versarlo nello scomparto di sinistra (non per indumenti outdoor, capi sportivi e piumini)",
+      "Al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Non viene raggiunta un'elevata velocità di centrifuga",
+    "descrizione": [
+      "È stata impostata una velocità di centrifuga ridotta",
+      "Il controllo antisbilanciamento si adegua in funzione dello squilibrio usando una velocità di centrifuga ridotta"
+    ],
+    "soluzione": [
+      "Per il prossimo lavaggio impostare una velocità di centrifuga più elevata",
+      "Distribuire nuovamente il bucato nel cestello",
+      "Nota: introdurre nel cestello il più possibile capi piccoli e grandi insieme, perché capi di diverse dimensioni si suddividono meglio durante la centrifuga",
+      "Avviare il programma Centrifuga"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il programma di centrifuga non si avvia",
+    "descrizione": [
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è otturato",
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è piegato o schiacciato",
+      "Il controllo antisbilanciamento ha interrotto la centrifuga a causa di una distribuzione irregolare del bucato"
+    ],
+    "soluzione": [
+      "Pulire il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua",
+      "Accertarsi che il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua non siano piegati o incastrati",
+      "Distribuire nuovamente il bucato nel cestello",
+      "Nota: introdurre nel cestello il più possibile capi piccoli e grandi insieme, perché capi di diverse dimensioni si suddividono meglio durante la centrifuga",
+      "Avviare il programma Centrifuga"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Rumore simile a uno scroscio e a un sibilo",
+    "descrizione": [
+      "L'acqua viene mandata sotto pressione nel cassetto del detersivo"
+    ],
+    "soluzione": [
+      "Nessun errore, rumore normale legato al funzionamento"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Rumore forte durante la centrifuga",
+    "descrizione": [
+      "L'apparecchio non è esattamente in piano",
+      "I piedini dell'apparecchio non sono fissati",
+      "I fermi di trasporto non sono stati rimossi"
+    ],
+    "soluzione": [
+      "Livellare l'apparecchio (vedi 'Livellamento dell'apparecchio', pagina 17)",
+      "Fissare i piedini dell'apparecchio (vedi 'Livellamento dell'apparecchio', pagina 17)",
+      "Rimuovere i blocchi di trasporto (vedi 'Rimozione dei blocchi di trasporto', pagina 15)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Rumori simili a colpi, rumori molto forti nella pompa di scarico",
+    "descrizione": [
+      "Sono presenti corpi estranei nella pompa di scarico"
+    ],
+    "soluzione": [
+      "Pulire la pompa di scarico (vedi 'Pulizia della pompa di scarico', pagina 35)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Rumore sistematico, simile a un risucchio",
+    "descrizione": [
+      "La pompa di scarico è attiva, l'acqua di lavaggio viene scaricata"
+    ],
+    "soluzione": [
+      "Nessun errore, rumore normale legato al funzionamento"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Formazione di pieghe",
+    "descrizione": [
+      "La velocità di centrifuga è troppo elevata",
+      "La quantità di carico è troppo elevata",
+      "È stato impostato un programma non adatto per il tipo di indumenti"
+    ],
+    "soluzione": [
+      "Per il prossimo lavaggio impostare una velocità di centrifuga più bassa",
+      "Per il prossimo lavaggio ridurre la quantità di carico",
+      "Selezionare i programmi idonei per il tipo di biancheria"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal manicotto gocciola detersivo o ammorbidente e si raccoglie sull'oblò o nella piega dell'anello di tenuta",
+    "descrizione": [
+      "Eccesso di detersivo/ammorbidente nel cassetto del detersivo"
+    ],
+    "soluzione": [
+      "Al momento del dosaggio del detersivo liquido e dell'ammorbidente prestare attenzione al contrassegno del livello presente nel cassetto del detersivo e non superarlo"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il risultato di centrifuga è insoddisfacente. La biancheria è troppo bagnata/troppo umida",
+    "descrizione": [
+      "È stata impostata una velocità di centrifuga ridotta",
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è otturato",
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è piegato o schiacciato",
+      "Il controllo antisbilanciamento ha interrotto la centrifuga a causa di una distribuzione irregolare del bucato",
+      "Il controllo antisbilanciamento si adegua in funzione dello squilibrio usando una velocità di centrifuga ridotta"
+    ],
+    "soluzione": [
+      "Per il prossimo lavaggio impostare una velocità di centrifuga più elevata",
+      "Pulire il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua",
+      "Accertarsi che il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua non siano piegati o incastrati",
+      "Distribuire nuovamente il bucato nel cestello",
+      "Nota: introdurre nel cestello il più possibile capi piccoli e grandi insieme, perché capi di diverse dimensioni si suddividono meglio durante la centrifuga",
+      "Avviare il programma Centrifuga"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Residui di detersivo sul bucato umido",
+    "descrizione": [
+      "Il detersivo può contenere residui non solubili in acqua che si depositano sulla biancheria"
+    ],
+    "soluzione": [
+      "Avviare il programma Risciacquo"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Residui di detersivo sul bucato asciutto",
+    "descrizione": [
+      "Il detersivo può contenere residui non solubili in acqua che si depositano sulla biancheria"
+    ],
+    "soluzione": [
+      "Spazzolare il bucato dopo il lavaggio e l'asciugatura"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal tubo flessibile di carico dell'acqua fuoriesce dell'acqua",
+    "descrizione": [
+      "Il tubo flessibile di carico dell'acqua non è correttamente/saldamente allacciato"
+    ],
+    "soluzione": [
+      "Allacciare correttamente il tubo flessibile di carico dell'acqua (vedi 'Allacciamento del raccordo di carico dell'acqua', pagina 16)",
+      "Serrare le viti"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal tubo flessibile di scarico dell'acqua fuoriesce dell'acqua",
+    "descrizione": [
+      "Il tubo flessibile di scarico dell'acqua è danneggiato",
+      "Il tubo flessibile di scarico dell'acqua non è correttamente allacciato"
+    ],
+    "soluzione": [
+      "Sostituire il tubo flessibile di scarico dell'acqua danneggiato",
+      "Allacciare correttamente il tubo flessibile di scarico dell'acqua (vedi 'Tipi di allacciamento del raccordo di scarico dell'acqua', pagina 16)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nell'apparecchio si sono formati odori sgradevoli",
+    "descrizione": [
+      "L'umidità e i residui di detersivo possono favorire la formazione di batteri"
+    ],
+    "soluzione": [
+      "Pulire il cestello (vedi 'Pulizia del cestello', pagina 34)",
+      "Quando non si utilizza l'apparecchio, lasciare l'oblò e il cassetto detersivo aperti, affinché i residui di umidità possano evaporare"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il display è spento e Avvio / Agg. bucato lampeggia",
+    "descrizione": [
+      "La modalità di risparmio energetico è attiva"
+    ],
+    "soluzione": [
+      "Premere Avvio / Agg. bucato"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:36 -10 / E:30 -80 / E:18",
+    "descrizione": [
+      "Il tubo flessibile di scarico dell'acqua è allacciato troppo in alto, è piegato, schiacciato o allungato in modo non consentito",
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è otturato",
+      "La pompa di scarico è otturata o il coperchio della pompa non è installato correttamente",
+      "Il dosaggio del detersivo è troppo elevato",
+      "Ammollo fine lavaggio (simbolo – – –) è attivato"
+    ],
+    "soluzione": [
+      "Verificare l'installazione del tubo flessibile di scarico dell'acqua (pagina 13)",
+      "Pulire il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua",
+      "Controllare che l'unità della pompa sia installata correttamente (pagina 31)",
+      "Pulire la pompa di scarico (pagina 31)",
+      "Al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo",
+      "Avviare il programma Centrifuga o un programma idoneo allo scarico dell'acqua (pagina 20)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:36 -25 -26",
+    "descrizione": [
+      "La pompa di scarico è otturata"
+    ],
+    "soluzione": [
+      "Pulire la pompa di scarico (pagina 31)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:60 -2B / E:32 / H:32",
+    "descrizione": [
+      "L'apparecchio ha interrotto la centrifuga a causa di uno sbilanciamento irregolare nella distribuzione del bucato"
+    ],
+    "soluzione": [
+      "Distribuire nuovamente il bucato nel cestello"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:30 -10",
+    "descrizione": [
+      "Il rubinetto dell'acqua è chiuso",
+      "Il tubo flessibile di carico acqua è piegato o incastrato",
+      "I filtri del raccordo di carico acqua sono otturati",
+      "La pressione dell'acqua è insufficiente",
+      "Il sistema di misurazione del livello dell'acqua è difettoso"
+    ],
+    "soluzione": [
+      "Aprire il rubinetto dell'acqua",
+      "Verificare l'installazione del tubo flessibile di carico dell'acqua (pagina 13)",
+      "Pulire i filtri nel raccordo di carico",
+      "Controllare che il rubinetto abbia una pressione d'acqua sufficiente",
+      "In caso di sistema di misurazione difettoso: con il messaggio di errore l'apparecchio avvia un ciclo di scarico",
+      "Attendere circa 5 minuti fino al termine del ciclo di scarico",
+      "Riavviare l'apparecchio (se necessario il ciclo di scarico si riavvia)",
+      "Se l'anomalia continua a verificarsi contattare il servizio di assistenza clienti (pagina 41)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:30 -20",
+    "descrizione": [
+      "Anomalia di funzionamento critica",
+      "Il dosaggio del detersivo è troppo elevato",
+      "È stata aggiunta ulteriore acqua"
+    ],
+    "soluzione": [
+      "Chiudere il rubinetto dell'acqua",
+      "Con il messaggio di errore l'apparecchio avvia un ciclo di scarico",
+      "Attendere circa 5 minuti fino al termine del ciclo di scarico",
+      "Riavviare l'apparecchio (se necessario il ciclo di scarico si riavvia)",
+      "Se l'anomalia continua a verificarsi contattare il servizio di assistenza clienti (pagina 41)",
+      "Al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo",
+      "Non inserire ulteriore acqua nell'apparecchio durante il funzionamento"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Tutti gli altri codici errori",
+    "descrizione": [
+      "Anomalia di funzionamento"
+    ],
+    "soluzione": [
+      "Riavviare l'apparecchio",
+      "Se l'anomalia si verifica nuovamente staccare l'apparecchio dalla corrente per almeno 30 secondi (togliere la spina del cavo di alimentazione o disattivare il fusibile nella scatola dei fusibili)",
+      "Se l'anomalia continua a verificarsi contattare il servizio di assistenza clienti (pagina 41) comunicando il messaggio d'errore esatto e, se possibile, documentando l'anomalia con foto e video"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Simbolo sul display lampeggiante e programma in pausa",
+    "descrizione": [
+      "L'apparecchio ha rilevato oscillazioni nell'alimentazione"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario",
+      "Quando l'alimentazione di tensione si è stabilizzata il simbolo si illumina e il programma prosegue normalmente"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Intensa formazione di schiuma",
+    "descrizione": [
+      "Il dosaggio del detersivo è troppo elevato"
+    ],
+    "soluzione": [
+      "Diluire un cucchiaio di ammorbidente in 0,5 l d'acqua e versare nello scomparto II (non per indumenti outdoor, capi sportivi e piumini)",
+      "Al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Simbolo sul display lampeggiante (oblò/cestello)",
+    "descrizione": [
+      "L'oblò non è completamente chiuso",
+      "Pulizia del cestello necessaria"
+    ],
+    "soluzione": [
+      "Accertarsi che non vi siano capi di abbigliamento impigliati nell'oblò",
+      "Chiudere l'oblò",
+      "Pulire il cestello (pagina 30)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il programma non si avvia",
+    "descrizione": [
+      "È attivata la sicurezza bambini",
+      "Fine fra è attivata"
+    ],
+    "soluzione": [
+      "Disattivare la sicurezza bambini (pagina 29)",
+      "Verificare che Fine fra sia attivato (pagina 19)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il programma è in pausa o è interrotto, ma non è possibile aprire l'oblò",
+    "descrizione": [
+      "La temperatura è troppo elevata",
+      "Il livello dell'acqua è troppo elevato"
+    ],
+    "soluzione": [
+      "Avviare il programma Risciacquo oppure attendere che la temperatura si sia abbassata",
+      "Avviare il programma Centrifuga o un programma idoneo allo scarico dell'acqua (pagina 20)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Non è possibile aprire l'oblò in caso di interruzione dell'alimentazione elettrica",
+    "descrizione": [
+      "L'oblò è bloccato"
+    ],
+    "soluzione": [
+      "Aprire l'oblò con lo sbloccaggio di emergenza (pagina 40)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il cestello si muove a scatti dopo l'avvio del programma",
+    "descrizione": [
+      "Nessun guasto: si è avviato il test interno del motore"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il cestello non gira, l'acqua non viene aspirata",
+    "descrizione": [
+      "Nessun guasto: il riconoscimento del carico è attivo per max. 2 minuti"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nel cestello non si vede acqua",
+    "descrizione": [
+      "Nessun guasto: l'acqua è al di sotto della zona visibile"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Centrifuga ripetuta",
+    "descrizione": [
+      "Nessun guasto: l'apparecchio compensa lo sbilanciamento mediante una ripetuta distribuzione del bucato"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Vibrazioni, spostamento e forte rumore dell'apparecchio durante la centrifuga",
+    "descrizione": [
+      "L'apparecchio non è esattamente in piano",
+      "I piedini dell'apparecchio non sono fissati",
+      "I fermi di trasporto non sono stati rimossi"
+    ],
+    "soluzione": [
+      "Allineare l'apparecchio (pagina 14)",
+      "Fissare i piedini dell'apparecchio (pagina 14)",
+      "Rimuovere i blocchi di trasporto"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Non viene raggiunta un'elevata velocità di centrifuga",
+    "descrizione": [
+      "L'apparecchio adegua lo squilibrio usando una velocità di centrifuga ridotta"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "La durata del programma varia durante il processo di lavaggio",
+    "descrizione": [
+      "Nessun guasto: l'esecuzione del programma viene ottimizzata elettronicamente, viene attivato un altro ciclo di risciacquo a causa dell'intensa formazione di schiuma o lo squilibrio viene adeguato"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Sibili, fischi o risucchi",
+    "descrizione": [
+      "Nessun guasto: l'acqua viene risciacquata o l'acqua di lavaggio viene scaricata"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Rumori simili a colpi, rumori molto forti nella pompa di scarico",
+    "descrizione": [
+      "Sono presenti corpi estranei nella pompa di scarico"
+    ],
+    "soluzione": [
+      "Pulire la pompa di scarico (pagina 31)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Residui di detersivo sul bucato",
+    "descrizione": [
+      "Il detersivo può contenere residui non solubili in acqua che si depositano sulla biancheria"
+    ],
+    "soluzione": [
+      "Avviare il programma Risciacquo o spazzolare il bucato dopo l'asciugatura"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Al termine del programma Iron Assist si sono formate macchie di umidità sui capi",
+    "descrizione": [
+      "Gocce d'acqua dal cestello o dall'oblò hanno inumidito gli indumenti: le gocce provengono dal vapore condensato o dall'umidità residua del programma di lavaggio precedente"
+    ],
+    "soluzione": [
+      "Stirare i capi o stenderli ad asciugare"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dopo la centrifuga il bucato è troppo bagnato",
+    "descrizione": [
+      "È stata impostata una velocità di centrifuga ridotta",
+      "L'apparecchio adegua lo squilibrio usando una velocità di centrifuga ridotta"
+    ],
+    "soluzione": [
+      "Avviare il programma Centrifuga",
+      "Per il prossimo lavaggio impostare una velocità di centrifuga più elevata",
+      "Distribuire nuovamente il bucato nel cestello",
+      "Avviare il programma Centrifuga"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Formazione di pieghe",
+    "descrizione": [
+      "Il programma selezionato non è adatto per il tipo di biancheria",
+      "È stata impostata una velocità di centrifuga elevata",
+      "Il carico non è adeguato"
+    ],
+    "soluzione": [
+      "Impostare un programma adeguato (pagina 20)",
+      "Per il prossimo lavaggio impostare una velocità di centrifuga più bassa",
+      "Osservare il carico massimo del programma (pagina 20)",
+      "Preparare il bucato (pagina 25)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal tubo flessibile di carico dell'acqua fuoriesce dell'acqua",
+    "descrizione": [
+      "Il tubo flessibile di carico dell'acqua non è allacciato correttamente o è danneggiato"
+    ],
+    "soluzione": [
+      "Verificare l'installazione del tubo flessibile di carico dell'acqua (pagina 11)",
+      "In caso di danneggiamenti sostituire il tubo flessibile di carico dell'acqua"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal tubo flessibile di scarico dell'acqua fuoriesce dell'acqua",
+    "descrizione": [
+      "Il tubo flessibile di scarico dell'acqua non è allacciato correttamente o è danneggiato"
+    ],
+    "soluzione": [
+      "Verificare l'installazione del tubo flessibile di scarico dell'acqua (pagina 11)",
+      "In caso di danneggiamenti sostituire il tubo flessibile di scarico dell'acqua"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Si riscontra la fuoriuscita di acqua sotto l'oblò",
+    "descrizione": [
+      "La sporcizia sull'oblò oppure sul manicotto causa perdite"
+    ],
+    "soluzione": [
+      "Pulire l'oblò o il manicotto"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal manicotto gocciola detersivo o ammorbidente e si raccoglie sull'oblò o nella piega dell'anello di tenuta",
+    "descrizione": [
+      "Nel cassetto del detersivo è presente una quantità eccessiva di detersivo o ammorbidente"
+    ],
+    "soluzione": [
+      "Al momento del dosaggio prestare attenzione al contrassegno del livello presente nel cassetto del detersivo (pagina 27)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nello scomparto potrebbe trovarsi dell'acqua residua",
+    "descrizione": [
+      "L'alloggiamento nello scomparto è otturato"
+    ],
+    "soluzione": [
+      "Pulire il cassetto del detersivo (pagina 30)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "L'ammorbidente rimane nel cassetto del detersivo",
+    "descrizione": [
+      "Non è previsto l'uso dell'ammorbidente per il programma selezionato"
+    ],
+    "soluzione": [
+      "Verificare che sia previsto l'uso dell'ammorbidente per il programma selezionato (pagina 20)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nell'apparecchio si sono formati odori sgradevoli",
+    "descrizione": [
+      "L'umidità e i residui di detersivo possono favorire la formazione di batteri"
+    ],
+    "soluzione": [
+      "Pulire il cestello (pagina 30)",
+      "Quando non si utilizza l'apparecchio lasciare l'oblò e il cassetto detersivo aperti, affinché i residui di umidità possano evaporare"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il display è spento e Start/Reload lampeggia",
+    "descrizione": [
+      "La modalità di risparmio energetico è attiva"
+    ],
+    "soluzione": [
+      "Premere Start/Reload"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:36 -10 / E:30 -80 / E:18",
+    "descrizione": [
+      "Il tubo flessibile di scarico dell'acqua è allacciato troppo in alto, è piegato, schiacciato o allungato in modo non consentito",
+      "Il tubo rigido di scarico o il tubo flessibile di scarico dell'acqua è otturato",
+      "La pompa di scarico è otturata o il coperchio della pompa non è installato correttamente",
+      "Il dosaggio del detersivo è troppo elevato",
+      "Il simbolo – – – – (ammollo fine lavaggio) è attivato"
+    ],
+    "soluzione": [
+      "Verificare l'installazione del tubo flessibile di scarico dell'acqua (pagina 21)",
+      "Pulire il tubo rigido di scarico e il tubo flessibile di scarico dell'acqua",
+      "Controllare che l'unità della pompa sia installata correttamente (pagina 40)",
+      "Pulire la pompa di scarico (pagina 40)",
+      "Al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo",
+      "Avviare il programma Spin o un programma idoneo allo scarico dell'acqua (pagina 30)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:36 -25 -26",
+    "descrizione": [
+      "La pompa di scarico è otturata"
+    ],
+    "soluzione": [
+      "Pulire la pompa di scarico (pagina 40)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:30 -10",
+    "descrizione": [
+      "Il rubinetto dell'acqua è chiuso",
+      "Il tubo flessibile di carico acqua è piegato o incastrato",
+      "Il filtro nel raccordo di carico è otturato",
+      "La pressione dell'acqua è insufficiente",
+      "Il sistema di misurazione del livello dell'acqua è difettoso"
+    ],
+    "soluzione": [
+      "Aprire il rubinetto dell'acqua",
+      "Verificare l'installazione del tubo flessibile di carico dell'acqua (pagina 21)",
+      "Pulire il filtro nel raccordo di carico",
+      "Controllare che il rubinetto abbia una pressione d'acqua sufficiente",
+      "In caso di sistema di misurazione difettoso: con il messaggio di errore l'apparecchio avvia un ciclo di scarico",
+      "Attendere circa 5 minuti fino al termine del ciclo di scarico",
+      "Riavviare l'apparecchio (se necessario il ciclo di scarico si riavvia)",
+      "Se l'anomalia continua a verificarsi contattare il servizio di assistenza clienti (pagina 50)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:35 -10 / E:23",
+    "descrizione": [
+      "L'apparecchio non è ermetico"
+    ],
+    "soluzione": [
+      "Chiudere il rubinetto dell'acqua",
+      "Rivolgersi al servizio di assistenza clienti (pagina 50)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "E:30 -20",
+    "descrizione": [
+      "Anomalia di funzionamento critica",
+      "Il dosaggio del detersivo è troppo elevato",
+      "È stata aggiunta ulteriore acqua"
+    ],
+    "soluzione": [
+      "Chiudere il rubinetto dell'acqua",
+      "Con il messaggio di errore l'apparecchio avvia un ciclo di scarico",
+      "Attendere circa 5 minuti fino al termine del ciclo di scarico",
+      "Riavviare l'apparecchio (se necessario il ciclo di scarico si riavvia)",
+      "Se l'anomalia continua a verificarsi contattare il servizio di assistenza clienti (pagina 50)",
+      "Al lavaggio seguente con lo stesso carico ridurre la quantità di detersivo",
+      "Non inserire ulteriore acqua nell'apparecchio durante il funzionamento"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Tutti gli altri codici errori",
+    "descrizione": [
+      "Anomalia di funzionamento"
+    ],
+    "soluzione": [
+      "Riavviare l'apparecchio",
+      "Se l'anomalia si verifica nuovamente staccare l'apparecchio dalla corrente per almeno 30 secondi (togliere la spina del cavo di alimentazione o disattivare il fusibile nella scatola dei fusibili)",
+      "Se l'anomalia continua a verificarsi contattare il servizio di assistenza clienti (pagina 50) comunicando il messaggio d'errore esatto e, se possibile, documentando l'anomalia con foto e video"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Simbolo sul display lampeggiante (oblò)",
+    "descrizione": [
+      "L'oblò non è completamente chiuso"
+    ],
+    "soluzione": [
+      "Accertarsi che non vi siano capi di abbigliamento impigliati nell'oblò",
+      "Chiudere l'oblò"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il programma non si avvia",
+    "descrizione": [
+      "È attivata la sicurezza bambini",
+      "Finished in è attivato"
+    ],
+    "soluzione": [
+      "Disattivare la sicurezza bambini (pagina 37)",
+      "Verificare che Finished in sia attivato (pagina 29)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Mentre il programma è in corso sul display non viene visualizzato lo stato del programma",
+    "descrizione": [
+      "Nessun guasto: nessun programma, di conseguenza non è prevista la visualizzazione dello stato del programma"
+    ],
+    "soluzione": [
+      "Nessun trattamento necessario"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Il programma è in pausa o è interrotto, ma non è possibile aprire l'oblò",
+    "descrizione": [
+      "La temperatura è troppo elevata",
+      "Il livello dell'acqua è troppo elevato"
+    ],
+    "soluzione": [
+      "Avviare il programma Rinse oppure attendere che la temperatura si sia abbassata",
+      "Avviare il programma Spin o un programma idoneo allo scarico dell'acqua (pagina 30)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Non è possibile aprire l'oblò in caso di interruzione dell'alimentazione elettrica",
+    "descrizione": [
+      "L'oblò è bloccato"
+    ],
+    "soluzione": [
+      "Aprire l'oblò con lo sbloccaggio di emergenza (pagina 49)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Vibrazioni, spostamento e forte rumore dell'apparecchio durante la centrifuga",
+    "descrizione": [
+      "L'apparecchio non è esattamente in piano",
+      "I piedini dell'apparecchio non sono fissati",
+      "I fermi di trasporto non sono stati rimossi"
+    ],
+    "soluzione": [
+      "Allineare l'apparecchio",
+      "Fissare i piedini dell'apparecchio",
+      "Rimuovere i blocchi di trasporto (pagina 14)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Rumori simili a colpi, rumori molto forti nella pompa di scarico",
+    "descrizione": [
+      "Sono presenti corpi estranei nella pompa di scarico"
+    ],
+    "soluzione": [
+      "Pulire la pompa di scarico (pagina 40)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Residui di detersivo sul bucato",
+    "descrizione": [
+      "Il detersivo può contenere residui non solubili in acqua che si depositano sulla biancheria"
+    ],
+    "soluzione": [
+      "Avviare il programma Rinse o spazzolare il bucato dopo l'asciugatura"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dopo la centrifuga il bucato è troppo bagnato",
+    "descrizione": [
+      "È stata impostata una velocità di centrifuga ridotta",
+      "L'apparecchio adegua lo squilibrio usando una velocità di centrifuga ridotta"
+    ],
+    "soluzione": [
+      "Avviare il programma Spin",
+      "Per il prossimo lavaggio impostare una velocità di centrifuga più elevata",
+      "Distribuire nuovamente il bucato nel cestello",
+      "Avviare il programma Spin"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Formazione di pieghe",
+    "descrizione": [
+      "Il programma selezionato non è adatto per il tipo di biancheria",
+      "È stata impostata una velocità di centrifuga elevata",
+      "Il carico non è adeguato"
+    ],
+    "soluzione": [
+      "Impostare un programma adeguato (pagina 30)",
+      "Per il prossimo lavaggio impostare una velocità di centrifuga più bassa",
+      "Osservare il carico massimo del programma (pagina 30)",
+      "Preparare il bucato (pagina 33)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal tubo flessibile di carico dell'acqua fuoriesce dell'acqua",
+    "descrizione": [
+      "Il tubo flessibile di carico dell'acqua non è allacciato correttamente o è danneggiato"
+    ],
+    "soluzione": [
+      "Verificare l'installazione del tubo flessibile di carico dell'acqua (pagina 12)",
+      "In caso di danneggiamenti rivolgersi al servizio di assistenza clienti (pagina 50)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal tubo flessibile di scarico dell'acqua fuoriesce dell'acqua",
+    "descrizione": [
+      "Il tubo flessibile di scarico dell'acqua non è allacciato correttamente o è danneggiato"
+    ],
+    "soluzione": [
+      "Verificare l'installazione del tubo flessibile di scarico dell'acqua (pagina 12)",
+      "In caso di danneggiamenti sostituire il tubo flessibile di scarico dell'acqua"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Dal manicotto gocciola detersivo o ammorbidente e si raccoglie sull'oblò o nella piega dell'anello di tenuta",
+    "descrizione": [
+      "Nel cassetto del detersivo è presente una quantità eccessiva di detersivo o ammorbidente"
+    ],
+    "soluzione": [
+      "Al momento del dosaggio prestare attenzione al contrassegno del livello presente nel cassetto del detersivo (pagina 36)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nello scomparto potrebbe trovarsi dell'acqua residua",
+    "descrizione": [
+      "L'alloggiamento nello scomparto è otturato"
+    ],
+    "soluzione": [
+      "Pulire il cassetto del detersivo (pagina 39)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "L'ammorbidente rimane nel cassetto del detersivo",
+    "descrizione": [
+      "Non è previsto l'uso dell'ammorbidente per il programma selezionato"
+    ],
+    "soluzione": [
+      "Verificare che sia previsto l'uso dell'ammorbidente per il programma selezionato (pagina 30)"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Bosch",
+    "errore": "Nell'apparecchio si sono formati odori sgradevoli",
+    "descrizione": [
+      "L'umidità e i residui di detersivo possono favorire la formazione di batteri"
+    ],
+    "soluzione": [
+      "Pulire il cestello (pagina 38)",
+      "Quando non si utilizza l'apparecchio lasciare l'oblò e il cassetto detersivo aperti, affinché i residui di umidità possano evaporare"
+    ],
+    "numero_assistenza": "02 412 678 100"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "IE\\1E (ERRORE DI MANDATA)",
+    "descrizione": [
+      "L'alimentazione d'acqua non è adeguata in quella posizione: l'acqua non entra o entra lentamente nell'elettrodomestico",
+      "Il rubinetto dell'alimentazione d'acqua non è completamente aperto",
+      "I tubi di mandata dell'acqua sono piegati",
+      "I filtri dei tubi di mandata sono intasati"
+    ],
+    "soluzione": [
+      "Provare un altro rubinetto",
+      "Aprire il rubinetto completamente",
+      "Stringere il tubo o reinstallare il tubo di mandata dell'acqua",
+      "Chiudere i rubinetti e rimuovere i collegamenti dei tubi flessibili alla lavatrice, quindi controllare e pulire il filtro della valvola di ingresso"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "UE (ERRORE DI BILANCIAMENTO)",
+    "descrizione": [
+      "L'elettrodomestico ha un sistema che individua e corregge lo sbilanciamento",
+      "Il carico è troppo piccolo: il sistema potrebbe fermare la centrifuga o interrompere completamente il ciclo di centrifuga se vengono caricati singoli capi pesanti (es. tappetino da bagno, accappatoio)"
+    ],
+    "soluzione": [
+      "Se i vestiti sono troppo umidi alla fine del ciclo risistemare il carico per consentire una centrifuga adeguata, chiudere lo sportello e premere il tasto Avvio/Pausa (potrebbe volerci un po' di tempo prima che inizi la centrifuga; lo sportello deve essere chiuso prima che inizi la centrifuga)",
+      "Aggiungere 1 o 2 capi simili o più piccoli per aiutare a bilanciare il carico, chiudere lo sportello e premere il tasto Avvio/Pausa"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "OE (ERRORE DI USCITA DELL'ACQUA)",
+    "descrizione": [
+      "Il tubo di scarico è piegato o intasato: l'acqua dell'elettrodomestico non viene scaricata o viene scaricata lentamente",
+      "Il filtro di scarico è intasato"
+    ],
+    "soluzione": [
+      "Pulire e raddrizzare il tubo di scarico",
+      "Verificare e pulire il filtro di scarico"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "dE / dE1 / dE2 / dE4 (ERRORE SPORTELLO)",
+    "descrizione": [
+      "Malfunzionamenti del sensore dello sportello"
+    ],
+    "soluzione": [
+      "Chiamare il centro assistenza LG (per il numero di telefono vedere il certificato di garanzia)"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "tE (ERRORE DI CONTROLLO)",
+    "descrizione": [
+      "Si tratta di un errore di controllo"
+    ],
+    "soluzione": [
+      "Scollegare la spina elettrica",
+      "Chiamare l'assistenza"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "LE (ERRORE BLOCCO MOTORE)",
+    "descrizione": [
+      "Sovraccarico del motore"
+    ],
+    "soluzione": [
+      "Attendere 30 minuti fino a quando il motore non si è raffreddato",
+      "Riavviare il ciclo"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "FE (ERRORE DI TRABOCCAMENTO)",
+    "descrizione": [
+      "Caricamento d'acqua eccessivo dovuto a una possibile valvola dell'acqua difettosa"
+    ],
+    "soluzione": [
+      "Chiudere il rubinetto dell'acqua",
+      "Scollegare la spina di alimentazione",
+      "Chiamare l'assistenza"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "PE (ERRORE DEL SENSORE DI PRESSIONE)",
+    "descrizione": [
+      "Malfunzionamenti del sensore di livello dell'acqua"
+    ],
+    "soluzione": [
+      "Chiudere il rubinetto dell'acqua",
+      "Scollegare la spina di alimentazione",
+      "Chiamare l'assistenza"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "vs (ERRORE DEL SENSORE DELLE VIBRAZIONI)",
+    "descrizione": [
+      "Malfunzionamenti del sensore delle vibrazioni"
+    ],
+    "soluzione": [
+      "Chiamare l'assistenza"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "FF (ERRORE DI CONGELAMENTO)",
+    "descrizione": [
+      "La pompa del tubo di mandata o di scarico è congelata"
+    ],
+    "soluzione": [
+      "Inserire acqua calda nel cestello per scongelare il tubo di scarico e la pompa di scarico",
+      "Coprire il tubo di mandata con un asciugamano umido e caldo"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "AE (PERDITE D'ACQUA)",
+    "descrizione": [
+      "Perdite d'acqua"
+    ],
+    "soluzione": [
+      "Chiamare l'assistenza"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "PF (ERRORE DI ALIMENTAZIONE)",
+    "descrizione": [
+      "Un errore di alimentazione o un servizio elettrico inadeguato possono essersi verificati durante il funzionamento"
+    ],
+    "soluzione": [
+      "Premere il tasto Avvio/Pausa per riavviare il ciclo"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Crepitii e rumori metallici",
+    "descrizione": [
+      "Possibile presenza di oggetti (ad es. chiavi, monete o spilli) nel cestello"
+    ],
+    "soluzione": [
+      "Fermare l'elettrodomestico e verificare la presenza di oggetti nel cestello",
+      "Se il rumore continua dopo il riavvio chiamare l'assistenza"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Rumore sordo",
+    "descrizione": [
+      "I vestiti pesanti potrebbero produrre un rumore sordo, che in genere è normale",
+      "I vestiti potrebbero essere sbilanciati"
+    ],
+    "soluzione": [
+      "Se il suono persiste è probabile che l'elettrodomestico sia sbilanciato: arrestare e ridistribuire i vestiti",
+      "Interrompere il programma e ridistribuire i vestiti dopo che lo sportello si sblocca"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Rumore vibrante",
+    "descrizione": [
+      "I materiali di imballaggio non sono stati rimossi",
+      "I vestiti potrebbero essere distribuiti nel cestello in modo non equo",
+      "Non tutti i piedini di livellamento sono poggiati ben saldi e uniformi sul pavimento",
+      "Il pavimento non è abbastanza rigido"
+    ],
+    "soluzione": [
+      "Rimuovere i materiali di imballaggio",
+      "Interrompere il programma e ridistribuire i vestiti dopo che lo sportello si sblocca",
+      "Vedere le istruzioni 'Livellamento dell'elettrodomestico' per sistemare il livellamento",
+      "Verificare che il pavimento sia solido e non flessibile (vedere i Requisiti del luogo di installazione per scegliere la posizione adeguata)"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Ci sono perdite d'acqua",
+    "descrizione": [
+      "I tubi di scarico domestici sono intasati",
+      "Le perdite sono dovute a installazione non corretta o intasamento del tubo di scarico",
+      "Il tappo del filtro della pompa di scarico non è montato correttamente"
+    ],
+    "soluzione": [
+      "Sturare i tubi di scarico; se necessario rivolgersi a un idraulico",
+      "Pulire e raddrizzare il tubo di scarico e verificare e pulire regolarmente il filtro di scarico",
+      "Rimontare il filtro della pompa di scarico"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "L'elettrodomestico non funziona",
+    "descrizione": [
+      "Il pannello di controllo si è spento a causa di inattività",
+      "L'elettrodomestico è scollegato",
+      "L'alimentazione idrica è chiusa",
+      "I controlli non sono impostati correttamente",
+      "Lo sportello è aperto",
+      "Il salvavita/fusibile è scattato/fuso",
+      "Il controllo deve essere azzerato",
+      "Il tasto Avvio/Pausa non è stato premuto dopo che è stato impostato un programma",
+      "Pressione dell'acqua estremamente bassa",
+      "L'elettrodomestico sta riscaldando l'acqua o creando vapore"
+    ],
+    "soluzione": [
+      "Ciò rientra nel normale funzionamento: premere il tasto Accensione per accendere l'elettrodomestico",
+      "Assicurarsi che il cavo sia collegato saldamente a una presa funzionante",
+      "Aprire completamente il rubinetto di mandata dell'acqua",
+      "Assicurarsi che il programma sia impostato correttamente, chiudere lo sportello e premere il tasto Avvio/Pausa",
+      "Chiudere lo sportello e assicurarsi che non vi sia niente impigliato sotto lo sportello che gli impedisca di chiudersi completamente",
+      "Verificare i salvavita/fusibili, sostituire i fusibili o ripristinare il salvavita (l'elettrodomestico dovrebbe trovarsi su un circuito derivato apposito e riprenderà il programma dove si è fermato una volta ripristinata la corrente)",
+      "Premere il tasto Accensione, poi selezionare nuovamente il programma desiderato e premere il tasto Avvio/Pausa",
+      "Premere il tasto Accensione, poi selezionare nuovamente il programma desiderato e premere il tasto Avvio/Pausa (l'elettrodomestico si spegne se Avvio/Pausa non viene premuto per un certo tempo)",
+      "Verificare un altro rubinetto della casa per assicurarsi che la pressione dell'acqua domestica sia adeguata",
+      "Il cestello potrebbe smettere di funzionare temporaneamente durante certi cicli mentre l'acqua viene riscaldata in sicurezza a una determinata temperatura"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "L'elettrodomestico si ferma per pochi minuti e poi si riavvia",
+    "descrizione": [
+      "Un dispositivo di protezione del motore è stato attivato per evitare il surriscaldamento del motore"
+    ],
+    "soluzione": [
+      "Questo è normale: l'elettrodomestico si ferma per pochi minuti e poi si avvia di nuovo"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "I tasti potrebbero non funzionare correttamente",
+    "descrizione": [
+      "L'opzione Sicurezza bambini è attivata"
+    ],
+    "soluzione": [
+      "Disattivare l'opzione Sicurezza bambini se necessario"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Lo sportello non si apre",
+    "descrizione": [
+      "Per motivi di sicurezza non è possibile aprire lo sportello quando l'elettrodomestico si avvia"
+    ],
+    "soluzione": [
+      "Questo è normale: è possibile aprire lo sportello quando l'icona di blocco sportello si spegne"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "L'elettrodomestico non si sta riempiendo adeguatamente",
+    "descrizione": [
+      "Filtro di mandata intasato",
+      "I tubi di mandata potrebbero essere piegati",
+      "Mandata acqua insufficiente",
+      "I tubi di mandata calda e fredda sono invertiti"
+    ],
+    "soluzione": [
+      "Assicurarsi che i filtri di mandata sulle valvole di riempimento non siano intasati",
+      "Verificare che i tubi di mandata non siano piegati o intasati",
+      "Assicurarsi che i rubinetti dell'acqua calda e fredda siano aperti completamente",
+      "Verificare le connessioni del tubo di mandata"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "L'elettrodomestico non scarica l'acqua",
+    "descrizione": [
+      "Tubo di scarico piegato",
+      "Lo scarico si trova a più di 1 m dal pavimento"
+    ],
+    "soluzione": [
+      "Assicurarsi che il tubo di scarico non sia piegato",
+      "Assicurarsi che il tubo di scarico non si trovi a più di 1 m dal fondo dell'elettrodomestico"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Il detersivo viene erogato in modo incompleto o non viene erogato affatto",
+    "descrizione": [
+      "Si utilizza troppo detersivo",
+      "Il filtro della pompa di scarico potrebbe essere bloccato"
+    ],
+    "soluzione": [
+      "Attenersi alle istruzioni del produttore del detersivo",
+      "Pulire il filtro di scarico"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "La durata del ciclo è più lunga del solito",
+    "descrizione": [
+      "Il carico è troppo piccolo",
+      "Capi pesanti sono mischiati con capi più leggeri",
+      "Il carico è squilibrato"
+    ],
+    "soluzione": [
+      "Aggiungere più capi per consentire all'elettrodomestico di bilanciare i carichi",
+      "Lavare sempre capi di peso simile per permettere all'elettrodomestico di distribuire equamente il peso del carico per la centrifuga",
+      "Ridistribuire manualmente il carico se i capi si sono aggrovigliati"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "La fine del ciclo è ritardata",
+    "descrizione": [
+      "È stato individuato uno squilibrio oppure è attivo il programma di rimozione della schiuma"
+    ],
+    "soluzione": [
+      "Ciò rientra nel normale funzionamento: il tempo rimanente visualizzato sul display è solo una stima e il tempo effettivo può variare"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Scarsa rimozione delle macchie",
+    "descrizione": [
+      "Macchie fissate sul tessuto in precedenza"
+    ],
+    "soluzione": [
+      "I capi lavati in precedenza possono avere macchie fissate sul tessuto, difficili da rimuovere: può servire un lavaggio a mano o un pretrattamento"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Macchie",
+    "descrizione": [
+      "La candeggina o l'ammorbidente vengono erogati troppo presto",
+      "La candeggina o l'ammorbidente sono stati erogati direttamente sui vestiti nel cestello",
+      "Gli indumenti non sono stati separati adeguatamente"
+    ],
+    "soluzione": [
+      "Lo scomparto dell'erogatore è troppo pieno: dosare sempre la candeggina o l'ammorbidente per impedire un'erogazione eccessiva",
+      "Chiudere lentamente l'erogatore del detersivo",
+      "Utilizzare sempre l'erogatore del detersivo per garantire che i prodotti vengano erogati adeguatamente nel momento giusto durante il programma",
+      "Lavare sempre separatamente i colori scuri e i colori chiari e bianchi per evitare che scoloriscano",
+      "Non lavare mai capi molto sporchi con capi leggermente sporchi"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Pieghe",
+    "descrizione": [
+      "Il bucato non è stato tolto prontamente dall'elettrodomestico",
+      "L'elettrodomestico è troppo carico",
+      "I tubi di mandata dell'acqua calda e fredda sono invertiti",
+      "La velocità di centrifuga potrebbe essere troppo alta"
+    ],
+    "soluzione": [
+      "Rimuovere sempre i capi dall'elettrodomestico non appena il programma è completato",
+      "L'elettrodomestico può essere caricato completamente ma i capi non dovrebbero essere ammassati nel cestello e lo sportello dovrebbe chiudersi facilmente",
+      "Il risciacquo con acqua calda può creare pieghe negli indumenti: verificare le connessioni del tubo di mandata",
+      "Impostare la velocità di centrifuga in base al tipo di vestiti"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Odore stantio o di muffa nell'elettrodomestico",
+    "descrizione": [
+      "L'interno del cestello non è pulito adeguatamente",
+      "Un tubo di scarico non installato correttamente potrebbe causare travasi (acqua che ritorna nell'elettrodomestico) generando cattivi odori",
+      "L'erogatore del detersivo non viene pulito regolarmente: muffe o altre sostanze potrebbero generare cattivi odori"
+    ],
+    "soluzione": [
+      "Eseguire regolarmente la funzione Pulizia vasca",
+      "Quando si installa il tubo di scarico assicurarsi che non si pieghi né si intasi",
+      "Rimuovere e pulire l'erogatore del detersivo, specialmente la parte superiore e inferiore dell'apertura dell'erogatore"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Il dispositivo casalingo e lo smartphone non sono collegati alla rete Wi-Fi",
+    "descrizione": [
+      "La password per il Wi-Fi con la quale si sta tentando di accedere non è corretta",
+      "La Conn. Dati per lo smartphone è attiva",
+      "Il nome della rete wireless (SSID) non è stato impostato correttamente",
+      "La frequenza del router non è 2,4 GHz",
+      "La distanza tra il dispositivo e il router è eccessiva"
+    ],
+    "soluzione": [
+      "Cercare la rete Wi-Fi collegata allo smartphone e rimuoverla, quindi effettuare la registrazione dell'applicazione su LG ThinQ",
+      "Disattivare la Conn. Dati dello smartphone ed effettuare la registrazione del dispositivo utilizzando la rete Wi-Fi",
+      "Il nome della rete wireless (SSID) dovrebbe essere una combinazione di lettere e numeri (non utilizzare caratteri speciali)",
+      "È supportata solo la frequenza del router a 2,4 GHz: impostare il router wireless a 2,4 GHz e collegare l'applicazione al router (la frequenza si controlla tramite il provider di servizi Internet o il produttore del router)",
+      "Spostare il router più vicino al dispositivo, perché una distanza eccessiva indebolisce il segnale e la connessione potrebbe non configurarsi correttamente"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "I tasti potrebbero non funzionare correttamente",
+    "descrizione": [
+      "L'opzione Blocco bambini è attivata"
+    ],
+    "soluzione": [
+      "Disattivare l'opzione Blocco bambini se necessario"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "I tasti potrebbero non funzionare correttamente",
+    "descrizione": [
+      "L'opzione Sicurezza Bambini è attivata"
+    ],
+    "soluzione": [
+      "Disattivare l'opzione Sicurezza Bambini se necessario"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "LG",
+    "errore": "Odore stantio o di muffa nell'elettrodomestico",
+    "descrizione": [
+      "L'interno del cestello non è pulito adeguatamente",
+      "Un tubo di scarico non installato correttamente potrebbe causare travasi (acqua che ritorna nell'elettrodomestico) generando cattivi odori",
+      "L'erogatore del detersivo non viene pulito regolarmente: muffe o altre sostanze potrebbero generare cattivi odori"
+    ],
+    "soluzione": [
+      "Eseguire regolarmente la funzione Pulizia Vasca",
+      "Quando si installa il tubo di scarico assicurarsi che non si pieghi né si intasi",
+      "Rimuovere e pulire l'erogatore del detersivo, specialmente la parte superiore e inferiore dell'apertura dell'erogatore"
+    ],
+    "numero_assistenza": "02 81485454"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Non si avvia",
+    "descrizione": [
+      "La lavatrice non si avvia"
+    ],
+    "soluzione": [
+      "Verificare che la lavatrice sia collegata ad una presa di corrente",
+      "Verificare che lo sportello sia chiuso correttamente",
+      "Verificare che i rubinetti dell'acqua siano aperti",
+      "Premere il tasto di avvio per avviare la lavatrice",
+      "Assicurarsi che il Blocco non sia attivato",
+      "Prima che la lavatrice inizi a caricare acqua l'apparecchio emette una serie di ticchettii eseguendo il controllo della chiusura dello sportello, quindi effettua uno scarico rapido",
+      "Controllare il fusibile o ripristinare l'interruttore",
+      "Controllare la corretta alimentazione",
+      "Se è rilevata una tensione bassa verificare che il cavo di alimentazione sia saldamente collegato",
+      "Assicurarsi che il bucato non sia rimasto impigliato nello sportello",
+      "Pulire il filtro"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "L'acqua di carico non è sufficiente o non viene erogata del tutto",
+    "descrizione": [
+      "Carico dell'acqua insufficiente o assente"
+    ],
+    "soluzione": [
+      "Aprire completamente il rubinetto dell'acqua",
+      "Verificare che lo sportello sia chiuso correttamente",
+      "Verificare che il tubo di carico dell'acqua non sia congelato",
+      "Verificare che il tubo di carico dell'acqua non sia piegato o ostruito",
+      "Verificare che la pressione dell'acqua di carico sia sufficiente",
+      "Verificare che i rubinetti dell'acqua calda e fredda siano correttamente collegati",
+      "Pulire il filtro a retina poiché potrebbe essere ostruito",
+      "Verificare che la lavatrice stia operando con sufficiente pressione dell'acqua"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Al termine di un programma resta del detersivo nella vaschetta",
+    "descrizione": [
+      "Detersivo residuo nella vaschetta al termine del programma"
+    ],
+    "soluzione": [
+      "Verificare di avere aggiunto il detersivo nello scomparto centrale della vaschetta del detersivo",
+      "Verificare che il coperchio di risciacquo sia correttamente montato",
+      "Qualora si utilizzi detersivo granulare assicurarsi che il selettore del detersivo sia nella posizione superiore",
+      "Rimuovere il tappo del risciacquo e pulire la vaschetta del detersivo"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Vibrazioni eccessive o rumorosità",
+    "descrizione": [
+      "Vibrazioni eccessive o rumorosità durante il funzionamento"
+    ],
+    "soluzione": [
+      "Assicurarsi che la lavatrice sia posizionata su una superficie livellata e stabile che non sia scivolosa; se il pavimento non è livellato usare i piedini per regolare l'altezza della lavatrice",
+      "Rimuovere i bulloni di trasporto",
+      "Verificare che la lavatrice stia operando non a contatto con altri oggetti",
+      "Assicurarsi che il carico del lavaggio sia bilanciato",
+      "Il motore può essere rumoroso durante il normale funzionamento",
+      "Le salopette o gli indumenti con parti metalliche possono creare rumorosità durante il lavaggio: ciò è normale",
+      "Gli oggetti metallici quali le monete possono provocare rumorosità: al termine del lavaggio estrarre gli oggetti dal cestello o dall'involucro del filtro",
+      "Ridistribuire il carico; se è necessario lavare un solo capo, come un accappatoio o un paio di jeans, il risultato finale della centrifuga potrebbe essere poco soddisfacente e sul display comparirà un messaggio di controllo"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Non scarica e/o non centrifuga",
+    "descrizione": [
+      "La lavatrice non scarica e/o non centrifuga"
+    ],
+    "soluzione": [
+      "Verificare che il tubo di scarico sia dritto per tutto il percorso fino al sistema di scarico; in caso di problemi di scarico contattare il servizio di assistenza",
+      "Verificare che il filtro detriti non sia ostruito",
+      "Chiudere lo sportello e premere il tasto di avvio: per ragioni di sicurezza la lavatrice non si avvia né centrifuga finché lo sportello non risulta chiuso",
+      "Verificare che il tubo di scarico non sia congelato od ostruito",
+      "Verificare che il tubo di scarico sia collegato ad un sistema di scarico non ostruito",
+      "Se la lavatrice non viene alimentata con sufficiente potenza non effettuerà temporaneamente né lo scarico né la centrifuga: non appena riceve sufficiente alimentazione ripristinerà il suo normale funzionamento",
+      "Verificare che il tubo di scarico sia posizionato correttamente in base al tipo di collegamento effettuato",
+      "Pulire il filtro detriti poiché potrebbe essere ostruito"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Lo sportello non si apre",
+    "descrizione": [
+      "Lo sportello non si apre"
+    ],
+    "soluzione": [
+      "Premere il tasto di arresto per arrestare la lavatrice",
+      "Lo sblocco del meccanismo di chiusura potrebbe richiedere alcuni istanti",
+      "Lo sportello non si apre per 3 minuti dopo il termine del lavaggio o lo spegnimento della lavatrice",
+      "Assicurarsi che tutta l'acqua contenuta nel cestello venga scaricata",
+      "Lo sportello potrebbe non aprirsi qualora nel cestello sia rimasta dell'acqua: scaricare il cestello ed aprire lo sportello manualmente",
+      "Assicurarsi che la spia del blocco dello sportello sia spenta (si spegne una volta scaricata completamente l'acqua dal cestello)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Formazione eccessiva di schiuma",
+    "descrizione": [
+      "Formazione eccessiva di schiuma"
+    ],
+    "soluzione": [
+      "Assicurarsi di usare i tipi consigliati di detersivo",
+      "Usare detersivi ad alta efficienza (HE) al fine di prevenire la formazione eccessiva di schiuma",
+      "Ridurre la quantità di detersivo in caso di acqua dolce, piccoli carichi di lavaggio o carichi poco sporchi",
+      "Si sconsiglia l'uso di detersivi non-HE"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Impossibile aggiungere altro detersivo",
+    "descrizione": [
+      "Non è possibile aggiungere altro detersivo"
+    ],
+    "soluzione": [
+      "Assicurarsi che la quantità residua di detersivo e ammorbidente non superi il limite"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Si ferma",
+    "descrizione": [
+      "La lavatrice si ferma durante il funzionamento"
+    ],
+    "soluzione": [
+      "Inserire la spina in una presa di corrente funzionante",
+      "Controllare il fusibile o ripristinare l'interruttore",
+      "Chiudere lo sportello e premere il tasto di avvio: per ragioni di sicurezza la lavatrice non si avvia né centrifuga finché lo sportello non risulta chiuso",
+      "Prima che la lavatrice inizi a caricare acqua l'apparecchio emette una serie di ticchettii eseguendo il controllo della chiusura dello sportello, quindi effettua uno scarico rapido",
+      "Il programma impostato può prevedere una pausa o un periodo di ammollo: attendere brevemente l'eventuale avvio della lavatrice",
+      "Verificare che i filtri a retina sui rubinetti di carico dell'acqua non siano ostruiti e pulirli periodicamente",
+      "Se la lavatrice non viene alimentata con sufficiente potenza non effettuerà temporaneamente né lo scarico né la centrifuga: non appena riceve sufficiente alimentazione ripristinerà il suo normale funzionamento"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "La lavatrice si riempie con acqua a temperatura errata",
+    "descrizione": [
+      "La lavatrice si riempie con acqua a temperatura errata"
+    ],
+    "soluzione": [
+      "Aprire completamente entrambi i rubinetti",
+      "Verificare la corretta selezione della temperatura",
+      "Assicurarsi che i tubi siano collegati ai rubinetti giusti e sciacquare le tubature dell'acqua",
+      "Assicurarsi che il boiler sia impostato in modo da erogare al rubinetto acqua calda ad almeno 49 °C e verificare la capacità di riscaldamento dell'acqua e la velocità di ripristino",
+      "Scollegare i tubi e pulire il filtro a retina, che potrebbe essere ostruito",
+      "Durante il riempimento la temperatura dell'acqua potrebbe cambiare perché la funzione di controllo della temperatura controlla la temperatura dell'acqua in entrata: ciò è normale",
+      "Durante il riempimento nel dispenser può essere erogata solo acqua calda o solo acqua fredda quando vengono selezionate temperature calde o fredde: è una funzione normale del controllo automatico della temperatura"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Al termine del programma gli indumenti sono ancora bagnati",
+    "descrizione": [
+      "Al termine del programma gli indumenti sono ancora bagnati"
+    ],
+    "soluzione": [
+      "Usare le velocità di centrifuga High (Alta) o Extra High (Molto alta)",
+      "Usare detersivi ad alta efficienza (HE) al fine di ridurre la formazione eccessiva di schiuma",
+      "Il carico è troppo piccolo: carichi di piccole dimensioni (uno o due capi) possono sbilanciarsi e non centrifugare correttamente",
+      "Verificare che il tubo di scarico non sia piegato od ostruito"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Si riscontrano perdite d'acqua",
+    "descrizione": [
+      "Perdite d'acqua dalla lavatrice"
+    ],
+    "soluzione": [
+      "Verificare che lo sportello sia chiuso correttamente",
+      "Assicurarsi che tutti i collegamenti dei tubi siano ben saldi",
+      "Assicurarsi che una estremità del tubo di scarico sia correttamente inserita e fissata al sistema di scarico",
+      "Evitare il sovraccarico della lavatrice",
+      "Usare detersivi ad alta efficienza (HE) al fine di prevenire la formazione eccessiva di schiuma",
+      "Controllare il collegamento del tubo di scarico: assicurarsi che l'estremità del tubo di scarico non sia posizionata sul pavimento e che il tubo di scarico non sia ostruito"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Odore",
+    "descrizione": [
+      "Cattivi odori nella lavatrice"
+    ],
+    "soluzione": [
+      "L'accumulo eccessivo di schiuma nelle cavità può causare cattivi odori",
+      "Eseguire periodicamente programmi di pulizia per igienizzare la lavatrice",
+      "Pulire la guarnizione dello sportello (diaframma)",
+      "Asciugare l'interno della lavatrice al termine di un programma"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sul display compare un messaggio per avvisare che il dispenser è aperto",
+    "descrizione": [
+      "Messaggio sul display: dispenser aperto"
+    ],
+    "soluzione": [
+      "Verificare che la vaschetta del detersivo sia chiusa correttamente",
+      "Aprire e richiudere la vaschetta del detersivo assicurandosi che sia correttamente chiusa"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Tempo di lavaggio maggiorato",
+    "descrizione": [
+      "Il tempo di lavaggio è più lungo del previsto"
+    ],
+    "soluzione": [
+      "Il tempo di lavaggio effettivo può differire dal tempo inizialmente stimato visualizzato sul pannello di controllo durante la selezione del programma: nessun guasto"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "5C",
+    "descrizione": [
+      "Controllare lo scarico: la lavatrice non scarica correttamente"
+    ],
+    "soluzione": [
+      "Pulire il filtro di scarico, quindi premere Avvia per riavviare la lavatrice",
+      "In alternativa spegnere il prodotto e riaccenderlo dopo 2-3 minuti, quindi riprovare"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "4C",
+    "descrizione": [
+      "Controllare la mandata dell'acqua"
+    ],
+    "soluzione": [
+      "Controllare i rubinetti, quindi premere Avvia per riavviare la lavatrice; in alternativa spegnere il prodotto e riaccenderlo dopo 2-3 minuti, quindi riprovare",
+      "Verificare che i tubi dell'acqua non siano ostruiti",
+      "Verificare che i rubinetti dell'acqua non siano congelati",
+      "Verificare che la lavatrice funzioni con sufficiente pressione dell'acqua",
+      "Verificare che i rubinetti dell'acqua calda e fredda siano correttamente collegati",
+      "Pulire il filtro a retina poiché potrebbe essere ostruito",
+      "Tutti i tasti vengono disabilitati per 3 minuti dopo la comparsa del codice informativo"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "4C2",
+    "descrizione": [
+      "L'acqua è troppo calda (alcuni tessuti devono essere protetti)"
+    ],
+    "soluzione": [
+      "Quando compare questo messaggio la lavatrice scarica acqua per 3 minuti e nel frattempo il tasto Accensione è disabilitato",
+      "Controllare se i tubi di alimentazione dell'acqua sono correttamente collegati, quindi premere Avvia per riavviare la lavatrice",
+      "In alternativa spegnere il prodotto e riaccenderlo dopo 2-3 minuti e riprovare"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "UB",
+    "descrizione": [
+      "L'asciugatura a centrifuga non viene eseguita correttamente: non sono stati inseriti abbastanza indumenti o il carico è sbilanciato"
+    ],
+    "soluzione": [
+      "Verificare che la lavatrice sia su una superficie piana e stabile",
+      "Aggiungere altro bucato o ridistribuire i capi, quindi premere Avvia per riavviare la lavatrice",
+      "In alternativa spegnere il prodotto e riaccenderlo dopo 2-3 minuti, quindi riprovare"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "DC",
+    "descrizione": [
+      "Lo sportello è aperto"
+    ],
+    "soluzione": [
+      "Chiuderlo e riprovare",
+      "Verificare che lo sportello sia chiuso correttamente",
+      "Assicurarsi che il bucato non sia rimasto impigliato nello sportello"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "DC1",
+    "descrizione": [
+      "L'interruttore dello sportello non funziona regolarmente"
+    ],
+    "soluzione": [
+      "Controllare l'eventuale presenza di corpi estranei intorno allo sportello, quindi spingere lo sportello per chiuderlo e riprovare"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "OC",
+    "descrizione": [
+      "L'acqua è traboccata"
+    ],
+    "soluzione": [
+      "Riavviare dopo la centrifuga",
+      "Se il codice informativo persiste sul display rivolgersi a un centro di assistenza Samsung locale"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "LC, LC1",
+    "descrizione": [
+      "Controllare il collegamento del tubo di scarico"
+    ],
+    "soluzione": [
+      "Assicurarsi che l'estremità del tubo di scarico non sia posizionata sul pavimento",
+      "Verificare che il tubo di scarico non sia ostruito",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "3C",
+    "descrizione": [
+      "Controllare il funzionamento del motore del cestello"
+    ],
+    "soluzione": [
+      "Provare a riavviare il programma",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "3CP",
+    "descrizione": [
+      "Verificare il controllo elettronico"
+    ],
+    "soluzione": [
+      "Provare a riavviare il programma",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "UC",
+    "descrizione": [
+      "Verificare il funzionamento del motore del pulsatore",
+      "Rilevata una tensione bassa"
+    ],
+    "soluzione": [
+      "Controllare la corretta alimentazione",
+      "In caso di tensione bassa verificare che il cavo di alimentazione sia saldamente collegato",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "HC",
+    "descrizione": [
+      "Verifica riscaldamento ad alta temperatura"
+    ],
+    "soluzione": [
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "1C",
+    "descrizione": [
+      "Il sensore del livello dell'acqua non funziona correttamente"
+    ],
+    "soluzione": [
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "AC",
+    "descrizione": [
+      "Verificare la comunicazione tra la PBA principale e la PBA secondaria"
+    ],
+    "soluzione": [
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "8C",
+    "descrizione": [
+      "Il sensore MEMS non funziona correttamente"
+    ],
+    "soluzione": [
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "AC6",
+    "descrizione": [
+      "Verificare la comunicazione tra la PBA principale e la PBA dell'inverter"
+    ],
+    "soluzione": [
+      "In base allo stato l'apparecchio potrebbe tornare automaticamente al normale funzionamento",
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste rivolgersi a un centro di assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "4C",
+    "descrizione": [
+      "L'acqua non viene erogata"
+    ],
+    "soluzione": [
+      "Verificare che i rubinetti siano aperti",
+      "Verificare che le tubazioni non siano ostruite",
+      "Verificare che i rubinetti non siano congelati",
+      "Verificare che la pressione dell'acqua sia sufficiente",
+      "Verificare il corretto collegamento di acqua calda e fredda",
+      "Pulire il filtro a retina: spegnere, scollegare la spina e chiudere il rubinetto prima di staccare il tubo",
+      "Alla comparsa di 4C la lavatrice scarica l'acqua per 3 minuti e il tasto di accensione è disabilitato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "4C2",
+    "descrizione": [
+      "Collegamento dell'acqua fredda da controllare",
+      "Tubo collegato al rubinetto dell'acqua calda"
+    ],
+    "soluzione": [
+      "Verificare che il tubo dell'acqua fredda sia saldamente collegato al rubinetto dell'acqua fredda",
+      "Con l'acqua calda il bucato potrebbe deformarsi in alcuni programmi"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "5C",
+    "descrizione": [
+      "L'acqua non viene drenata",
+      "Tubo di scarico congelato, ostruito o mal posizionato",
+      "Filtro detriti ostruito"
+    ],
+    "soluzione": [
+      "Verificare che il tubo di scarico non sia congelato od ostruito",
+      "Verificare che sia posizionato correttamente e dritto fino allo scarico",
+      "Pulire il filtro detriti: spegnere, scollegare la spina e scaricare l'acqua residua",
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "dC",
+    "descrizione": [
+      "Funzionamento con lo sportello aperto"
+    ],
+    "soluzione": [
+      "Verificare che lo sportello sia ben chiuso",
+      "Assicurarsi che nessun indumento sia impigliato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "OC",
+    "descrizione": [
+      "L'acqua fuoriesce"
+    ],
+    "soluzione": [
+      "Riavviare dopo la centrifuga",
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "LC, LC1",
+    "descrizione": [
+      "Collegamento del tubo di scarico da controllare"
+    ],
+    "soluzione": [
+      "Assicurarsi che l'estremità del tubo di scarico non sia sul pavimento",
+      "Verificare che il tubo non sia ostruito",
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "3C",
+    "descrizione": [
+      "Funzionamento del motore da controllare"
+    ],
+    "soluzione": [
+      "Provare a riavviare il programma",
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "UC",
+    "descrizione": [
+      "Controllo elettronico da verificare",
+      "Rilevata una tensione bassa"
+    ],
+    "soluzione": [
+      "Controllare la corretta alimentazione",
+      "Verificare che il cavo di alimentazione sia saldamente collegato, senza toccare la spina con le mani bagnate",
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "HC",
+    "descrizione": [
+      "Controllo temperatura elevata del riscaldamento"
+    ],
+    "soluzione": [
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "1C",
+    "descrizione": [
+      "Il sensore di livello dell'acqua non funziona correttamente"
+    ],
+    "soluzione": [
+      "Spegnere e riavviare il programma",
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "AC",
+    "descrizione": [
+      "Comunicazione tra scheda madre (PBA) principale e secondaria da verificare"
+    ],
+    "soluzione": [
+      "Spegnere e riavviare il programma",
+      "Se il codice persiste rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "0",
+    "descrizione": [
+      "La lavatrice non si spegne automaticamente dopo la centrifuga e il messaggio 0 rimane",
+      "Promemoria PULIZIA CESTELLO"
+    ],
+    "soluzione": [
+      "La lavatrice funziona regolarmente",
+      "Si consiglia di eseguire PULIZIA CESTELLO per igiene"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Ub",
+    "descrizione": [
+      "La centrifuga non funziona",
+      "Carico non uniforme",
+      "Superficie non piana o instabile",
+      "Carico formato da un solo capo (accappatoio, jeans)"
+    ],
+    "soluzione": [
+      "Verificare che il carico sia distribuito uniformemente",
+      "Verificare che la superficie sia piana e stabile",
+      "Ridistribuire il carico"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Cb",
+    "descrizione": [
+      "Messaggio della modalità Calibrazione, non è un guasto",
+      "Compare tenendo premuti Temp. e Fine programmata per 3 secondi"
+    ],
+    "soluzione": [
+      "A cestello vuoto premere Avvio/Pausa",
+      "Attendere circa 3 minuti: sul display compare 0 e la lavatrice si spegne"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "La lavatrice non si avvia",
+    "descrizione": [
+      "Sintomo: la lavatrice non parte",
+      "Spina non collegata",
+      "Sportello non chiuso",
+      "Rubinetti chiusi",
+      "Avvio/Pausa non premuto",
+      "Sicurezza bambini attiva",
+      "Fusibile o interruttore"
+    ],
+    "soluzione": [
+      "Verificare spina, sportello e rubinetti",
+      "Premere Avvio/Pausa",
+      "Verificare Sicurezza bambini",
+      "Controllare il fusibile o ripristinare l'interruttore",
+      "I ticchettii di controllo dello sportello e lo scarico rapido prima del carico sono previsti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "L'acqua di carico è insufficiente o assente",
+    "descrizione": [
+      "Sintomo: carico scarso o nullo",
+      "Rubinetto non completamente aperto",
+      "Sportello non chiuso",
+      "Tubo di carico congelato, piegato o ostruito",
+      "Pressione insufficiente"
+    ],
+    "soluzione": [
+      "Aprire completamente il rubinetto",
+      "Chiudere bene lo sportello",
+      "Controllare il tubo di carico",
+      "Verificare la pressione dell'acqua"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Detersivo residuo nella vaschetta",
+    "descrizione": [
+      "Sintomo: a fine programma resta detersivo",
+      "Pressione insufficiente",
+      "Detersivo non nello scomparto centrale",
+      "Coperchio di risciacquo o selettore del detersivo non corretti"
+    ],
+    "soluzione": [
+      "Verificare la pressione",
+      "Mettere il detersivo nello scomparto centrale",
+      "Montare correttamente il coperchio di risciacquo",
+      "Con detersivo granulare tenere il selettore in posizione superiore",
+      "Rimuovere il tappo del risciacquo e pulire la vaschetta"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Vibrazioni eccessive o rumorosità",
+    "descrizione": [
+      "Sintomo: vibrazioni o rumori",
+      "Pavimento non livellato o scivoloso",
+      "Bulloni di trasporto presenti",
+      "Contatto con altri oggetti",
+      "Carico sbilanciato",
+      "Indumenti con parti metalliche o monete",
+      "Rumore normale del motore"
+    ],
+    "soluzione": [
+      "Livellare con i piedini su superficie stabile",
+      "Rimuovere i bulloni di trasporto",
+      "Allontanare altri oggetti",
+      "Bilanciare il carico",
+      "A fine lavaggio togliere gli oggetti metallici da cestello o filtro"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Non scarica o non centrifuga",
+    "descrizione": [
+      "Sintomo: mancato scarico o centrifuga",
+      "Tubo di scarico non dritto, congelato od ostruito",
+      "Filtro detriti ostruito",
+      "Sportello non chiuso",
+      "Alimentazione insufficiente",
+      "Carico non uniforme o un solo capo",
+      "Superficie non stabile"
+    ],
+    "soluzione": [
+      "Controllare il tubo di scarico, in caso di ostruzione dello scarico chiamare l'assistenza",
+      "Controllare il filtro detriti",
+      "Chiudere lo sportello e premere Avvio/Pausa",
+      "Attendere il ritorno di alimentazione sufficiente",
+      "Ridistribuire il carico e verificare che la superficie sia piana"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Lo sportello non si apre",
+    "descrizione": [
+      "Sintomo: sportello bloccato",
+      "Meccanismo non ancora sbloccato",
+      "Meno di 3 minuti dal termine o dallo spegnimento",
+      "Acqua nel cestello",
+      "Spia di blocco accesa"
+    ],
+    "soluzione": [
+      "Premere Avvio/Pausa per arrestare",
+      "Attendere almeno 3 minuti",
+      "Assicurarsi che l'acqua sia scaricata e la spia di blocco spenta",
+      "Se resta acqua, scaricare il cestello e aprire lo sportello manualmente",
+      "Non forzare lo sportello: rischio di ustioni e danni"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Residui eccessivi di detersivo o schiuma",
+    "descrizione": [
+      "Sintomo: residui eccessivi",
+      "Detersivo non adatto o in quantità eccessiva"
+    ],
+    "soluzione": [
+      "Usare i detersivi consigliati ad alta efficienza (HE)",
+      "Ridurre la dose con acqua dolce, piccoli carichi o bucato poco sporco",
+      "Non usare detersivi non HE"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Impossibile aggiungere detersivo",
+    "descrizione": [
+      "Sintomo: non si riesce ad aggiungere altro detersivo",
+      "Residuo di detersivo o ammorbidente oltre il limite"
+    ],
+    "soluzione": [
+      "Verificare che la quantità residua non superi il limite"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "La lavatrice si ferma",
+    "descrizione": [
+      "Sintomo: si arresta durante il ciclo",
+      "Alimentazione assente o insufficiente",
+      "Fusibile o interruttore",
+      "Sportello non chiuso",
+      "Pausa o ammollo previsti dal programma",
+      "Filtri a retina ostruiti"
+    ],
+    "soluzione": [
+      "Inserire la spina in una presa funzionante",
+      "Controllare fusibile o interruttore",
+      "Chiudere lo sportello e premere Avvio/Pausa",
+      "Attendere brevemente",
+      "Pulire i filtri a retina a spina scollegata e rubinetto chiuso"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Acqua a temperatura errata",
+    "descrizione": [
+      "Sintomo: temperatura di carico non corretta",
+      "Rubinetti non aperti",
+      "Temperatura selezionata errata",
+      "Tubi invertiti",
+      "Boiler non regolato",
+      "Filtro a retina ostruito",
+      "Il controllo automatico della temperatura è normale"
+    ],
+    "soluzione": [
+      "Aprire completamente entrambi i rubinetti",
+      "Verificare la temperatura selezionata",
+      "Controllare i collegamenti e flussare l'acqua",
+      "Impostare il boiler a 49 °C e verificarne capacità e ripristino",
+      "Scollegare i tubi e pulire il filtro a retina, con rubinetti chiusi"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Indumenti ancora bagnati a fine programma",
+    "descrizione": [
+      "Sintomo: bucato molto umido",
+      "Centrifuga bassa",
+      "Troppa schiuma",
+      "Carico troppo piccolo",
+      "Tubo di scarico piegato od ostruito"
+    ],
+    "soluzione": [
+      "Usare la centrifuga High o Extra High",
+      "Usare detersivi HE",
+      "Evitare carichi di uno o due capi",
+      "Controllare il tubo di scarico"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Perdite d'acqua",
+    "descrizione": [
+      "Sintomo: la lavatrice perde acqua",
+      "Sportello non chiuso",
+      "Collegamenti dei tubi allentati",
+      "Tubo di scarico non fissato",
+      "Sovraccarico",
+      "Detersivo non HE",
+      "Oggetti tra sportello e diaframma"
+    ],
+    "soluzione": [
+      "Chiudere bene lo sportello",
+      "Serrare i collegamenti",
+      "Fissare il tubo di scarico",
+      "Non sovraccaricare",
+      "Usare detersivi HE",
+      "Rimuovere gli oggetti impigliati"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Cattivo odore",
+    "descrizione": [
+      "Sintomo: odori sgradevoli",
+      "Residui di detersivo accumulati nelle cavità"
+    ],
+    "soluzione": [
+      "Eseguire regolarmente programmi di risciacquo",
+      "Pulire la guarnizione dello sportello",
+      "Asciugare l'interno a fine programma"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Mancata emissione di bolle",
+    "descrizione": [
+      "Sintomo: non si vedono bolle (solo modelli con bolle)",
+      "Sovraccarico",
+      "Indumenti molto sporchi"
+    ],
+    "soluzione": [
+      "Ridurre il carico",
+      "Con capi molto sporchi le bolle potrebbero non formarsi"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Tempo di lavaggio maggiorato",
+    "descrizione": [
+      "Sintomo: il ciclo dura più del previsto",
+      "Il tempo effettivo può differire dalla stima iniziale"
+    ],
+    "soluzione": [
+      "Nessun intervento"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Effetto bolle ridotto per filtro detriti otturato",
+    "descrizione": [
+      "Sintomo: bolle ridotte",
+      "Filtro detriti sporco"
+    ],
+    "soluzione": [
+      "Spegnere e scollegare la spina",
+      "Eseguire lo scarico di emergenza",
+      "Aprire il copri filtro e ruotare la manopola a sinistra",
+      "Pulire il filtro e l'elica della pompa",
+      "Rimontare ruotando a destra e chiudere bene il tappo"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Lavatrice congelata",
+    "descrizione": [
+      "Sintomo: non funziona dopo temperature sotto 0 °C",
+      "Acqua congelata"
+    ],
+    "soluzione": [
+      "Spegnere e scollegare la spina",
+      "Versare acqua calda sul rubinetto per allentare il tubo",
+      "Immergere il tubo in acqua calda",
+      "Lasciare acqua calda nel cestello per circa 10 minuti",
+      "Ricollegare il tubo e ripetere se necessario"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Interruzione di corrente con acqua nel cestello",
+    "descrizione": [
+      "Sintomo: bucato bloccato con acqua",
+      "Mancanza di alimentazione"
+    ],
+    "soluzione": [
+      "Spegnere e scollegare la spina",
+      "Aprire il copri filtro",
+      "Far defluire l'acqua in un contenitore ampio dal tubo di scarico di emergenza",
+      "Richiudere tappo e coprifiltro",
+      "Attenzione: l'acqua può essere calda"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Promemoria pulizia cestello",
+    "descrizione": [
+      "Sintomo: icona o LED PULIZIA CESTELLO",
+      "Raggiunti 40 lavaggi"
+    ],
+    "soluzione": [
+      "Premere Accensione e selezionare PULIZIA CESTELLO a cestello vuoto",
+      "Tenere premuto Avvio/Pausa",
+      "Non usare detersivi o candeggina"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Tasti bloccati per Sicurezza bambini",
+    "descrizione": [
+      "Sintomo: rispondono solo i comandi di accensione",
+      "Sicurezza bambini attiva"
+    ],
+    "soluzione": [
+      "Tenere premuti Temp. e Centrifuga insieme per 3 secondi"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Nessun segnale acustico",
+    "descrizione": [
+      "Sintomo: la lavatrice non emette suoni",
+      "Suono disattivato"
+    ],
+    "soluzione": [
+      "Premere Intensivo per 3 secondi",
+      "I suoni dei codici informativi non sono influenzati"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "La lavatrice non si collega a SmartThings",
+    "descrizione": [
+      "Sintomo: collegamento all'app non riuscito",
+      "Wi-Fi disattivato",
+      "Problema del router",
+      "Rete non a 2,4 GHz"
+    ],
+    "soluzione": [
+      "Attivare il Wi-Fi tenendo premuti Temp. e Smart Control per 3 secondi",
+      "Chiudere lo sportello",
+      "Controllare il router e usare una rete 2,4 GHz",
+      "Riprovare"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sportello bloccato durante l'installazione",
+    "descrizione": [
+      "Sintomo: lo sportello non si apre in fase di installazione",
+      "Blocco inserito"
+    ],
+    "soluzione": [
+      "Collegare la spina e accendere: lo sportello si sblocca"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Perdita dal collegamento del tubo di carico",
+    "descrizione": [
+      "Sintomo: perdite da tubo o rubinetto",
+      "Collegamento non corretto"
+    ],
+    "soluzione": [
+      "Interrompere l'uso e scollegare la spina, senza toccarla con le mani bagnate",
+      "Chiudere il rubinetto",
+      "Ricollegare il tubo e verificare",
+      "Per perdite dal tubo contattare il Centro di assistenza Samsung o un idraulico autorizzato, per perdite dal rubinetto un idraulico"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Pressione dell'acqua insufficiente",
+    "descrizione": [
+      "Sintomo: riempimento lento e possibile spegnimento",
+      "Pressione sotto 50 kPa, intervallo corretto 50-1000 kPa",
+      "Valvola che non chiude completamente"
+    ],
+    "soluzione": [
+      "Verificare la pressione dell'impianto",
+      "Chiudere il rubinetto se non si usa la lavatrice"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Lavatrice allagata",
+    "descrizione": [
+      "Sintomo: il prodotto è inondato",
+      "Guasto allo scarico o perdita"
+    ],
+    "soluzione": [
+      "Chiudere i rubinetti",
+      "Disattivare l'alimentazione senza toccare la spina con le mani bagnate",
+      "Contattare subito il Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Tubo di mandata allentato che riempie l'apparecchio",
+    "descrizione": [
+      "Sintomo: acqua nell'apparecchio",
+      "Tubo allentato"
+    ],
+    "soluzione": [
+      "Scollegare il cavo di alimentazione senza toccare la spina con le mani bagnate"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Rumore anomalo, odore di bruciato o fumo",
+    "descrizione": [
+      "Sintomo: rumore anomalo, odore di bruciato o fumo",
+      "Causa non indicata nel manuale"
+    ],
+    "soluzione": [
+      "Scollegare subito la spina",
+      "Contattare il Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Perdita di gas nel locale",
+    "descrizione": [
+      "Sintomo: perdita di gas (propano, LP, ecc.)",
+      "Perdita di gas nell'ambiente"
+    ],
+    "soluzione": [
+      "Ventilare subito",
+      "Non toccare spina, cavo o apparecchio",
+      "Non usare ventilatori"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Apparecchio, cavo o spina danneggiati",
+    "descrizione": [
+      "Sintomo: danni visibili",
+      "Rischio di scariche elettriche o incendio"
+    ],
+    "soluzione": [
+      "Non usare l'apparecchio",
+      "Non riparare autonomamente",
+      "Contattare il Centro di assistenza"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostanze estranee nell'apparecchio",
+    "descrizione": [
+      "Sintomo: sostanze penetrate all'interno",
+      "Rischio di scariche elettriche o incendio"
+    ],
+    "soluzione": [
+      "Scollegare la spina",
+      "Contattare il Centro di assistenza Samsung"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Formazione di ruggine nel cestello",
+    "descrizione": [
+      "Sintomo: ruggine sul cestello",
+      "Oggetti metallici o candeggina lasciati a lungo"
+    ],
+    "soluzione": [
+      "Applicare detergente neutro e pulire con una spugna",
+      "Non usare spazzole metalliche"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "La lavatrice non si avvia",
+    "descrizione": [
+      "La lavatrice non si avvia",
+      "Lavatrice non collegata ad una presa di corrente",
+      "Sportello non ben chiuso",
+      "Rubinetti dell'acqua chiusi",
+      "Tasto Avvio/Pausa non tenuto premuto",
+      "Funzione Blocco Bambini attiva",
+      "Fusibile o interruttore da controllare/ripristinare",
+      "Alimentazione elettrica non corretta",
+      "Tensione bassa rilevata",
+      "Indumento rimasto impigliato nello sportello"
+    ],
+    "soluzione": [
+      "Verificare che la lavatrice sia collegata ad una presa di corrente",
+      "Verificare che lo sportello sia ben chiuso",
+      "Verificare che i rubinetti dell'acqua siano aperti",
+      "Tenere premuto il tasto Avvio/Pausa per avviare la lavatrice",
+      "Verificare che la funzione Blocco Bambini non sia attiva",
+      "Prima che la lavatrice inizi a caricare acqua, l'apparecchio emetterà una serie di ticchettii eseguendo il controllo della chiusura dello sportello, quindi effettuerà uno scarico rapido",
+      "Controllare il fusibile o ripristinare l'interruttore",
+      "Controllare la corretta alimentazione",
+      "Rilevata una tensione bassa: verificare che il cavo di alimentazione sia saldamente collegato",
+      "Assicurarsi che non sia rimasto impigliato alcun indumento nello sportello",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "L'acqua di carico non è sufficiente o non viene erogata del tutto",
+    "descrizione": [
+      "L'acqua di carico non è sufficiente o non viene erogata del tutto",
+      "Rubinetto dell'acqua non completamente aperto",
+      "Sportello non ben chiuso",
+      "Tubo di carico dell'acqua congelato",
+      "Tubo di carico dell'acqua piegato o ostruito",
+      "Pressione dell'acqua di carico insufficiente",
+      "Rubinetti dell'acqua calda e fredda non correttamente collegati",
+      "Filtro a retina ostruito"
+    ],
+    "soluzione": [
+      "Aprire completamente il rubinetto dell'acqua",
+      "Verificare che lo sportello sia ben chiuso",
+      "Verificare che il tubo di carico dell'acqua non sia congelato",
+      "Verificare che il tubo di carico dell'acqua non sia piegato o ostruito",
+      "Verificare che la pressione dell'acqua di carico sia sufficiente",
+      "Verificare che i rubinetti dell'acqua calda e fredda siano correttamente collegati",
+      "Pulire il filtro a retina poiché potrebbe essere ostruito",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Al termine di un programma resta del detersivo nella vaschetta",
+    "descrizione": [
+      "Al termine di un programma, resta del detersivo nella vaschetta",
+      "Pressione dell'acqua insufficiente",
+      "Detersivo non aggiunto nello scomparto centrale della vaschetta del detersivo",
+      "Coperchio di risciacquo non correttamente montato",
+      "Uso di detersivo granulare con selettore del detersivo non nella posizione superiore"
+    ],
+    "soluzione": [
+      "Verificare che la lavatrice stia operando con sufficiente pressione dell'acqua",
+      "Verificare di avere aggiunto il detersivo nello scomparto centrale della vaschetta del detersivo",
+      "Verificare che il coperchio di risciacquo sia correttamente montato",
+      "Qualora si utilizzi detersivo granulare, assicurarsi che il selettore del detersivo sia nella posizione superiore",
+      "Rimuovere il tappo del risciacquo e pulire la vaschetta del detersivo",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Vibrazioni eccessive o rumorosità",
+    "descrizione": [
+      "Vibrazioni eccessive o rumorosità",
+      "Lavatrice non posizionata su una superficie livellata, stabile e non scivolosa",
+      "Bulloni di trasporto non rimossi",
+      "Lavatrice a contatto con altri oggetti",
+      "Carico del lavaggio non bilanciato",
+      "Il motore può essere rumoroso durante il normale funzionamento",
+      "Salopette o indumenti con parti metalliche possono creare rumorosità durante il lavaggio (normale)",
+      "Oggetti metallici (es. monete) nel cestello o nell'involucro del filtro",
+      "Carico costituito da un solo capo (es. accappatoio o jeans): la centrifuga potrebbe non essere soddisfacente"
+    ],
+    "soluzione": [
+      "Assicurarsi che la lavatrice sia posizionata su una superficie livellata e stabile che non sia scivolosa. Se il pavimento non è livellato, usare i piedini per regolare l'altezza della lavatrice",
+      "Rimuovere i bulloni di trasporto",
+      "Verificare che la lavatrice stia operando non a contatto con altri oggetti",
+      "Assicurarsi che il carico del lavaggio sia bilanciato",
+      "Il motore può essere rumoroso durante il normale funzionamento",
+      "Le salopette o gli indumenti con parti metalliche possono creare rumorosità durante il lavaggio. Ciò è normale",
+      "Gli oggetti metallici quali le monete possono provocare rumorosità. Al termine del lavaggio, estrarre gli oggetti dal cestello o dall'involucro del filtro",
+      "Ridistribuire il carico. Se il carico è costituito da un solo capo, ad esempio un accappatoio o un paio di jeans, il risultato finale della centrifuga potrebbe non essere soddisfacente e sul display verrà visualizzato il messaggio \"Ridistribuire il carico sbilanciato e riavviare\"",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Non scarica e/o non centrifuga",
+    "descrizione": [
+      "Non scarica e/o non centrifuga",
+      "Tubo di scarico non dritto per tutto il percorso fino allo scarico, piegato, congelato o ostruito",
+      "Filtro detriti ostruito",
+      "Sportello non chiuso (per sicurezza la lavatrice non si avvia né centrifuga finché lo sportello non risulta chiuso)",
+      "Tubo di scarico collegato ad un sistema di scarico ostruito",
+      "Alimentazione elettrica insufficiente (la lavatrice non effettua temporaneamente né lo scarico né la centrifuga)",
+      "Tubo di scarico non posizionato correttamente in base al tipo di collegamento effettuato"
+    ],
+    "soluzione": [
+      "Verificare che il tubo di scarico sia dritto per tutto il percorso fino allo scarico. In caso di una ostruzione dello scarico, chiamare l'assistenza",
+      "Verificare che il filtro detriti non sia ostruito",
+      "Chiudere lo sportello e premere il tasto Avvio/Pausa. Per ragioni di sicurezza, la lavatrice non si avvia né centrifuga finché lo sportello non risulta chiuso",
+      "Verificare che il tubo di scarico non sia congelato od ostruito",
+      "Assicurarsi che il tubo di scarico sia collegato ad un sistema di scarico non ostruito",
+      "Se la lavatrice non viene alimentata con sufficiente potenza, non effettuerà temporaneamente né lo scarico né la centrifuga. Non appena la lavatrice riceve sufficiente alimentazione, ripristinerà il suo normale funzionamento",
+      "Verificare che il tubo di scarico sia posizionato correttamente, in base al tipo di collegamento effettuato",
+      "Pulire il filtro detriti poiché potrebbe essere ostruito",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Lo sportello non si apre",
+    "descrizione": [
+      "Lo sportello non si apre",
+      "Il meccanismo di chiusura può richiedere alcuni istanti per sbloccarsi",
+      "Lo sportello non si apre per 3 minuti dopo il termine del lavaggio o lo spegnimento della lavatrice",
+      "Acqua ancora presente nel cestello",
+      "Spia del blocco dello sportello ancora accesa"
+    ],
+    "soluzione": [
+      "Tenere premuto il tasto Avvio/Pausa per fermare la lavatrice",
+      "Lo sblocco del meccanismo di chiusura potrebbe richiedere alcuni istanti",
+      "Lo sportello non si apre per 3 minuti dopo il termine del lavaggio o lo spegnimento della lavatrice",
+      "Assicurarsi che tutta l'acqua contenuta nel cestello venga scaricata",
+      "Lo sportello potrebbe non aprirsi qualora nel cestello sia rimasta dell'acqua. Scaricare il cestello ed aprire lo sportello manualmente",
+      "Assicurarsi che la spia del blocco dello sportello sia spenta. La spia del blocco dello sportello si spegne una volta scaricata completamente l'acqua dal cestello",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Residui eccessivi di detersivo",
+    "descrizione": [
+      "Residui eccessivi di detersivo",
+      "Tipo di detersivo non consigliato",
+      "Uso di detersivi non ad alta efficienza (HE), che favoriscono la formazione di grumi",
+      "Quantitativo di detersivo eccessivo in presenza di acqua dolce, piccoli carichi o carichi di bucato poco sporco"
+    ],
+    "soluzione": [
+      "Assicurarsi di usare i tipi consigliati di detersivo",
+      "Usare detersivi ad alta efficienza (HE) al fine di prevenire la formazione di grumi",
+      "Ridurre il quantitativo di detersivo utilizzato in presenza di acqua dolce, piccoli carichi o carichi di bucato poco sporco",
+      "Si sconsiglia l'uso di detersivi non-HE",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Impossibile aggiungere ulteriori detersivi",
+    "descrizione": [
+      "Impossibile aggiungere ulteriori detersivi",
+      "Detersivo e ammorbidente rimanenti oltre il limite"
+    ],
+    "soluzione": [
+      "Assicurarsi che il detersivo rimanente e di ammorbidente non sia oltre il limite",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "La lavatrice si ferma",
+    "descrizione": [
+      "La lavatrice si ferma",
+      "Spina non inserita in una presa di corrente funzionante",
+      "Fusibile o interruttore da controllare/ripristinare",
+      "Sportello non chiuso (per sicurezza la lavatrice non si avvia né centrifuga finché lo sportello non risulta chiuso)",
+      "Il programma impostato può prevedere una pausa o un periodo di ammollo",
+      "Filtri a retina sui rubinetti di carico dell'acqua ostruiti",
+      "Alimentazione elettrica insufficiente (la lavatrice non effettua temporaneamente né lo scarico né la centrifuga)"
+    ],
+    "soluzione": [
+      "Inserire la spina in una presa di corrente funzionante",
+      "Controllare il fusibile o ripristinare l'interruttore",
+      "Chiudere lo sportello e premere il tasto Avvio/Pausa per avviare la lavatrice. Per ragioni di sicurezza, la lavatrice non si avvia né centrifuga finché lo sportello non risulta chiuso",
+      "Prima che la lavatrice inizi a caricare acqua, l'apparecchio emetterà una serie di ticchettii eseguendo il controllo della chiusura dello sportello, quindi effettuerà uno scarico rapido",
+      "Il programma impostato può prevedere una pausa o un periodo di ammollo. Attendere brevemente l'eventuale avvio della lavatrice",
+      "Verificare che i filtri a retina sui rubinetti di carico dell'acqua non siano ostruiti. Pulire periodicamente i filtri a retina",
+      "Se la lavatrice non viene alimentata con sufficiente potenza, non effettuerà temporaneamente né lo scarico né la centrifuga. Non appena la lavatrice riceve sufficiente alimentazione, ripristinerà il suo normale funzionamento",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "La lavatrice si riempie con acqua a temperatura errata",
+    "descrizione": [
+      "La lavatrice si riempie con acqua a temperatura errata",
+      "Rubinetti non completamente aperti",
+      "Temperatura selezionata non corretta",
+      "Tubi collegati ai rubinetti sbagliati",
+      "Boiler non impostato per erogare acqua calda ad almeno 49 °C, oppure capacità di riscaldamento e velocità di ripristino dell'acqua insufficienti",
+      "Filtro a retina ostruito",
+      "Durante il riempimento la temperatura dell'acqua può cambiare perché la funzione di controllo della temperatura controlla l'acqua in entrata (normale)",
+      "Durante il riempimento può essere erogata nel dispenser solo acqua calda o solo acqua fredda (funzione normale del controllo automatico della temperatura)"
+    ],
+    "soluzione": [
+      "Aprire completamente entrambi i rubinetti",
+      "Verificare la corretta selezione della temperatura",
+      "Assicurarsi che i tubi siano collegati ai rubinetti giusti. Flussare l'acqua",
+      "Assicurarsi che il boiler sia impostato in modo da erogare acqua calda ad una temperatura di almeno 49 °C. Verificare inoltre la capacità di riscaldamento dell'acqua e la velocità di ripristino",
+      "Scollegare i tubi e pulire il filtro a retina. Il filtro a retina potrebbe essere ostruito",
+      "Durante il riempimento della lavatrice, la temperatura dell'acqua potrebbe cambiare dal momento che la funzione di controllo della temperatura controlla la temperatura dell'acqua in entrata. Ciò è normale",
+      "Durante il riempimento della lavatrice, si potrà notare che nel dispenser viene erogata solo acqua calda o solo acqua fredda quando vengono selezionate temperature calde o fredde. Questa è una funzione normale della funzione di controllo automatico della temperatura poiché la lavatrice determina la temperatura dell'acqua",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Al termine del programma gli indumenti sono ancora bagnati",
+    "descrizione": [
+      "Al termine del programma gli indumenti sono ancora bagnati",
+      "Velocità di centrifuga non sufficientemente alta",
+      "Uso di detersivi non ad alta efficienza (HE), che favoriscono la formazione di grumi",
+      "Carico troppo piccolo (uno o due capi) che può sbilanciarsi e non centrifugare correttamente",
+      "Tubo di scarico piegato od ostruito"
+    ],
+    "soluzione": [
+      "Usare le velocità di centrifuga High (Alta) o Extra High (Molto alta)",
+      "Usare detersivi ad alta efficienza (HE) al fine di ridurre la formazione di grumi",
+      "Il carico è troppo piccolo. Carichi di piccole dimensioni (uno o due capi) possono sbilanciarsi e non centrifugare correttamente",
+      "Verificare che il tubo di scarico non sia piegato od ostruito",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Si riscontrano perdite d'acqua",
+    "descrizione": [
+      "Si riscontrano perdite d'acqua",
+      "Sportello non ben chiuso",
+      "Collegamenti dei tubi non correttamente eseguiti",
+      "Estremità del tubo di scarico non correttamente inserita e fissata al sistema di scarico",
+      "Sovraccarico della lavatrice",
+      "Uso di detersivi non ad alta efficienza (HE), che favoriscono la formazione di grumi",
+      "Estremità del tubo di scarico posizionata sul pavimento oppure tubo di scarico ostruito",
+      "Qualcosa rimasto impigliato tra lo sportello ed il diaframma (può causare perdite o danni al diaframma)"
+    ],
+    "soluzione": [
+      "Verificare che lo sportello sia ben chiuso",
+      "Assicurarsi che tutti i collegamenti dei tubi siano correttamente eseguiti",
+      "Assicurarsi che una estremità del tubo di scarico sia correttamente inserita e fissata al sistema di scarico",
+      "Evitare il sovraccarico della lavatrice",
+      "Usare detersivi ad alta efficienza (HE) al fine di prevenire la formazione di grumi",
+      "Controllare il collegamento del tubo di scarico: assicurarsi che l'estremità del tubo di scarico non sia posizionata sul pavimento; verificare che il tubo di scarico non sia ostruito",
+      "Controllare che non vi sia nulla impigliato tra lo sportello ed il diaframma: se qualcosa è rimasto impigliato tra lo sportello ed il diaframma, potrà causare perdite o danni al diaframma",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Odore",
+    "descrizione": [
+      "Odore",
+      "Accumulo di eccessivi residui di detersivo nelle cavità, che possono causare l'emanazione di odori sgradevoli"
+    ],
+    "soluzione": [
+      "Si sono accumulati eccessivi residui di detersivo nelle cavità che possono causare l'emanazione di odori sgradevoli",
+      "Eseguire regolari programmi di risciacquo al fine di sanificare la lavatrice",
+      "Pulire la guarnizione dello sportello (diaframma)",
+      "Asciugare l'interno della lavatrice al termine di un programma",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Non si nota l'emissione di bolle (solo nei modelli con emissione di bolle)",
+    "descrizione": [
+      "Non si nota l'emissione di bolle (solo nei modelli con emissione di bolle)",
+      "Cestello molto pieno",
+      "Indumenti molto sporchi"
+    ],
+    "soluzione": [
+      "Potrebbe non risultare possibile notare le bolle qualora il cestello sia molto pieno",
+      "Gli indumenti molto sporchi potrebbero non generare bolle",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sul display compare il messaggio che la vaschetta del dispenser è aperta",
+    "descrizione": [
+      "Sul display compare un messaggio per avvisare che la vaschetta del dispenser è aperta",
+      "Vaschetta del detersivo non correttamente chiusa"
+    ],
+    "soluzione": [
+      "Controllare la corretta chiusura della vaschetta del detersivo: aprire e richiudere la vaschetta del detersivo; assicurarsi che sia correttamente chiusa",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Tempo di lavaggio maggiorato",
+    "descrizione": [
+      "Tempo di lavaggio maggiorato",
+      "Il tempo di lavaggio effettivo può differire dal tempo inizialmente stimato visualizzato sul pannello di controllo durante la selezione del programma"
+    ],
+    "soluzione": [
+      "Il tempo di lavaggio effettivo può differire dal tempo inizialmente stimato visualizzato sul pannello di controllo durante la selezione del programma",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Macchie dei vestiti",
+    "descrizione": [
+      "Macchie dei vestiti",
+      "Ammorbidente per tessuti versato direttamente sugli indumenti: può lasciare macchie (ad esempio macchie di olio o sporco resistente) difficili da rimuovere"
+    ],
+    "soluzione": [
+      "Non versare l'ammorbidente per tessuti direttamente sugli indumenti. Versando l'ammorbidente direttamente sugli indumenti può lasciare macchie (ad esempio macchie di olio o sporco resistente) che possono essere difficili da rimuovere",
+      "Se l'errore persiste, contattare un Centro di assistenza autorizzato (il numero è riportato sull'etichetta fissata al prodotto)"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Pulire il filtro di scarico",
+    "descrizione": [
+      "L'acqua non viene drenata",
+      "Tubo di scarico congelato od ostruito",
+      "Tubo di scarico non posizionato correttamente in base al tipo di collegamento effettuato",
+      "Filtro detriti ostruito",
+      "Tubo di scarico non dritto per tutto il percorso fino allo scarico",
+      "Il messaggio compare anche dopo 100 lavaggi come promemoria di pulizia del filtro"
+    ],
+    "soluzione": [
+      "Verificare che il tubo di scarico non sia congelato od ostruito",
+      "Verificare che il tubo di scarico sia posizionato correttamente, in base al tipo di collegamento effettuato",
+      "Pulire il filtro detriti poiché potrebbe essere ostruito",
+      "Verificare che il tubo di scarico sia dritto per tutto il percorso fino allo scarico",
+      "Attenzione: dopo la pulizia verificare che il tappo del filtro sia chiuso correttamente e che il filtro sia inserito correttamente, altrimenti sussiste il pericolo di perdite o malfunzionamento",
+      "Se il codice informativo persiste, rivolgersi al Centro assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Controllare il rubinetto di mandata dell'acqua e riavviare",
+    "descrizione": [
+      "L'acqua non viene erogata",
+      "Rubinetti dell'acqua chiusi o congelati",
+      "Tubazioni dell'acqua ostruite",
+      "Pressione dell'acqua insufficiente",
+      "Rubinetti dell'acqua calda e fredda non correttamente collegati",
+      "Filtro a retina ostruito"
+    ],
+    "soluzione": [
+      "Verificare che i rubinetti dell'acqua siano aperti",
+      "Verificare che le tubazioni dell'acqua non siano ostruite",
+      "Verificare che i rubinetti dell'acqua non siano congelati",
+      "Verificare che la lavatrice stia operando con sufficiente pressione dell'acqua",
+      "Verificare che i rubinetti dell'acqua calda e fredda siano correttamente collegati",
+      "Pulire il filtro a retina poiché potrebbe essere ostruito",
+      "Tutti i tasti vengono disabilitati per 3 minuti dopo la comparsa del codice informativo",
+      "Alla comparsa del messaggio \"Controllare il rubinetto di mandata dell'acqua e riavviare\", la macchina eseguirà uno scarico dell'acqua per 3 minuti. Nel frattempo, il tasto Accensione verrà disabilitato",
+      "Se il codice informativo persiste, rivolgersi ad un Centro di assistenza autorizzato Samsung"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Collegare correttamente gli allacci di acqua calda/fredda",
+    "descrizione": [
+      "Allacci dell'acqua calda/fredda non collegati correttamente",
+      "Tubo dell'acqua fredda collegato al rubinetto dell'acqua calda: il bucato potrebbe deformarsi durante l'uso di alcuni programmi di lavaggio"
+    ],
+    "soluzione": [
+      "Verificare che il tubo dell'acqua fredda sia saldamente collegato al rubinetto dell'acqua fredda. Se il tubo è collegato al rubinetto dell'acqua calda, il bucato potrebbe deformarsi durante l'uso di alcuni programmi di lavaggio",
+      "Se il codice informativo persiste, rivolgersi ad un Centro di assistenza autorizzato Samsung"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Ridistribuire il carico sbilanciato e riavviare",
+    "descrizione": [
+      "La centrifuga non si attiva",
+      "Bucato non inserito in modo uniforme",
+      "Lavatrice non installata su una superficie piana e stabile",
+      "Carico costituito da un solo capo (es. accappatoio o jeans): il risultato della centrifuga potrebbe non essere soddisfacente"
+    ],
+    "soluzione": [
+      "Assicurarsi che il bucato sia inserito in modo uniforme",
+      "Verificare che la lavatrice sia installata su una superficie piana e stabile",
+      "Ridistribuire il carico. Se il carico è costituito da un solo capo, ad esempio un accappatoio o un paio di jeans, il risultato finale della centrifuga potrebbe non essere soddisfacente e sul display verrà visualizzato il messaggio \"Ridistribuire il carico sbilanciato e riavviare\"",
+      "Se il codice informativo persiste, rivolgersi ad un Centro di assistenza autorizzato Samsung"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Chiudere lo sportello della lavatrice e riprovare",
+    "descrizione": [
+      "Funzionamento della lavatrice con lo sportello aperto",
+      "Sportello non ben chiuso",
+      "Indumento rimasto impigliato nello sportello"
+    ],
+    "soluzione": [
+      "Verificare che lo sportello sia ben chiuso",
+      "Assicurarsi che non sia rimasto impigliato alcun indumento nello sportello",
+      "Se il codice informativo persiste, rivolgersi ad un Centro di assistenza autorizzato Samsung"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "OC",
+    "descrizione": [
+      "L'acqua fuoriesce"
+    ],
+    "soluzione": [
+      "Riavviare dopo la centrifuga",
+      "Se il codice informativo persiste, rivolgersi ad un Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "LC, LC1",
+    "descrizione": [
+      "Controllare il collegamento del tubo di scarico",
+      "Estremità del tubo di scarico posizionata sul pavimento",
+      "Tubo di scarico ostruito"
+    ],
+    "soluzione": [
+      "Assicurarsi che l'estremità del tubo di scarico non sia posizionata sul pavimento",
+      "Verificare che il tubo di scarico non sia ostruito",
+      "Se il codice informativo persiste, rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "3C",
+    "descrizione": [
+      "Controllare il funzionamento del motore del cestello"
+    ],
+    "soluzione": [
+      "Provare a riavviare il programma",
+      "Se il codice informativo persiste, rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "3CP",
+    "descrizione": [
+      "Verificare il controllo elettronico"
+    ],
+    "soluzione": [
+      "Provare a riavviare il programma",
+      "Se il codice informativo persiste, rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "UC",
+    "descrizione": [
+      "Verificare il funzionamento del motore del cestello",
+      "Alimentazione elettrica da controllare"
+    ],
+    "soluzione": [
+      "Controllare la corretta alimentazione",
+      "Se il codice informativo persiste, rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "UC",
+    "descrizione": [
+      "Rilevata una tensione bassa"
+    ],
+    "soluzione": [
+      "Verificare che il cavo di alimentazione sia saldamente collegato",
+      "Se il codice informativo persiste, rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "HC",
+    "descrizione": [
+      "Controllo temperatura elevata riscaldamento"
+    ],
+    "soluzione": [
+      "Se il codice informativo persiste, rivolgersi al Centro di assistenza autorizzato"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "1C",
+    "descrizione": [
+      "Il sensore di livello dell'acqua non funziona correttamente"
+    ],
+    "soluzione": [
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste, rivolgersi al Centro assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "AC",
+    "descrizione": [
+      "Verificare la comunicazione tra la scheda madre (PBA) principale e quella secondaria"
+    ],
+    "soluzione": [
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste, rivolgersi al Centro assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "8C",
+    "descrizione": [
+      "Il sensore MEMS non funziona correttamente"
+    ],
+    "soluzione": [
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste, rivolgersi al Centro assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "AC6",
+    "descrizione": [
+      "Verificare la comunicazione tra la scheda madre (PBA) principale e quella dell'invertitore"
+    ],
+    "soluzione": [
+      "In base allo stato, l'apparecchio potrebbe tornare automaticamente al normale funzionamento",
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste, rivolgersi al Centro assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "DC1",
+    "descrizione": [
+      "Il blocco/sblocco dello sportello principale non funziona regolarmente"
+    ],
+    "soluzione": [
+      "Spegnere la lavatrice e riavviare il programma",
+      "Se il codice informativo persiste, rivolgersi al Centro assistenza clienti"
+    ],
+    "numero_assistenza": "800-SAMSUNG(800-7267864)"
+  }
+]
