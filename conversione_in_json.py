@@ -1,69 +1,77 @@
 import json
 import os
 import re
-import pandas as pd 
+import pandas as pd
 
 CARTELLA_EXCEL = "data/excel"
 CARTELLA_JSON = "data/json"
+
 os.makedirs(CARTELLA_JSON, exist_ok=True)
 
-def pulisci_testo (valore):#rimuove spazi inutili e gestisce eventali celle vuote
+# Funzione per pulire il testo rimuovendo spazi bianchi e gestendo valori NaN
+
+def pulisci_testo(valore):
     if pd.isna(valore):
         return ""
     return str(valore).strip()
 
-def normalizza_assistenza (valore): #uniforma i due formati del numero verde Samsung
-    val = pulisci_testo(valore) #Pulisce il testo rimuovendo spazi bianchi e gestendo valori NaN    
-    if "800-SAMSUNG" in val.upper():#Controlla se il testo contiene la stringa "800-SAMSUNG" (ignorando maiuscole/minuscole)
-        return "800-SAMSUNG(800-7267864)"#Restituisce sempre lo syesso formato standard per Samsung
-    return val #Per le altre marche, restituisce il numero così com'è, senza modifiche.
 
-def dividi_pipe (testo): #trasforma le frasi separate dal simbolo "|" in un elemento ordinato
-    if not testo: #se il testo è vuoto...
-        return [] #...restituisce una lista vuota
-    return [parte.strip()for parte in testo.split("|") if parte.strip()]
+#Uniforma i dati del numero verde Samsung
 
-def processa_excel (percorso_excel): 
-    df = pd.read_excel(percorso_excel, sheet_name="Errori") #legge il foglio chiamato 'Errori' dal file Excel indicato e lo carica in una tabella (DataFrame)
-    df.columns = [c.strip().lower() for c in df.columns]
-    
-    lista_errori = [] #crea una lista vuota che conterrà tutti gli errori del file excel
-    for _, riga in df.iterrows(): #scorre il file excel riga per riga # type: ignore
+def normalizza_assistenza(valore):
+    val=pulisci_testo(valore)
+    if "800-SAMSUNG" in val.upper():
+        return "800-SAMSUNG (800 726 7864)"
+    return val
+
+#Trasforma le frasi separate dal simbolo '|' in un elenco ordinato
+
+def dividi_pipe(testo):
+    if not testo:
+        return []
+    return [parte.strip() for parte in testo.split('|') if parte.strip()]
+
+#Legge il foglio chiamato "Errori"dal file Excel e lo carica in una tabella
+
+def processa_excel(percorso_excel):
+    df= pd.read_excel(percorso_excel, sheet_name="Errori")
+    df.columns=[c.strip().lower() for c in df.columns]
+    lista_errori=[]
+    for _, riga in df.iterrows():
         lista_errori.append({
-            "elettrodomestico": pulisci_testo(riga.get("elettrodomestico")), #estrae e pulische la categoria
-            "marca": pulisci_testo(riga.get("marca")), #estrae e pulisce la marca
-            "errore": pulisci_testo(riga.get("errore")), #estrae e pulisce l'errore
-            "descrizione": dividi_pipe (#trasforma la descrizione in una lista di frasi separate
-            pulisci_testo(riga.get("descrizione dell'errore")) #legge e pulisce la colonna 'descrizione dell'errore'
-            ),
-            "soluzione": dividi_pipe( #trasforma i passaggi della soluzione in una lista ordinata
-            pulisci_testo(riga.get("soluzione")) 
-             ),
-            "numero_assistenza": normalizza_assistenza( #uniforma il numero verde del produttore
-            riga.get("numero dell'assistenza")
-             ),
-    })
-    prima_categoria = lista_errori[0]["elettrodomestico"].split()[0].lower() #prede la prima parola del primo elettrodomestico in minuscolo per dare il nome al file (es.frigorifero)
-    nome_file = re.sub(r"[^a-z0-9_/-]","_", prima_categoria) + ".json" #sostituisce eventuali caratteri non validi con "_" e aggiunge l'estensione .json
-    percorso_output = os.path.join(CARTELLA_JSON, nome_file)#unisce il percorso della cartella di destinazione con il nome del file (Es. 'data/json/frigorifero.json')
+            "elettrodomestico":pulisci_testo(riga.get("elettrodomestico")),
+            "marca":pulisci_testo(riga.get("marca")),
+            "errore":pulisci_testo(riga.get("errore")),
+            "descrizione": dividi_pipe(pulisci_testo(riga.get("descrizione dell'errore"))),
+            "soluzione":dividi_pipe(pulisci_testo(riga.get("soluzione"))),
+            "numero_assistenza":normalizza_assistenza(riga.get("numero assistenza")),
+        })
 
-    with open(percorso_output, "w", encoding="utf-8") as f: #apre (o crea) il file json in modalità scrittura ('w'w)usando la codifica UTF-8 per mantenere gli accenti italiani
-        json.dump(lista_errori, f, ensure_ascii=False, indent=2)#scrive la lista di errori nel file JSON formattandola con indentazione di 2 spazi e caratteri accentati leggibili
-    print(f"Creato{percorso_output} con {len(lista_errori)} errori!")
+    #Conversione in JSON
+    
+    prima_categoria= lista_errori[0]["elettrodomestico"].split()[0].lower()
+    nome_file= re.sub(r"[^a-z0-9\-]","-", prima_categoria)+".json"
+    percorso_output= os.path.join(CARTELLA_JSON, nome_file)
+
+    with open(percorso_output,"w",encoding="utf-8") as f:
+        json.dump(lista_errori, f, ensure_ascii=False, indent=2)
+
+    print(f"Creato {percorso_output} con {len(lista_errori)} errori!")
+
+#Crea una lista co  tutti i file Excel nella cartella 'data/excel' che finiscono con '.xlsx'(ignorando file temporanei '~$')
 
 def main():
-    files =  [ f
-        for f in os.listdir(CARTELLA_EXCEL)
-        if f.endswith(".xlsx") and not f.startswith("~$")
-    ]
+    files=[f
+           for f in os.listdir(CARTELLA_EXCEL)
+           if f.endswith(".xlsx") and not f.startswith("~$")
+           ]
     if not files:
-            print(f"Attenzione_ nessun file .xlsx trovato in {CARTELLA_EXCEL}")
-            return
+        print("Attenzione: nessun file Excel trovato in {CARTELLA_EXCEL}")
+        return 
+
     for file in files:
         processa_excel(os.path.join(CARTELLA_EXCEL, file))
 
 
-if __name__== "__main__":
+if __name__=="__main__":
     main()
-   
-
