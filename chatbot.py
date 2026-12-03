@@ -95,22 +95,22 @@ def main ():
     intestazione = " | ". join(dettagli)
 
     while True:
-       domanda = input("\nTu: ").strip()
-       if domanda.lower() in ["esci", "exit", "quit"]:
-        print("A presto!")
-        break
-       if not domanda:
-        continue
-
-    query_ricerca = f"{elettrodomestico} {marca} {domanda}".strip()
-    contesto = cerca_nel_db(collezione, query_ricerca, marca = marca, elettrodomestico = elettrodomestico)
-        
-    print("\nRicerca nei manuali e generazione diagnosi in corso...\n")
+        domanda = input("\nDescrivi il problema o inserisci il codice errore: ").strip()
+        if domanda.lower() in ["esci", "exit", "quit"]:
+            print("A presto!")
+            break
+        if not domanda:
+            continue
+        messaggio_completo = f"[{intestazione}] {domanda}" if intestazione else domanda
+        query_ricerca = f"{elettrodomestico} {marca} {domanda}".strip()
+        contesto = cerca_nel_db(collezione, query_ricerca, marca = marca, elettrodomestico = elettrodomestico)
+            
+        print("\nRicerca nei manuali e generazione diagnosi in corso...\n")
         risposta = catena.invoke ({
             "contesto": contesto, 
             "cronologia":cronologia,
             "messaggio_completo":messaggio_completo,
-            })
+        })
         cronologia.append(("human", messaggio_completo))
         cronologia.append(("ai", risposta))
 
