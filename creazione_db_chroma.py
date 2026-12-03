@@ -17,7 +17,7 @@ def costruisci_testo_documento(record: dict) -> str:
     descrizione = " ".join(record.get("descrizione", []))
     passaggi = "\n".join(
         f"{i + 1}. {step}"
-        for i, step in enumerate(record.get("soluzione_step", []))
+        for i, step in enumerate(record.get("soluzione", []))
     )
     return (
         f"Elettrodomestico: {record.get('elettrodomestico', '')}\n"
