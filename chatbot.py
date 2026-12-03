@@ -9,6 +9,11 @@ CARTELLA_CHROMA = "data/chroma"      # cartella dove Chroma salva il database
 NOME_COLLEZIONE = "errori_elettrodomestici"
 MODELLO_LLM = "llama3.1"
 
+# --- Configurazione ---------------------------------------------------------
+
+# Istruzioni fisse per Llama: definiscono ruolo, regole di sicurezza e formato
+# della risposta. {contesto} viene sostituito con i documenti recuperati da Chroma.
+
 SYSTEMA_PROMPT = """Sei LetizIA,un assistente virtuale esperto nella diagnosi e riparazione di questi elettrodomestici:lavatrici,frigoriferi,lavastoviglie.
 Rispondi nella stessa lingua usata dall'utente (italiano o inglese).
 
@@ -28,10 +33,15 @@ REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
 CONTESTO RECUPERATO DAL DATABASE:
 {contesto} """
 
+# --- Retrieval --------------------------------------------------------------
+
 def inizializza_retriever():
     client=chromadb.PersistentClient(path=CARTELLA_CHROMA)
     ef= embedding_functions.SentenceTransformerEmbeddingFunction(
         model_name="paraphrase-multilingual-MiniLM-L12-v2")
+
+    # get_collection non crea nulla: dà errore se il database non è stato generato
+    
     collezione=client.get_collection(
     name=NOME_COLLEZIONE,
     embedding_function=ef
@@ -50,6 +60,9 @@ def trova_per_codice(collezione, domanda, where_clause, noti):
     trovati = list(parole & noti)
     if not trovati:
         return []
+
+    # Cerco i documenti con quel codice, rispettando i filtri di marca/elettrodomestico
+
     condizione = {"errore": {"$in": trovati}}
     if where_clause:
         where = {"$and": [condizione, where_clause]}
@@ -58,6 +71,9 @@ def trova_per_codice(collezione, domanda, where_clause, noti):
     return collezione.get(where=where, include=["documents"])["documents"]
 
 def cerca_nel_db(collezione, domanda: str, noti, marca: str = "", elettrodomestico: str = "", n_risultati: int = 5) -> str:
+
+    # Costruisco i filtri sui metadati (solo per i campi che l'utente ha compilato).
+    # I valori sono in minuscolo perché così sono salvati nel database.
 
     filtri = []
     if elettrodomestico.strip():
@@ -85,6 +101,9 @@ def cerca_nel_db(collezione, domanda: str, noti, marca: str = "", elettrodomesti
         return "Nessuna corrispondenza trovata nel database per questa richiesta"
 
     return "\n\n---\n\n".join(documenti)
+
+# --- Generazione ------------------------------------------------------------
+
 def crea_catena_rag():
     llm=ChatOllama(
         model=MODELLO_LLM,
@@ -93,6 +112,8 @@ def crea_catena_rag():
     prompt= ChatPromptTemplate.from_messages([("system",SYSTEMA_PROMPT),("human","{domanda}")])
     catena=prompt | llm | StrOutputParser()
     return catena
+
+# --- Programma principale ---------------------------------------------------
 
 def main():
     print("Avvio di LetizIA in corso...")
@@ -114,6 +135,9 @@ def main():
         print("=" * 60)
         print(risposta)
         print("=" * 60)
+
+# Esegue main() solo se il file viene lanciato direttamente
+# (non quando viene importato da un altro file)
 
 if __name__=="__main__":
     main()
