@@ -5,7 +5,7 @@ from chromadb.utils import embedding_functions
 
 
 CARTELLA_JSON = "data/json"        # JSON generati da conversione_in_json.py
-CARTELLA_CHROMA = "chroma_db"      # cartella dove Chroma salva il database
+CARTELLA_CHROMA = "data/chroma"      # cartella dove Chroma salva il database
 NOME_COLLEZIONE = "errori_elettrodomestici"
 
 #Trasforma un record JSON nel testo che Chroma indicizza.
