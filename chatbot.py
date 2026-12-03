@@ -50,23 +50,17 @@ def trova_per_codice(collezione, domanda, where_clause, noti):
     trovati = list(parole & noti)
     if not trovati:
         return []
-
     condizione = {"errore": {"$in": trovati}}
     if where_clause:
         where = {"$and": [condizione, where_clause]}
     else:
         where = condizione
-
     return collezione.get(where=where, include=["documents"])["documents"]
 
 def cerca_nel_db(collezione, domanda: str, noti, marca: str = "", elettrodomestico: str = "", n_risultati: int = 5) -> str:
 
     filtri = []
     if elettrodomestico.strip():
-
-
-
-
         filtri.append({"elettrodomestico": elettrodomestico.strip().lower()})
     if marca.strip():
         filtri.append({"marca": marca.strip().lower()})
@@ -79,8 +73,6 @@ def cerca_nel_db(collezione, domanda: str, noti, marca: str = "", elettrodomesti
     # 1) Corrispondenza esatta sul codice errore (se la domanda ne contiene uno)
     esatti = trova_per_codice(collezione, domanda, where_clause, noti)
     if esatti:
-
-         print("[debug] trovato per codice esatto")
          return "\n\n---\n\n".join(esatti[:n_risultati])
 
     # 2) Altrimenti ricerca semantica, come prima
@@ -88,8 +80,6 @@ def cerca_nel_db(collezione, domanda: str, noti, marca: str = "", elettrodomesti
     documenti = risultati.get("documents", [[]])[0]
     if not documenti:
         risultati_larghi = collezione.query(query_texts=[domanda], n_results=n_risultati)
-
-
         documenti = risultati_larghi.get("documents", [[]])[0]
     if not documenti:
         return "Nessuna corrispondenza trovata nel database per questa richiesta"
@@ -103,6 +93,7 @@ def crea_catena_rag():
     prompt= ChatPromptTemplate.from_messages([("system",SYSTEMA_PROMPT),("human","{domanda}")])
     catena=prompt | llm | StrOutputParser()
     return catena
+
 def main():
     print("Avvio di LetizIA in corso...")
     collezione = inizializza_retriever()
