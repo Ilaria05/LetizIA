@@ -1,4 +1,5 @@
 import chromadb
+import re 
 from chromadb.utils import embedding_functions
 from langchain_ollama import ChatOllama
 from langchain_core.prompts import ChatPromptTemplate
@@ -8,7 +9,7 @@ CARTELLA_CHROMA = "data/chroma"      # cartella dove Chroma salva il database
 NOME_COLLEZIONE = "errori_elettrodomestici"
 MODELLO_LLM = "llama3.1"
 
-SYSTEMA_PROMPT = """"Sei LetizIA,un assistente virtuale esperto nella diagnosi e riparazione di questi elettrodomestici:lavatrici,frigoriferi,lavastoviglie.
+SYSTEMA_PROMPT = """Sei LetizIA,un assistente virtuale esperto nella diagnosi e riparazione di questi elettrodomestici:lavatrici,frigoriferi,lavastoviglie.
 Rispondi nella stessa lingua usata dall'utente (italiano o inglese).
 
 REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
@@ -37,60 +38,91 @@ def inizializza_retriever():
     )
     return collezione
 
-def cerca_nel_db(collezione, domanda: str, marca: str= "", elettrodomestico: str= "", n_risultati: int= 3) -> str:
-    filtri=[]
+def codici_noti(collezione):
+    """Elenco dei codici errore presenti nel database (es. {"5E", "E15", ...})."""
+    metadati = collezione.get(include=["metadatas"])["metadatas"]
+    return {m["errore"] for m in metadati}
+
+def trova_per_codice(collezione, domanda, where_clause, noti):
+    """Cerca per corrispondenza esatta i codici errore scritti nella domanda."""
+    # Spezzo la domanda in parole maiuscole e tengo solo quelle che sono codici esistenti
+    parole = set(re.findall(r"[A-Z0-9\-]+", domanda.upper()))
+    trovati = list(parole & noti)
+    if not trovati:
+        return []
+
+    condizione = {"errore": {"$in": trovati}}
+    if where_clause:
+        where = {"$and": [condizione, where_clause]}
+    else:
+        where = condizione
+
+    return collezione.get(where=where, include=["documents"])["documents"]
+
+def cerca_nel_db(collezione, domanda: str, noti, marca: str = "", elettrodomestico: str = "", n_risultati: int = 5) -> str:
+
+    filtri = []
     if elettrodomestico.strip():
-        filtri.append({"elettrodomestico":elettrodomestico.strip().lower()})
+
+
+
+
+        filtri.append({"elettrodomestico": elettrodomestico.strip().lower()})
     if marca.strip():
         filtri.append({"marca": marca.strip().lower()})
-    where_clause= None
-    if len(filtri)==1:
-        where_clause= filtri[0]
-    elif len(filtri) >1:
-        where_clause={"$and":filtri}
-    risultati= collezione.query(query_texts=[domanda], n_results=n_risultati, where=where_clause,)
+    where_clause = None
+    if len(filtri) == 1:
+        where_clause = filtri[0]
+    elif len(filtri) > 1:
+        where_clause = {"$and": filtri}
 
-    documenti=risultati.get("documents", [[]])[0]
+    # 1) Corrispondenza esatta sul codice errore (se la domanda ne contiene uno)
+    esatti = trova_per_codice(collezione, domanda, where_clause, noti)
+    if esatti:
+
+         print("[debug] trovato per codice esatto")
+         return "\n\n---\n\n".join(esatti[:n_risultati])
+
+    # 2) Altrimenti ricerca semantica, come prima
+    risultati = collezione.query(query_texts=[domanda], n_results=n_risultati, where=where_clause)
+    documenti = risultati.get("documents", [[]])[0]
     if not documenti:
-        risultati_larghi=collezione.query(query_texts=[domanda],n_results=n_risultati)
-        documenti=risultati_larghi.get("documents",[[]])[0]
+        risultati_larghi = collezione.query(query_texts=[domanda], n_results=n_risultati)
 
+
+        documenti = risultati_larghi.get("documents", [[]])[0]
     if not documenti:
         return "Nessuna corrispondenza trovata nel database per questa richiesta"
 
     return "\n\n---\n\n".join(documenti)
-
 def crea_catena_rag():
     llm=ChatOllama(
         model=MODELLO_LLM,
         temperature=0.2,
     )
-
     prompt= ChatPromptTemplate.from_messages([("system",SYSTEMA_PROMPT),("human","{domanda}")])
     catena=prompt | llm | StrOutputParser()
-
     return catena
-
 def main():
     print("Avvio di LetizIA in corso...")
-    collezione= inizializza_retriever()
-    catena=crea_catena_rag()
+    collezione = inizializza_retriever()
+    catena = crea_catena_rag()
+    noti = codici_noti(collezione)          # <-- nuovo
     print("LetizIA è pronta! Scrivi 'esci' per terminare.\n")
-
     while True:
-        elettrodomestico=input("Elettrodomestico (es. lavatrice, frigorifero, lavastoviglie o Invio per saltare):")
-        marca= input("Marca (es.Samasung,Bosch,LG o Invio per saltare):")
-        domanda=input("Descrivi il problema o inserisci il codice errore:")
-
-        if domanda.strip().lower() in ["esci","exit","quit"]:
+        domanda = input("Descrivi il problema o inserisci il codice errore (o 'esci'): ").strip()
+        if domanda.lower() in ["esci", "exit", "quit"]:
             print("A presto!")
 
-        print("\nRicerca nei manuali e generazione diagnosi in corso... \n")
-        contesto=cerca_nel_db(collezione,domanda,marca=marca,elettrodomestico=elettrodomestico)
-        risposta=catena.invoke({"contesto":contesto, "domanda":domanda})
-        print("="*60)
+            break
+        elettrodomestico = input("Elettrodomestico (lavatrice, frigorifero, lavastoviglie o Invio per saltare): ")
+        marca = input("Marca (es. Samsung, Bosch, LG o Invio per saltare): ")
+        print("\nRicerca nei manuali e generazione diagnosi in corso...\n")
+        contesto = cerca_nel_db(collezione, domanda, noti, marca=marca, elettrodomestico=elettrodomestico)
+        risposta = catena.invoke({"contesto": contesto, "domanda": domanda})
+        print("=" * 60)
         print(risposta)
-        print("="*60)
+        print("=" * 60)
 
 if __name__=="__main__":
     main()
