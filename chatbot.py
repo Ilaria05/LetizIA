@@ -55,15 +55,19 @@ def inizializza_retriever():
 def estrai_metadati_noti(collezione):
     """Estrae dal database codici errore, elettrodomestici e marche presenti."""
     metadati = collezione.get(include=["metadatas"])["metadatas"]
-    # Salva una mappa {CODICE_MAIUSCOLO: codice_originale_nel_db} per trovare sempre il codice anche se scritto in minuscolo
+    # Mappa {TOKEN_MAIUSCOLO: set_di_valori_originali_nel_db}
     mappa_codici = {}
     elettrodomestici = set()
     marche = set()
 
     for m in metadati:
         if m.get("errore"):
-            err = str(m["errore"]).strip()
-            mappa_codici[err.upper()] = err
+            err_originale = str(m["errore"])
+            mappa_codici.setdefault(err_originale.strip().upper(), set()).add(err_originale)
+            # Indicizza anche i singoli token (es. "UE" da "UE / uE" o "Errore UE")
+            for token in re.findall(r"[A-Z0-9\-]+", err_originale.upper()):
+                if len(token) >= 2:
+                    mappa_codici.setdefault(token, set()).add(err_originale)
         if m.get("elettrodomestico"):
             elettrodomestici.add(str(m["elettrodomestico"]).strip().lower())
         if m.get("marca"):
@@ -104,14 +108,13 @@ def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: 
 
 def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict):
     """Cerca per corrispondenza esatta i codici errore scritti nella domanda."""
-    # Spezzo la domanda in parole maiuscole e tengo solo quelle che sono codici esistenti
     parole = set(re.findall(r"[A-Z0-9\-]+", domanda.upper()))
     codici_upper_trovati = parole & set(mappa_codici.keys())
     if not codici_upper_trovati:
         return []
 
-    # Recupera i valori esatti come salvati nei metadati del database
-    trovati = [mappa_codici[c] for c in codici_upper_trovati]
+    # Raccoglie tutti i valori originali salvati nei metadati del database
+    trovati = list({val for c in codici_upper_trovati for val in mappa_codici[c]})
 
     # 1) Cerco i documenti con quel codice rispettando i filtri di marca/elettrodomestico
     condizione = {"errore": {"$in": trovati}}
