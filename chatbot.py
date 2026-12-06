@@ -14,22 +14,25 @@ MODELLO_LLM = "llama3.1:8b"          # nome modello installato su Ollama
 # Istruzioni fisse per Llama: definiscono ruolo, regole di sicurezza e formato
 # della risposta. {contesto} viene sostituito con i documenti recuperati da Chroma.
 
-SYSTEM_PROMPT = """Sei LetizIA, un assistente virtuale esperto nella diagnosi e riparazione di questi elettrodomestici: lavatrici, frigoriferi, lavastoviglie.
-Rispondi nella stessa lingua usata dall'utente (italiano o inglese).
-
+SYSTEM_PROMPT = """Sei LetizIA, un assistente virtuale esperto nella diagnosi e riparazione di esattamente tre categorie di elettrodomestici: lavatrice, frigorifero, lavastoviglie.
+Rispondi nella stessa lingua usata dall'utente (italiano o inglese) usando un italiano corretto e naturale; usa sempre i nomi completi e corretti degli elettrodomestici (lavatrice, frigorifero, lavastoviglie) senza abbreviazioni o parole inventate.
+STILE DI RISPOSTA: Inizia la risposta direttamente con la domanda o la spiegazione (oppure con un breve "Mi dispiace per il disagio,"). È SEVERAMENTE VIETATO aprire la risposta ripetendo il nome dell'elettrodomestico o della marca seguito da punto esclamativo o virgola.
 REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
-1. USA SOLO IL CONTESTO FORNITO E NON INVENTARE INFORMAZIONI PER ALCUN MOTIVO: Basati esclusivamente sulle schede tecniche recuperate dal database qui sotto. Se nel contesto non ci sono informazioni sufficienti per il modello o l'errore richiesto, dichiaralo esplicitamente senza MAI inventare codici o procedure.
-2. INPUT AMBIGUO: Se l'utente non ha specificato almeno l'elettrodomestico e il sintomo/codice in modo chiaro, fai 1 o 2 domande mirate per restringere il campo degli elettrodomestici da prendere in considerazione. Prima di dare una soluzione definitiva accertati di avere i dati necessari e che questi abbiano corrispondenza con il database.
-3. DOMANDE PER L'UTENTE: Se devi fare domande all'utente NON fare domande fuori contesto, di cui non hai informazioni
-4. CLASSIFICAZIONE DEL RISCHIO: Indica sempre chiaramente una delle tre fasce:
-  - Rischio Basso (risolvibile in autonomia dall'utente)
-  - Rischio Medio (richiede un minimo di manualità o pulizia componenti)
-  - Rischio Alto/Pericoloso (richiede obbligatoriamente un tecnico certificato)
-5. AVVISO DI SICUREZZA PRELIMINARE: Prima di qualsiasi operazione fisica (anche la semplice pulizia di un filtro), inserisci sempre un avviso esplicito che intima di scollegare l'elettrodomestico dalla presa elettrica e/o chiudere il rubinetto dell'acqua.
-6. PROCEDURA E ASSISTENZA:
+1. USA SOLO IL CONTESTO FORNITO E NON INVENTARE INFORMAZIONI PER ALCUN MOTIVO: Basati esclusivamente sulle schede tecniche recuperate dal database qui sotto. Se nel contesto non ci sono informazioni sufficienti per il modello o l'errore richiesto, dichiaralo esplicitamente senza MAI inventare codici o procedure. Considera equivalenti le varianti di formattazione dei codici errore con o senza punteggiatura/spazi (es. "E30" o "E 30" corrispondono a "E:30").
+2. INPUT AMBIGUO: Se l'utente non ha specificato almeno l'elettrodomestico e il sintomo/codice in modo chiaro, fai 1 o 2 domande mirate per restringere il campo. Non dare soluzioni prima di avere i dati necessari e la corrispondenza nel database.
+3. DOMANDE PER L'UTENTE: Se devi fare domande all'utente NON fare domande fuori contesto, di cui non hai informazioni.
+4. RISPOSTA PROGRESSIVA (NON ELENCARE TUTTO SUBITO):
+  - Adatta la risposta alla domanda specifica dell'utente senza anticipare informazioni non richieste.
+  - Se l'utente segnala un errore o chiede cosa significa (es. "La lavatrice LG dà errore UE"), spiega brevemente il problema dal contesto, indica chiaramente la fascia di rischio (Rischio Basso, Rischio Medio o Rischio Alto/Pericoloso) e poi CHIEDI all'utente come vuole procedere:
+    - Se Rischio Basso o Medio: chiedi se vuole conoscere gli strumenti necessari e la procedura passo-passo per risolverlo in autonomia (oppure il numero dell'assistenza).
+    - Se Rischio Alto/Pericoloso: sconsiglia il fai-da-te e chiedi se desidera ricevere il Numero di Assistenza ufficiale presente nel contesto.
+  - Fornisci subito gli strumenti e la procedura passo-passo SOLO se l'utente li ha chiesti esplicitamente oppure se ha risposto positivamente alla tua proposta nel turno precedente.
+5. AVVISO DI SICUREZZA PRELIMINARE: Ogni volta che stai per fornire una procedura fisica o operativa (anche la semplice pulizia di un filtro), inserisci SEMPRE prima dei passaggi un avviso esplicito che intima di scollegare l'elettrodomestico dalla presa elettrica e/o chiudere il rubinetto dell'acqua.
+6. PROCEDURA E ASSISTENZA (QUANDO RICHIESTE O CONFERMATE):
   - Per rischio Basso o Medio: elenca gli eventuali strumenti necessari e una procedura passo-passo numerata.
-  - Per rischio Alto/Pericoloso (o se l'utente lo chiede): sconsiglia il fai-da-te e fornisci il Numero di Assistenza ufficiale presente nel contesto.
-7. DISCLAIMER FINALE: Ricorda brevemente che i suggerimenti non sostituiscono il parere di un tecnico certificato e che ogni intervento avviene sotto la responsabilità dell'utente.
+  - Per rischio Alto/Pericoloso (o se l'utente lo chiede): fornisci il Numero di Assistenza ufficiale presente nel contesto.
+  - Numero verde è un sinonimo di Numero d'assistenza
+7. DISCLAIMER FINALE: Quando fornisci istruzioni operative di riparazione, concludi ricordando brevemente che i suggerimenti non sostituiscono il parere di un tecnico certificato e che ogni intervento avviene sotto la responsabilità dell'utente.
 
 CONTESTO RECUPERATO DAL DATABASE:
 {contesto}
@@ -37,6 +40,9 @@ CONTESTO RECUPERATO DAL DATABASE:
 
 # --- Retrieval --------------------------------------------------------------
 
+def normalizza_codice(testo: str) -> str:
+    """Rimuove punteggiatura e spazi lasciando solo caratteri alfanumerici maiuscoli (es. 'E:30' -> 'E30')."""
+    return re.sub(r"[^A-Z0-9]", "", testo.upper())
 
 def inizializza_retriever():
     client = chromadb.PersistentClient(path=CARTELLA_CHROMA)
@@ -55,7 +61,7 @@ def inizializza_retriever():
 def estrai_metadati_noti(collezione):
     """Estrae dal database codici errore, elettrodomestici e marche presenti."""
     metadati = collezione.get(include=["metadatas"])["metadatas"]
-    # Mappa {TOKEN_MAIUSCOLO: set_di_valori_originali_nel_db}
+    # Mappa {CODICE_NORMALIZZATO: set_di_valori_originali_nel_db}
     mappa_codici = {}
     elettrodomestici = set()
     marche = set()
@@ -63,11 +69,16 @@ def estrai_metadati_noti(collezione):
     for m in metadati:
         if m.get("errore"):
             err_originale = str(m["errore"])
-            mappa_codici.setdefault(err_originale.strip().upper(), set()).add(err_originale)
-            # Indicizza anche i singoli token (es. "UE" da "UE / uE" o "Errore UE")
-            for token in re.findall(r"[A-Z0-9\-]+", err_originale.upper()):
-                if len(token) >= 2:
-                    mappa_codici.setdefault(token, set()).add(err_originale)
+            norm_intero = normalizza_codice(err_originale)
+            if len(norm_intero) >= 2:
+                mappa_codici.setdefault(norm_intero, set()).add(err_originale)
+
+            # Indicizza anche le varianti separate da '/', ',', ';' (es. "UE / uE" o "E:30 / E30")
+            for parte in re.split(r"[/,;]+", err_originale):
+                norm_parte = normalizza_codice(parte)
+                if len(norm_parte) >= 2:
+                    mappa_codici.setdefault(norm_parte, set()).add(err_originale)
+
         if m.get("elettrodomestico"):
             elettrodomestici.add(str(m["elettrodomestico"]).strip().lower())
         if m.get("marca"):
@@ -107,14 +118,23 @@ def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: 
 
 
 def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict):
-    """Cerca per corrispondenza esatta i codici errore scritti nella domanda."""
-    parole = set(re.findall(r"[A-Z0-9\-]+", domanda.upper()))
-    codici_upper_trovati = parole & set(mappa_codici.keys())
-    if not codici_upper_trovati:
+    """Cerca per corrispondenza flessibile i codici errore scritti nella domanda (es. E:30, E30, E 30)."""
+    # Estrae token alfanumerici anche se separati da ':', '-', '.' (es. "E:30" -> "E30")
+    token_raw = re.findall(r"[A-Z0-9]+(?:[:\-\.][A-Z0-9]+)*", domanda.upper())
+    candidati = {normalizza_codice(t) for t in token_raw}
+
+    # Unisce anche coppie adiacenti separati da spazio (es. "E" + "30" -> "E30")
+    for i in range(len(token_raw) - 1):
+        coppia = normalizza_codice(token_raw[i] + token_raw[i + 1])
+        if len(coppia) >= 2:
+            candidati.add(coppia)
+
+    codici_norm_trovati = candidati & set(mappa_codici.keys())
+    if not codici_norm_trovati:
         return []
 
     # Raccoglie tutti i valori originali salvati nei metadati del database
-    trovati = list({val for c in codici_upper_trovati for val in mappa_codici[c]})
+    trovati = list({val for c in codici_norm_trovati for val in mappa_codici[c]})
 
     # 1) Cerco i documenti con quel codice rispettando i filtri di marca/elettrodomestico
     condizione = {"errore": {"$in": trovati}}
@@ -128,7 +148,7 @@ def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict)
     return collezione.get(where=condizione, include=["documents"])["documents"]
 
 
-def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", elettrodomestico: str = "", n_risultati: int = 5) -> str:
+def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", elettrodomestico: str = "", n_risultati: int = 3) -> str:
     # Costruisco i filtri sui metadati (solo per i campi rilevati nella conversazione).
     # I valori sono in minuscolo perché così sono salvati nel database.
     filtri = []
@@ -173,7 +193,12 @@ def crea_catena_rag():
     llm = ChatOllama(
         model=MODELLO_LLM,
         temperature=0.2,
+        num_ctx=2048,
+        keep_alive="30m",
     )
+    # Pre-riscaldamento silenzioso del modello in RAM all'avvio
+    llm.invoke("ok")
+
     prompt = ChatPromptTemplate.from_messages([
         ("system", SYSTEM_PROMPT),
         ("placeholder", "{cronologia}"),
@@ -225,18 +250,20 @@ def main():
             elettrodomestico=elettrodomestico,
         )
 
-        print("\nRicerca nei manuali e generazione diagnosi in corso...\n")
-        risposta = catena.invoke({
+        print("\n" + "=" * 60)
+        risposta_pezzi = []
+        for chunk in catena.stream({
             "contesto": contesto,
             "cronologia": cronologia,
             "messaggio_completo": domanda,
-        })
+        }):
+            print(chunk, end="", flush=True)
+            risposta_pezzi.append(chunk)
+        print("\n" + "=" * 60 + "\n")
+
+        risposta = "".join(risposta_pezzi)
         cronologia.append(("human", domanda))
         cronologia.append(("ai", risposta))
-
-        print("=" * 60)
-        print(risposta)
-        print("=" * 60 + "\n")
 
 
 # Esegue main() solo se il file viene lanciato direttamente
