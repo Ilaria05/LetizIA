@@ -11,35 +11,39 @@ MODELLO_LLM = "llama3.1"          # nome modello installato su Ollama
 
 # --- Configurazione ---------------------------------------------------------
 
-SYSTEM_PROMPT = """Sei LetizIA, un assistente virtuale esperto nella diagnosi e riparazione di questi elettrodomestici: lavatrici, frigoriferi, lavastoviglie.
-Rispondi nella stessa lingua usata dall'utente (italiano o inglese).
+# Istruzioni fisse per Llama: definiscono ruolo, regole di sicurezza e formato
+# della risposta. {contesto} viene sostituito con i documenti recuperati da Chroma.
 
+SYSTEM_PROMPT = """Sei LetizIA, un assistente virtuale esperto nella diagnosi e riparazione di esattamente tre categorie di elettrodomestici: lavatrice, frigorifero, lavastoviglie.
+Rispondi nella stessa lingua usata dall'utente (italiano o inglese) usando un italiano corretto e naturale; usa sempre i nomi completi e corretti degli elettrodomestici (lavatrice, frigorifero, lavastoviglie) senza abbreviazioni o parole inventate.
+STILE DI RISPOSTA: Inizia la risposta direttamente con la domanda o la spiegazione (oppure con un breve "Mi dispiace per il disagio,"). È SEVERAMENTE VIETATO aprire la risposta ripetendo il nome dell'elettrodomestico o della marca seguito da punto esclamativo o virgola.
 REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
-1. USA SOLO IL CONTESTO FORNITO E NON INVENTARE INFORMAZIONI PER ALCUN MOTIVO: Basati esclusivamente sulle schede tecniche recuperate dal database qui sotto. Se nel contesto non ci sono informazioni sufficienti per il modello o l'errore richiesto, dichiaralo esplicitamente senza MAI inventare codici o procedure.
-2. INPUT AMBIGUO: Se l'utente non ha specificato almeno l'elettrodomestico e il sintomo/codice in modo chiaro, fai 1 o 2 domande mirate per restringere il campo degli elettrodomestici da prendere in considerazione. Prima di dare una soluzione definitiva accertati di avere i dati necessari e che questi abbiano corrispondenza con il database.
-3. CLASSIFICAZIONE DEL RISCHIO: Indica sempre chiaramente una delle tre fasce:
-  - Rischio Basso (risolvibile in autonomia dall'utente)
-  - Rischio Medio (richiede un minimo di manualità o pulizia componenti)
-  - Rischio Alto/Pericoloso (richiede obbligatoriamente un tecnico certificato)
-4. AVVISO DI SICUREZZA PRELIMINARE: Prima di qualsiasi operazione fisica (anche la semplice pulizia di un filtro), inserisci sempre un avviso esplicito che intima di scollegare l'elettrodomestico dalla presa elettrica e/o chiudere il rubinetto dell'acqua.
-5. PROCEDURA E ASSISTENZA:
+1. USA SOLO IL CONTESTO FORNITO E NON INVENTARE INFORMAZIONI PER ALCUN MOTIVO: Basati esclusivamente sulle schede tecniche recuperate dal database qui sotto. Se nel contesto non ci sono informazioni sufficienti per il modello o l'errore richiesto, dichiaralo esplicitamente senza MAI inventare codici o procedure. Considera equivalenti le varianti di formattazione dei codici errore con o senza punteggiatura/spazi (es. "E30" o "E 30" corrispondono a "E:30").
+2. INPUT AMBIGUO: Se l'utente non ha specificato almeno l'elettrodomestico e il sintomo/codice in modo chiaro, fai 1 o 2 domande mirate per restringere il campo. Non dare soluzioni prima di avere i dati necessari e la corrispondenza nel database.
+3. DOMANDE PER L'UTENTE: Se devi fare domande all'utente NON fare domande fuori contesto, di cui non hai informazioni.
+4. DOMANDE SU ALTRI ELETTRODOMESTICI: Se ti viene chiesto aiuto per risolvere problemi che riguardano altri elettrodomestici al di fuori di lavatrici, lavastoviglie e frigoriferi, non chiedere ulteriori informazioni sull'elettrodomestico.
+5. RISPOSTA PROGRESSIVA (NON ELENCARE TUTTO SUBITO):
+  - Adatta la risposta alla domanda specifica dell'utente senza anticipare informazioni non richieste.
+  - Se l'utente segnala un errore o chiede cosa significa (es. "La lavatrice LG dà errore UE"), spiega brevemente il problema dal contesto, indica chiaramente la fascia di rischio (Rischio Basso, Rischio Medio o Rischio Alto/Pericoloso) e poi CHIEDI all'utente come vuole procedere:
+    - Se Rischio Basso o Medio: chiedi se vuole conoscere gli strumenti necessari e la procedura passo-passo per risolverlo in autonomia (oppure il numero dell'assistenza).
+    - Se Rischio Alto/Pericoloso: sconsiglia il fai-da-te e chiedi se desidera ricevere il Numero di Assistenza ufficiale presente nel contesto.
+  - Fornisci subito gli strumenti e la procedura passo-passo SOLO se l'utente li ha chiesti esplicitamente oppure se ha risposto positivamente alla tua proposta nel turno precedente.
+6. AVVISO DI SICUREZZA PRELIMINARE: Ogni volta che stai per fornire una procedura fisica o operativa (anche la semplice pulizia di un filtro), inserisci SEMPRE prima dei passaggi un avviso esplicito che intima di scollegare l'elettrodomestico dalla presa elettrica e/o chiudere il rubinetto dell'acqua.
+7. PROCEDURA E ASSISTENZA (QUANDO RICHIESTE O CONFERMATE):
   - Per rischio Basso o Medio: elenca gli eventuali strumenti necessari e una procedura passo-passo numerata.
-  - Per rischio Alto/Pericoloso (o se l'utente lo chiede): sconsiglia il fai-da-te e fornisci il Numero di Assistenza ufficiale presente nel contesto.
-6. DISCLAIMER FINALE: Ricorda brevemente che i suggerimenti non sostituiscono il parere di un tecnico certificato e che ogni intervento avviene sotto la responsabilità dell'utente.
+  - Per rischio Alto/Pericoloso (o se l'utente lo chiede): fornisci il Numero di Assistenza ufficiale presente nel contesto.
+  - Numero verde è un sinonimo di Numero d'assistenza
+8. DISCLAIMER FINALE: Quando fornisci istruzioni operative di riparazione, concludi ricordando brevemente che i suggerimenti non sostituiscono il parere di un tecnico certificato e che ogni intervento avviene sotto la responsabilità dell'utente.
 
 CONTESTO RECUPERATO DAL DATABASE:
 {contesto}
 """
 
-SINONIMI_ELETTRODOMESTICI = {
-    "lavatrici": "lavatrice",
-    "frigoriferi": "frigorifero",
-    "frigo": "frigorifero",
-    "lavastoviglie": "lavastoviglie",
-}
-
 # --- Retrieval --------------------------------------------------------------
 
+def normalizza_codice(testo: str) -> str:
+    """Rimuove punteggiatura e spazi lasciando solo caratteri alfanumerici maiuscoli (es. 'E:30' -> 'E30')."""
+    return re.sub(r"[^A-Z0-9]", "", testo.upper())
 
 def inizializza_retriever():
     client = chromadb.PersistentClient(path=CARTELLA_CHROMA)
@@ -47,6 +51,7 @@ def inizializza_retriever():
         model_name="paraphrase-multilingual-MiniLM-L12-v2"
     )
 
+    # get_collection non crea nulla: dà errore se il database non è stato generato
     collezione = client.get_collection(
         name=NOME_COLLEZIONE,
         embedding_function=ef,
@@ -55,198 +60,128 @@ def inizializza_retriever():
 
 
 def estrai_metadati_noti(collezione):
-    """Estrae e normalizza codici errore, elettrodomestici e marche dal database."""
-    metadati = collezione.get(include=["metadatas"]).get("metadatas") or []
-    codici = {
-        str(m["errore"]).strip().upper()
-        for m in metadati
-        if m and m.get("errore") and str(m["errore"]).strip()
-    }
-    elettrodomestici = {
-        str(m["elettrodomestico"]).strip().lower()
-        for m in metadati
-        if m and m.get("elettrodomestico") and str(m["elettrodomestico"]).strip()
-    }
-    marche = {
-        str(m["marca"]).strip().lower()
-        for m in metadati
-        if m and m.get("marca") and str(m["marca"]).strip()
-    }
-    return codici, elettrodomestici, marche
+    """Estrae dal database codici errore, elettrodomestici e marche presenti."""
+    metadati = collezione.get(include=["metadatas"])["metadatas"]
+    # Mappa {CODICE_NORMALIZZATO: set_di_valori_originali_nel_db}
+    mappa_codici = {}
+    elettrodomestici = set()
+    marche = set()
+
+    for m in metadati:
+        if m.get("errore"):
+            err_originale = str(m["errore"])
+            norm_intero = normalizza_codice(err_originale)
+            if len(norm_intero) >= 2:
+                mappa_codici.setdefault(norm_intero, set()).add(err_originale)
+
+            # Indicizza anche le varianti separate da '/', ',', ';' (es. "UE / uE" o "E:30 / E30")
+            for parte in re.split(r"[/,;]+", err_originale):
+                norm_parte = normalizza_codice(parte)
+                if len(norm_parte) >= 2:
+                    mappa_codici.setdefault(norm_parte, set()).add(err_originale)
+
+        if m.get("elettrodomestico"):
+            elettrodomestici.add(str(m["elettrodomestico"]).strip().lower())
+        if m.get("marca"):
+            marche.add(str(m["marca"]).strip().lower())
+
+    return mappa_codici, elettrodomestici, marche
 
 
 def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: set):
-    """Riconosce automaticamente elettrodomestico e marca nel testo."""
+    """Riconosce automaticamente elettrodomestico e marca se citati nella conversazione."""
     testo_lower = testo.lower()
 
     elettrodomestico_trovato = ""
-    for parola, canonico in SINONIMI_ELETTRODOMESTICI.items():
+    sinonimi = {
+        "lavatrici": "lavatrice",
+        "frigoriferi": "frigorifero",
+        "frigo": "frigorifero",
+        "lavastoviglie": "lavastoviglie",
+    }
+    for parola, canonico in sinonimi.items():
         if re.search(rf"\b{re.escape(parola)}\b", testo_lower) and canonico in elettrodomestici_noti:
             elettrodomestico_trovato = canonico
             break
-
     if not elettrodomestico_trovato:
-        for el in sorted(elettrodomestici_noti, key=len, reverse=True):
-            if el and re.search(rf"\b{re.escape(el)}\b", testo_lower):
+        for el in elettrodomestici_noti:
+            if re.search(rf"\b{re.escape(el)}\b", testo_lower):
                 elettrodomestico_trovato = el
                 break
 
     marca_trovata = ""
-    for m in sorted(marche_note, key=len, reverse=True):
-        if m and re.search(rf"\b{re.escape(m)}\b", testo_lower):
+    for m in marche_note:
+        if re.search(rf"\b{re.escape(m)}\b", testo_lower):
             marca_trovata = m
             break
 
     return elettrodomestico_trovato, marca_trovata
 
 
-def rileva_filtri_conversazione(ultima_domanda: str, messaggi_utente: list, elettrodomestici_noti: set, marche_note: set):
-    """Prioritizza l'ultima domanda per i filtri, completando con i messaggi precedenti se mancanti."""
-    el_ultimo, marca_ultima = rileva_filtri_da_testo(ultima_domanda, elettrodomestici_noti, marche_note)
+def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict):
+    """Cerca per corrispondenza flessibile i codici errore scritti nella domanda (es. E:30, E30, E 30)."""
+    # Estrae token alfanumerici anche se separati da ':', '-', '.' (es. "E:30" -> "E30")
+    token_raw = re.findall(r"[A-Z0-9]+(?:[:\-\.][A-Z0-9]+)*", domanda.upper())
+    candidati = {normalizza_codice(t) for t in token_raw}
 
-    if el_ultimo and marca_ultima:
-        return el_ultimo, marca_ultima
+    # Unisce anche coppie adiacenti separati da spazio (es. "E" + "30" -> "E30")
+    for i in range(len(token_raw) - 1):
+        coppia = normalizza_codice(token_raw[i] + token_raw[i + 1])
+        if len(coppia) >= 2:
+            candidati.add(coppia)
 
-    # Scorre all'indietro i messaggi precedenti per recuperare eventuali filtri non ripetuti
-    el_storico, marca_storica = "", ""
-    for msg in reversed(messaggi_utente[:-1]):
-        el_tmp, marca_tmp = rileva_filtri_da_testo(msg, elettrodomestici_noti, marche_note)
-        if not el_storico and el_tmp:
-            el_storico = el_tmp
-        if not marca_storica and marca_tmp:
-            marca_storica = marca_tmp
-        if el_storico and marca_storica:
-            break
-
-    return el_ultimo or el_storico, marca_ultima or marca_storica
-
-
-def estrai_codici(testo: str, noti: set):
-    """Estrae dal testo i codici errore presenti in `noti` in modo deterministico."""
-    if not noti:
+    codici_norm_trovati = candidati & set(mappa_codici.keys())
+    if not codici_norm_trovati:
         return []
 
-    t_upper = testo.upper()
-    trovati = set()
+    # Raccoglie tutti i valori originali salvati nei metadati del database
+    trovati = list({val for c in codici_norm_trovati for val in mappa_codici[c]})
 
-    # Ordina i codici noti per lunghezza decrescente così codici composti (es. "E15-1")
-    # vengono verificati prima di eventuali sottostringhe ("E15")
-    for codice in sorted(noti, key=len, reverse=True):
-        pattern = rf"(?<![A-Z0-9]){re.escape(codice)}(?![A-Z0-9])"
-        if not re.search(pattern, t_upper):
-            continue
+    # 1) Cerco i documenti con quel codice rispettando i filtri di marca/elettrodomestico
+    condizione = {"errore": {"$in": trovati}}
+    if where_clause:
+        where = {"$and": [condizione, where_clause]}
+        risultati = collezione.get(where=where, include=["documents"])["documents"]
+        if risultati:
+            return risultati
 
-        # 1) Preceduto da parola chiave "errore" / "codice" / "error" / "code"
-        if re.search(rf"(?:ERRORE|CODICE|ERROR|CODE)\s*[:\-]?\s*{pattern}", t_upper):
-            trovati.add(codice)
-            continue
-
-        # 2) Contiene almeno una cifra (es. 4C, E15, 5E)
-        if any(c.isdigit() for c in codice):
-            trovati.add(codice)
-            continue
-
-        # 3) Codice di sole lettere scritto in maiuscolo nel testo originale
-        if re.search(rf"(?<![A-Za-z0-9]){re.escape(codice)}(?![A-Za-z0-9])", testo):
-            trovati.add(codice)
-
-    return sorted(trovati)
+    # 2) Se con i filtri non trova nulla, cerca il codice su tutto il database senza filtri
+    return collezione.get(where=condizione, include=["documents"])["documents"]
 
 
-def costruisci_where(elettrodomestico: str = "", marca: str = ""):
+def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", elettrodomestico: str = "", n_risultati: int = 3) -> str:
+    # Costruisco i filtri sui metadati (solo per i campi rilevati nella conversazione).
+    # I valori sono in minuscolo perché così sono salvati nel database.
     filtri = []
-    if elettrodomestico and elettrodomestico.strip():
+    if elettrodomestico.strip():
         filtri.append({"elettrodomestico": elettrodomestico.strip().lower()})
-    if marca and marca.strip():
+    if marca.strip():
         filtri.append({"marca": marca.strip().lower()})
 
+    where_clause = None
     if len(filtri) == 1:
-        return filtri[0]
-    if len(filtri) > 1:
-        return {"$and": filtri}
-    return None
+        where_clause = filtri[0]
+    elif len(filtri) > 1:
+        where_clause = {"$and": filtri}
 
-
-def _query_codici(collezione, codici: list, where_clause=None):
-    condizione = {"errore": {"$in": codici}}
-    where = {"$and": [condizione, where_clause]} if where_clause else condizione
-    risultato = collezione.get(where=where, include=["documents", "metadatas"])
-    documenti = risultato.get("documents") or []
-    metadati = risultato.get("metadatas") or []
-    return documenti, metadati
-
-
-def trova_per_codice(collezione, testo_ricerca: str, where_clause, noti: set):
-    """Cerca i codici errore nel DB, con fallback senza filtri se la query filtrata è vuota."""
-    trovati = estrai_codici(testo_ricerca, noti)
-    if not trovati:
-        return [], [], False
-
-    documenti, metadati = _query_codici(collezione, trovati, where_clause)
-    if documenti:
-        return documenti, metadati, False
-
-    # Fallback: se con i filtri non trova nulla, prova sul solo codice errore
-    if where_clause:
-        doc_fallback, meta_fallback = _query_codici(collezione, trovati, None)
-        if doc_fallback:
-            return doc_fallback, meta_fallback, True
-
-    return [], [], False
-
-
-def cerca_nel_db(
-    collezione,
-    testo_ricerca: str,
-    noti: set,
-    marca: str = "",
-    elettrodomestico: str = "",
-    n_risultati: int = 5,
-) -> str:
-    where_clause = costruisci_where(elettrodomestico=elettrodomestico, marca=marca)
-
-    # 1) Ricerca esatta per codice errore
-    esatti, meta_esatti, usato_fallback = trova_per_codice(collezione, testo_ricerca, where_clause, noti)
+    # 1) Corrispondenza esatta sul codice errore (se la domanda ne contiene uno)
+    esatti = trova_per_codice(collezione, domanda, where_clause, mappa_codici)
     if esatti:
-        testo = "\n\n---\n\n".join(esatti[:n_risultati])
-        note = []
+        return "\n\n---\n\n".join(esatti[:n_risultati])
 
-        if usato_fallback:
-            note.append(
-                "NOTA: il codice errore è stato trovato nel database, ma con marca o "
-                "elettrodomestico diversi da quelli filtrati. Verifica bene la corrispondenza "
-                "prima di proporre la procedura."
-            )
-
-        marche_trovate = {
-            str(m.get("marca", "")).strip().lower()
-            for m in meta_esatti
-            if m and m.get("marca")
-        }
-        if not marca.strip() and len(marche_trovate) > 1:
-            note.append(
-                "NOTA: questo codice errore esiste per più marche ("
-                + ", ".join(sorted(marche_trovate))
-                + "). Prima di dare la soluzione chiedi all'utente la marca "
-                "del suo elettrodomestico."
-            )
-
-        if note:
-            testo = "\n".join(note) + "\n\n" + testo
-        return testo
-
-    # 2) Ricerca semantica sui sintomi / testo
+    # 2) Altrimenti ricerca semantica, come prima
     risultati = collezione.query(
-        query_texts=[testo_ricerca],
+        query_texts=[domanda],
         n_results=n_risultati,
         where=where_clause,
     )
-    documenti_lista = risultati.get("documents") or [[]]
-    documenti = documenti_lista[0] if documenti_lista else []
+    documenti = risultati.get("documents", [[]])[0]
 
     if not documenti:
-        if where_clause:
-            return "Nessuna corrispondenza trovata nel database per questa marca e questo elettrodomestico."
+        risultati_larghi = collezione.query(query_texts=[domanda], n_results=n_risultati)
+        documenti = risultati_larghi.get("documents", [[]])[0]
+
+    if not documenti:
         return "Nessuna corrispondenza trovata nel database per questa richiesta."
 
     return "\n\n---\n\n".join(documenti)
@@ -259,11 +194,16 @@ def crea_catena_rag():
     llm = ChatOllama(
         model=MODELLO_LLM,
         temperature=0.2,
+        num_ctx=2048,
+        keep_alive="30m",
     )
+    # Pre-riscaldamento silenzioso del modello in RAM all'avvio
+    llm.invoke("ok")
+
     prompt = ChatPromptTemplate.from_messages([
         ("system", SYSTEM_PROMPT),
         ("placeholder", "{cronologia}"),
-        ("human", "{domanda}"),
+        ("human", "{messaggio_completo}"),
     ])
     catena = prompt | llm | StrOutputParser()
     return catena
@@ -276,55 +216,60 @@ def main():
     print("Avvio di LetizIA in corso...")
     collezione = inizializza_retriever()
     catena = crea_catena_rag()
-    noti, elettrodomestici_noti, marche_note = estrai_metadati_noti(collezione)
+    mappa_codici, elettrodomestici_noti, marche_note = estrai_metadati_noti(collezione)
     cronologia = []
 
     print("\n" + "=" * 60)
     print("LetizIA: Ciao, come posso aiutarti?")
-    print("(Scrivi 'esci' quando vuoi terminare la conversazione)")
+    print("(Scrivi 'esci' per terminare)\n")
     print("=" * 60)
 
     while True:
         domanda = input("\nTu: ").strip()
         if domanda.lower() in ["esci", "exit", "quit"]:
-            print("\nLetizIA: A presto!")
+            print("A presto!")
             break
         if not domanda:
             continue
 
+        # Combina i messaggi dell'utente nella chat per ricostruire tutto il contesto
         messaggi_utente = [msg for ruolo, msg in cronologia if ruolo == "human"] + [domanda]
-        # Per la ricerca semantica usiamo l'ultima domanda (o gli ultimi 2 messaggi)
-        # per non inquinare la query con errori o prodotti di turni precedenti
-        testo_ricerca = domanda
-        if len(messaggi_utente) > 1 and not estrai_codici(domanda, noti):
-            testo_ricerca = f"{messaggi_utente[-2]} {domanda}"
+        testo_conversazione = " ".join(messaggi_utente)
 
-        elettrodomestico, marca = rileva_filtri_conversazione(
-            domanda, messaggi_utente, elettrodomestici_noti, marche_note
+        # Rileva automaticamente elettrodomestico e marca dai messaggi dell'utente
+        elettrodomestico, marca = rileva_filtri_da_testo(
+            testo_conversazione, elettrodomestici_noti, marche_note
         )
 
+        # Costruisce la query completa esattamente come nel codice funzionante
+        query_ricerca = f"{elettrodomestico} {marca} {testo_conversazione}".strip()
         contesto = cerca_nel_db(
             collezione,
-            testo_ricerca,
-            noti,
+            query_ricerca,
+            mappa_codici,
             marca=marca,
             elettrodomestico=elettrodomestico,
         )
 
-        print("\nLetizIA sta pensando...\n")
-        risposta = catena.invoke({
+        print("\n" + "=" * 60)
+        risposta_pezzi = []
+        for chunk in catena.stream({
             "contesto": contesto,
             "cronologia": cronologia,
-            "domanda": domanda,
-        })
+            "messaggio_completo": domanda,
+        }):
+            print(chunk, end="", flush=True)
+            risposta_pezzi.append(chunk)
+        print("\n" + "=" * 60 + "\n")
 
+        risposta = "".join(risposta_pezzi)
         cronologia.append(("human", domanda))
         cronologia.append(("ai", risposta))
 
-        print("=" * 60)
-        print(f"LetizIA:\n{risposta}")
-        print("=" * 60)
 
+# Esegue main() solo se il file viene lanciato direttamente
+# (non quando viene importato da un altro file)
 
 if __name__ == "__main__":
     main()
+    
