@@ -194,7 +194,7 @@ def crea_catena_rag():
     llm = ChatOllama(
         model=MODELLO_LLM,
         temperature=0.2,
-        num_ctx=2048,
+        num_ctx=4096,
         keep_alive="30m",
     )
     # Pre-riscaldamento silenzioso del modello in RAM all'avvio
