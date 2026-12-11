@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letizia-AI</title>
+<style>
+  body { display: flex; margin: 0; font-family: sans-serif; height: 100vh; }
+
+  /* Sidebar */
+  .sidebar { width: 260px; background: #f4f4f5; padding: 16px; border-right: 1px solid #ddd; overflow-y: auto; }
+  .brand { display: block; font-weight: bold; font-size: 20px; margin-bottom: 16px; }
+  .nav-item { display: flex; align-items: center; gap: 8px; width: 100%; padding: 8px; cursor: pointer; }
+  .nav-item svg, .send svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .section-label { margin: 24px 0 8px; font-size: 12px; color: #64748b; }
+  .recent-empty { font-size: 12px; color: #64748b; }
+  #recent-list { list-style: none; padding: 0; }
+  #recent-list button { width: 100%; text-align: left; padding: 8px; margin-bottom: 4px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #recent-list li.active button { font-weight: bold; background: #d4d4d8; }
+
+  
+</style>
+
+</head>
+<body>
+
+<aside class="sidebar">
+  <span class="brand">LetizIA</span>
+
+  <button class="nav-item" id="new-chat">
+    <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+    Nuova conversazione
+  </button>
+
+  <p class="section-label">Conversazioni recenti</p>
+  <p class="recent-empty" id="recent-empty">Nessuna conversazione ancora.</p>
+  <ul id="recent-list"></ul>
+</aside>
+
+<main class="main">
+  <div class="chat" id="chat">
+    <!-- Schermata iniziale (sparisce al primo messaggio) -->
+    <section class="welcome" id="welcome">
+      <!-- FRASI CHE DOVREBBERO ESSERE COLLEGATE AL CHATBOT-->
+      <h1>Ciao! Come posso aiutarti?</h1>
+      <p>Dimmi elettrodomestico o marca o codice errore: ti guido passo-passo.</p>
+      <div class="suggestions">
+        <button class="suggestion">La lavatrice non scarica l’acqua</button>
+        <button class="suggestion">Lavastoviglie Bosch errore E15</button>
+        <button class="suggestion">Il frigo non raffredda abbastanza</button>
+        <button class="suggestion">Il condizionatore lampeggia</button>
+      </div> <!-- bottoni che possono essere tolti-->
+    </section>
+
+    <!-- Messaggi della conversazione -->
+    <div class="messages" id="messages" hidden></div>
+  </div>
+
+  <div class="composer"> <!-- CASELLA DI TESTO-->
+    <input id="input" type="text" placeholder="Scrivi il problema o il codice…" autocomplete="off">
+    <button class="send" id="send" aria-label="Invia" disabled>
+      <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+  </div>
+</main>
+
+
+<script>
+  const chat = document.getElementById("chat");
+  const welcome = document.getElementById("welcome");
+  const messages = document.getElementById("messages");
+  const input = document.getElementById("input");
+  const sendBtn = document.getElementById("send");
+  const recentList = document.getElementById("recent-list");
+  const recentEmpty = document.getElementById("recent-empty");
+
+  const STORAGE_KEY = "letizia_ai_sessions_v1";
+  const MAX_SESSIONS = 30;
+  let sessions = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+  let currentChatId = null; // null = chat pulita (schermata iniziale)
+
+  // L'array è ordinato dalla chat più recente (inizio) alla meno recente (fine)
+  function eliminaChatVecchie() {
+    while (sessions.length > MAX_SESSIONS) {
+      sessions.pop(); // toglie l'ultima, cioè la meno recente
+    }
+  }
+
+  // Porta in cima la chat in cui si è appena scritto
+  function portaInCima(session) {
+    sessions = [session, ...sessions.filter(s => s.id !== session.id)];
+  }
+
+  function saveSessions() {
+    eliminaChatVecchie();
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
+  }
+
+  function renderMessageBubble(text, who) {
+    const el = document.createElement("div");
+    el.className = "msg " + who;
+    el.textContent = text;
+    messages.appendChild(el);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function showMessages() {
+    welcome.hidden = true;
+    messages.hidden = false;
+  } //letteralmente non leggo nessun messaggio.
+
+  function renderRecents() { //funzione per salvare chat 
+    recentList.innerHTML = "";
+    recentEmpty.hidden = sessions.length > 0;
+
+    sessions.forEach(session => {
+      const li = document.createElement("li");
+      if (session.id === currentChatId) li.classList.add("active");
+
+      const b = document.createElement("button");
+      b.textContent = session.title;
+      b.title = session.title;
+      b.onclick = () => loadChat(session.id);
+
+      li.appendChild(b);
+      recentList.appendChild(li);
+    });
+  }
+
+  // Riapre una chat salvata per rileggerla o riprenderla se non esistesse la funzione non potrei aprire le chat storiche
+  function loadChat(id) {
+    const session = sessions.find(s => s.id === id);
+    if (!session) return;
+
+    currentChatId = id;
+    showMessages();
+    messages.innerHTML = "";
+    session.messages.forEach(m => renderMessageBubble(m.text, m.who));
+    renderRecents();
+    input.focus();
+  }
+
+  // Chiamata al backend Flask: invia lo storico precedente per dare memoria all'AI
+  async function askBot(text, history) {
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: text, history: history })
+      });
+      if (!res.ok) throw new Error("Errore " + res.status);
+      const data = await res.json();
+      return data.reply;
+    } catch (err) {
+      return "Backend non ancora collegato: qui comparirà la risposta del chatbot.";
+    }
+  }
+
+  async function sendMessage(text) { //se tolgo tutta questa funzione non invia nessun messaggio
+    text = text.trim();
+    if (!text) return;
+
+    let session = sessions.find(s => s.id === currentChatId);
+
+    // Nessuna chat attiva: ne crea una nuova al primo messaggio
+    if (!session) {
+      session = { id: crypto.randomUUID(), title: text, messages: [] };
+      currentChatId = session.id;
+      showMessages();
+    }
+
+    portaInCima(session); // vale sia per le chat nuove sia per quelle riprese
+
+    const history = session.messages.slice(); // storico prima del nuovo messaggio
+
+    session.messages.push({ who: "user", text: text });
+    renderMessageBubble(text, "user");
+    saveSessions();
+    renderRecents();
+
+    input.value = "";
+    updateSendState();
+
+    const reply = await askBot(text, history);
+
+    session.messages.push({ who: "bot", text: reply });
+    saveSessions();
+    // Mostra la risposta solo se l'utente è ancora in quella chat
+    if (currentChatId === session.id) renderMessageBubble(reply, "bot");
+  }
+
+  function updateSendState() {
+    sendBtn.disabled = input.value.trim().length === 0;
+    //attiva o disattiva il pulsante (freccetta per inviare), input.value è il testo scritto, 
+    // trim() toglie gli spazi all'inizio e fine, .lenght è il numero di caratteri;
+    //se è 0 il pulsante viene disattivato altrimenti si attiva.
+  }
+
+  function resetChat() {
+    currentChatId = null;
+    messages.innerHTML = "";
+    messages.hidden = true;
+    welcome.hidden = false;
+    input.value = "";
+    updateSendState();
+    renderRecents();
+    input.focus();
+    //Non cancella nulla dallo storico: chiude la chat aperta. 
+    // Mette currentChatId a null, svuota e nasconde i messaggi, 
+    // rimostra il benvenuto, pulisce la casella, aggiorna il pulsante e la sidebar (così nessuna chat risulta evidenziata) 
+    // e rimette il cursore nella casella.
+  }
+
+  //eventListener  collega queste funzioni alle azioni dell'utente.
+
+  input.addEventListener("input", updateSendState);
+  input.addEventListener("keydown", e => { if (e.key === "Enter") sendMessage(input.value); });
+  sendBtn.addEventListener("click", () => sendMessage(input.value));
+  document.querySelectorAll(".suggestion").forEach(b =>
+    b.addEventListener("click", () => sendMessage(b.textContent))
+  );
+  document.getElementById("new-chat").addEventListener("click", resetChat);
+
+  // All'avvio: chat pulita, con le conversazioni precedenti solo nella sidebar
+  saveSessions(); // applica il limite anche allo storico già salvato
+  renderRecents();
+  //non chiamo loadChat() perché non voglio aprire nessuna chat, solo mostrare la lista nella sidebar.
+</script>
+</body>
+</html>
