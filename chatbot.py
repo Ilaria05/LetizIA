@@ -1,9 +1,9 @@
-import re
-import chromadb
-from chromadb.utils import embedding_functions
-from langchain_ollama import ChatOllama
-from langchain_core.prompts import ChatPromptTemplate
-from langchain_core.output_parsers import StrOutputParser
+import re  #serve per estrarre i codici di errore, per cercare parole e per spezzare/pulire il testo
+import chromadb # è una libreria vettoriale di Python open source; serve a cercare le parole (semanticamente e non)nei vettori in esso conservati 
+from chromadb.utils import embedding_functions # trasforma il testo in vettori
+from langchain_ollama import ChatOllama # fa girare llama 3.1 sul PC
+from langchain_core.prompts import ChatPromptTemplate # serve a costruire un prompt da mandare a Ollama
+from langchain_core.output_parsers import StrOutputParser # restituisce il messaggio di Ollama come testo
 
 CARTELLA_CHROMA = "data/chroma"      # cartella dove Chroma salva il database
 NOME_COLLEZIONE = "errori_elettrodomestici"
@@ -41,10 +41,12 @@ CONTESTO RECUPERATO DAL DATABASE:
 
 # --- Retrieval --------------------------------------------------------------
 
+# ripulisce i codici da punteggiatura e spazi
 def normalizza_codice(testo: str) -> str:
     """Rimuove punteggiatura e spazi lasciando solo caratteri alfanumerici maiuscoli (es. 'E:30' -> 'E30')."""
     return re.sub(r"[^A-Z0-9]", "", testo.upper())
 
+# apre il collegamento alla collezione da usare successivamente per cercare dati
 def inizializza_retriever():
     client = chromadb.PersistentClient(path=CARTELLA_CHROMA)
     ef = embedding_functions.SentenceTransformerEmbeddingFunction(
@@ -58,7 +60,8 @@ def inizializza_retriever():
     )
     return collezione
 
-
+# legge tutte i metadati salvati nella collezione Chroma 
+# e crea tre elenchi/mappe pronti all'uso con tutto ciò che già esiste nel database
 def estrai_metadati_noti(collezione):
     """Estrae dal database codici errore, elettrodomestici e marche presenti."""
     metadati = collezione.get(include=["metadatas"])["metadatas"]
@@ -87,7 +90,7 @@ def estrai_metadati_noti(collezione):
 
     return mappa_codici, elettrodomestici, marche
 
-
+# legge la domanda dell'utente e prova a capire da solo di quale elettrodomestico e di quale marca sta parlando
 def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: set):
     """Riconosce automaticamente elettrodomestico e marca se citati nella conversazione."""
     testo_lower = testo.lower()
@@ -117,7 +120,7 @@ def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: 
 
     return elettrodomestico_trovato, marca_trovata
 
-
+# cerca nella domanda dell'utente eventuali codici errore,se li riconosce recupera direttamente i documenti corrispondenti da Chroma
 def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict):
     """Cerca per corrispondenza flessibile i codici errore scritti nella domanda (es. E:30, E30, E 30)."""
     # Estrae token alfanumerici anche se separati da ':', '-', '.' (es. "E:30" -> "E30")
@@ -148,7 +151,7 @@ def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict)
     # 2) Se con i filtri non trova nulla, cerca il codice su tutto il database senza filtri
     return collezione.get(where=condizione, include=["documents"])["documents"]
 
-
+# funzione di ricerca principale,restituisce un unico blocco di testo con i documenti più pertinenti per la domanda dell'utente
 def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", elettrodomestico: str = "", n_risultati: int = 3) -> str:
     # Costruisco i filtri sui metadati (solo per i campi rilevati nella conversazione).
     # I valori sono in minuscolo perché così sono salvati nel database.
@@ -189,7 +192,7 @@ def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", 
 
 # --- Generazione ------------------------------------------------------------
 
-
+# prepara e restituisce la catena RAG (Retrieval-Augmented Generation) che collega il prompt
 def crea_catena_rag():
     llm = ChatOllama(
         model=MODELLO_LLM,
@@ -211,7 +214,8 @@ def crea_catena_rag():
 
 # --- Programma principale ---------------------------------------------------
 
-
+# Inizializza le risorse (database, modello LLM, metadati e cronologia),
+# poi avvia il main loop della conversazione
 def main():
     print("Avvio di LetizIA in corso...")
     collezione = inizializza_retriever()
