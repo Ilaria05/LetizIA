@@ -75,7 +75,7 @@
   const recentEmpty = document.getElementById("recent-empty");
 
   const STORAGE_KEY = "letizia_ai_sessions_v1";
-  const MAX_SESSIONS = 3;
+  const MAX_SESSIONS = 30;
   let sessions = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
   let currentChatId = null; // null = chat pulita (schermata iniziale)
 
