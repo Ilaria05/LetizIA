@@ -7,7 +7,7 @@ from langchain_core.output_parsers import StrOutputParser
 
 CARTELLA_CHROMA = "data/chroma"      # cartella dove Chroma salva il database
 NOME_COLLEZIONE = "errori_elettrodomestici"
-MODELLO_LLM = "llama3.1"          # nome modello installato su Ollama
+MODELLO_LLM = "llama3.1:8b"          # nome modello installato su Ollama
 
 # --- Configurazione ---------------------------------------------------------
 
