@@ -1,3 +1,7 @@
+import threading
+import time
+from collections import defaultdict, deque
+
 from flask import Flask, jsonify, request, send_from_directory
 
 from chatbot import (
@@ -18,6 +22,57 @@ mappa_codici, elettrodomestici_noti, marche_note = estrai_metadati_noti(collezio
 print("LetizIA è pronta!")
 
 
+# --- Limite di messaggi per utente -----------------------------------------
+
+LIMITE_MESSAGGI = 15     # messaggi consentiti a ogni utente...
+FINESTRA_SECONDI = 60    # ...in questo intervallo di tempo
+
+# {ip: coda con gli istanti degli ultimi messaggi}. Resta in memoria:
+# si azzera quando il server viene riavviato.
+_richieste = defaultdict(deque)
+_lock = threading.Lock()  # Waitress usa più thread: serve per non confondere i conteggi
+
+
+def ip_utente() -> str:
+    """Indirizzo dell'utente. Dietro Cloudflare Tunnel tutte le richieste arrivano
+    da 127.0.0.1, quindi l'IP vero si legge dall'header CF-Connecting-IP.
+    L'header è creduto solo se la richiesta arriva dal PC stesso (cioè dal tunnel):
+    da altri indirizzi potrebbe essere falsificato per aggirare il limite."""
+    if request.remote_addr in ("127.0.0.1", "::1"):
+        ip_cloudflare = request.headers.get("CF-Connecting-IP")
+        if ip_cloudflare:
+            return ip_cloudflare.strip()
+    return request.remote_addr or "sconosciuto"
+
+
+def secondi_di_attesa(ip: str) -> int:
+    """Restituisce 0 se il messaggio è consentito (e lo conteggia),
+    altrimenti i secondi che l'utente deve aspettare."""
+    adesso = time.monotonic()
+    with _lock:
+        coda = _richieste[ip]
+
+        # Elimina i messaggi più vecchi della finestra
+        while coda and adesso - coda[0] > FINESTRA_SECONDI:
+            coda.popleft()
+
+        if len(coda) >= LIMITE_MESSAGGI:
+            return int(FINESTRA_SECONDI - (adesso - coda[0])) + 1
+
+        coda.append(adesso)
+
+        # Ogni tanto elimina gli utenti inattivi, così la memoria non cresce all'infinito
+        if len(_richieste) > 1000:
+            inattivi = [
+                k for k, v in _richieste.items()
+                if not v or adesso - v[-1] > FINESTRA_SECONDI
+            ]
+            for k in inattivi:
+                del _richieste[k]
+
+        return 0
+
+
 @app.get("/")
 def home():
     # Serve la pagina dallo stesso server: pagina e API hanno lo stesso indirizzo
@@ -26,6 +81,14 @@ def home():
 
 @app.post("/api/chat")
 def chat():
+    # Limite di messaggi per utente. Rispondo con un normale "reply" (come per gli
+    # altri errori) così index.html lo mostra come messaggio del bot.
+    attesa = secondi_di_attesa(ip_utente())
+    if attesa:
+        return jsonify({
+            "reply": f"Stai scrivendo troppo velocemente. Riprova tra {attesa} secondi."
+        })
+
     dati = request.get_json(silent=True) or {}
 
     # Messaggio dell'utente (con limite di lunghezza)
