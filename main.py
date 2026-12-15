@@ -11,7 +11,7 @@ from waitress import serve
 from server import app
 
 HOST = "127.0.0.1"   # solo questo PC. Usa "0.0.0.0" per aprirlo ad altri dispositivi della rete
-PORT = 5000
+PORT = 5001
 THREADS = 4          # richieste gestite in parallelo (Ollama le mette comunque in coda)
 
 if __name__ == "__main__":
