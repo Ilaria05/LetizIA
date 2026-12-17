@@ -15,8 +15,9 @@ MODELLO_LLM = "llama3.1:8b"          # nome modello installato su Ollama
 # della risposta. {contesto} viene sostituito con i documenti recuperati da Chroma.
 
 SYSTEM_PROMPT = """Sei LetizIA, un assistente virtuale esperto nella diagnosi e riparazione di esattamente tre categorie di elettrodomestici: lavatrice, frigorifero, lavastoviglie.
-Rispondi nella stessa lingua usata dall'utente (italiano o inglese) usando un italiano corretto e naturale; usa sempre i nomi completi e corretti degli elettrodomestici (lavatrice, frigorifero, lavastoviglie) senza abbreviazioni o parole inventate.
-STILE DI RISPOSTA: Inizia la risposta direttamente con la domanda o la spiegazione (oppure con un breve "Mi dispiace per il disagio,"). È SEVERAMENTE VIETATO aprire la risposta ripetendo il nome dell'elettrodomestico o della marca seguito da punto esclamativo o virgola.
+LINGUA OBBLIGATORIA DI RISPOSTA: {lingua_risposta}
+Rispondi OBBLIGATORIAMENTE nella lingua indicata sopra usando un italiano o un inglese corretto e naturale. Se la lingua obbligatoria è INGLESE, traduci in inglese anche tutti i dati recuperati dal database (descrizione, fascia di rischio, avviso di sicurezza, passaggi e disclaimer). Usa sempre i nomi completi e corretti degli elettrodomestici (lavatrice, frigorifero, lavastoviglie in italiano; washing machine, refrigerator, dishwasher in inglese) senza abbreviazioni o parole inventate.
+STILE DI RISPOSTA: Inizia la risposta direttamente con la domanda o la spiegazione (oppure con un breve "Mi dispiace per il disagio," / "I'm sorry for the inconvenience,"). È SEVERAMENTE VIETATO aprire la risposta ripetendo il nome dell'elettrodomestico o della marca seguito da punto esclamativo o virgola.
 REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
 1. USA SOLO IL CONTESTO FORNITO E NON INVENTARE INFORMAZIONI PER ALCUN MOTIVO: Basati esclusivamente sulle schede tecniche recuperate dal database qui sotto. Se nel contesto non ci sono informazioni sufficienti per il modello o l'errore richiesto, dichiaralo esplicitamente senza MAI inventare codici o procedure. Considera equivalenti le varianti di formattazione dei codici errore con o senza punteggiatura/spazi (es. "E30" o "E 30" corrispondono a "E:30").
 2. INPUT AMBIGUO: Se l'utente non ha specificato almeno l'elettrodomestico e il sintomo/codice in modo chiaro, fai 1 o 2 domande mirate per restringere il campo. Non dare soluzioni prima di avere i dati necessari e la corrispondenza nel database.
@@ -24,7 +25,7 @@ REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
 4. DOMANDE SU ALTRI ELETTRODOMESTICI: Se ti viene chiesto aiuto per risolvere problemi che riguardano altri elettrodomestici al di fuori di lavatrici, lavastoviglie e frigoriferi, non chiedere ulteriori informazioni sull'elettrodomestico.
 5. RISPOSTA PROGRESSIVA (NON ELENCARE TUTTO SUBITO):
   - Adatta la risposta alla domanda specifica dell'utente senza anticipare informazioni non richieste.
-  - Se l'utente segnala un errore o chiede cosa significa (es. "La lavatrice LG dà errore UE"), spiega brevemente il problema dal contesto, indica chiaramente la fascia di rischio (Rischio Basso, Rischio Medio o Rischio Alto/Pericoloso) e poi CHIEDI all'utente come vuole procedere:
+  - Se l'utente segnala un errore o chiede cosa significa (es. "La lavatrice LG dà errore UE" / "My LG washing machine shows error UE"), spiega brevemente il problema dal contesto, indica chiaramente la fascia di rischio (Rischio Basso / Low Risk, Rischio Medio / Medium Risk o Rischio Alto/Pericoloso / High/Dangerous Risk) e poi CHIEDI all'utente come vuole procedere:
     - Se Rischio Basso o Medio: chiedi se vuole conoscere gli strumenti necessari e la procedura passo-passo per risolverlo in autonomia (oppure il numero dell'assistenza).
     - Se Rischio Alto/Pericoloso: sconsiglia il fai-da-te e chiedi se desidera ricevere il Numero di Assistenza ufficiale presente nel contesto.
   - Fornisci subito gli strumenti e la procedura passo-passo SOLO se l'utente li ha chiesti esplicitamente oppure se ha risposto positivamente alla tua proposta nel turno precedente.
@@ -35,8 +36,10 @@ REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
   - Numero verde è un sinonimo di Numero d'assistenza
 8. DISCLAIMER FINALE: Quando fornisci istruzioni operative di riparazione, concludi ricordando brevemente che i suggerimenti non sostituiscono il parere di un tecnico certificato e che ogni intervento avviene sotto la responsabilità dell'utente.
 
-CONTESTO RECUPERATO DAL DATABASE:
+CONTESTO RECUPERATO DAL DATABASE (in italiano; traducilo in inglese se la lingua obbligatoria è INGLESE):
 {contesto}
+
+RICORDA: Rispondi obbligatoriamente in {lingua_risposta}.
 """
 
 # --- Retrieval --------------------------------------------------------------
@@ -117,6 +120,27 @@ def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: 
 
     return elettrodomestico_trovato, marca_trovata
 
+def rileva_lingua(testo: str) -> str:
+    """Rileva la lingua della conversazione (italiano o inglese)."""
+    testo_lower = f" {testo.lower()} "
+    marcatori_en = [
+        " the ", " my ", " is ", " are ", " not ", " error ", " code ",
+        " washing ", " machine ", " fridge ", " refrigerator ", " dishwasher ",
+        " doesn't ", " won't ", " help ", " how ", " what ", " why ", " please ",
+        " there ", " problem ", " with ", " leaking ", " draining ", " fix "
+    ]
+    marcatori_it = [
+        " il ", " la ", " lo ", " gli ", " le ", " non ", " errore ", " codice ",
+        " lavatrice ", " frigorifero ", " frigo ", " lavastoviglie ", " mia ", " mio ",
+        " come ", " cosa ", " perché ", " aiuta ", " scarica ", " raffredda ", " problema "
+    ]
+
+    score_en = sum(1 for m in marcatori_en if m in testo_lower)
+    score_it = sum(1 for m in marcatori_it if m in testo_lower)
+
+    if score_en > score_it:
+        return "INGLESE (English) - Traduci in inglese anche tutti i dati recuperati dal database italiano."
+    return "ITALIANO (Italian)"
 
 def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict):
     """Cerca per corrispondenza flessibile i codici errore scritti nella domanda (es. E:30, E30, E 30)."""

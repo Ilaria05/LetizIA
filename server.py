@@ -4,6 +4,7 @@ from chatbot import (
     inizializza_retriever,
     estrai_metadati_noti,
     rileva_filtri_da_testo,
+    rileva_lingua,
     cerca_nel_db,
     crea_catena_rag,
 )
@@ -52,6 +53,7 @@ def chat():
     elettrodomestico, marca = rileva_filtri_da_testo(
         testo_conversazione, elettrodomestici_noti, marche_note
     )
+    lingua_risposta = rileva_lingua(testo_conversazione)
     query_ricerca = f"{elettrodomestico} {marca} {testo_conversazione}".strip()
 
     try:
@@ -66,6 +68,7 @@ def chat():
             "contesto": contesto,
             "cronologia": cronologia,
             "messaggio_completo": messaggio,
+            "lingua_risposta": lingua_risposta,
         })
     except Exception as e:
         # L'errore completo resta nel terminale del server
