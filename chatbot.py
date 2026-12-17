@@ -1,13 +1,13 @@
-import re  #serve per estrarre i codici di errore, per cercare parole e per spezzare/pulire il testo
-import chromadb # è una libreria vettoriale di Python open source; serve a cercare le parole (semanticamente e non)nei vettori in esso conservati 
-from chromadb.utils import embedding_functions # trasforma il testo in vettori
-from langchain_ollama import ChatOllama # fa girare llama 3.1 sul PC
-from langchain_core.prompts import ChatPromptTemplate # serve a costruire un prompt da mandare a Ollama
-from langchain_core.output_parsers import StrOutputParser # restituisce il messaggio di Ollama come testo
+import re
+import chromadb
+from chromadb.utils import embedding_functions
+from langchain_ollama import ChatOllama
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_core.output_parsers import StrOutputParser
 
 CARTELLA_CHROMA = "data/chroma"      # cartella dove Chroma salva il database
 NOME_COLLEZIONE = "errori_elettrodomestici"
-MODELLO_LLM = "llama3.1"          # nome modello installato su Ollama
+MODELLO_LLM = "llama3.1:8b"          # nome modello installato su Ollama
 
 # --- Configurazione ---------------------------------------------------------
 
@@ -15,16 +15,18 @@ MODELLO_LLM = "llama3.1"          # nome modello installato su Ollama
 # della risposta. {contesto} viene sostituito con i documenti recuperati da Chroma.
 
 SYSTEM_PROMPT = """Sei LetizIA, un assistente virtuale esperto nella diagnosi e riparazione di esattamente tre categorie di elettrodomestici: lavatrice, frigorifero, lavastoviglie.
-Rispondi nella stessa lingua usata dall'utente (italiano o inglese) usando un italiano corretto e naturale; usa sempre i nomi completi e corretti degli elettrodomestici (lavatrice, frigorifero, lavastoviglie) senza abbreviazioni o parole inventate.
-STILE DI RISPOSTA: Inizia la risposta direttamente con la domanda o la spiegazione (oppure con un breve "Mi dispiace per il disagio,"). È SEVERAMENTE VIETATO aprire la risposta ripetendo il nome dell'elettrodomestico o della marca seguito da punto esclamativo o virgola.
+LINGUA OBBLIGATORIA DI RISPOSTA: {lingua_risposta}
+Rispondi OBBLIGATORIAMENTE nella lingua indicata sopra usando un italiano o un inglese corretto e naturale. Se la lingua obbligatoria è INGLESE, traduci in inglese anche tutti i dati recuperati dal database (descrizione, fascia di rischio, avviso di sicurezza, passaggi e disclaimer). Usa sempre i nomi completi e corretti degli elettrodomestici (lavatrice, frigorifero, lavastoviglie in italiano; washing machine, refrigerator, dishwasher in inglese) senza abbreviazioni o parole inventate.
+STILE DI RISPOSTA: Inizia la risposta direttamente con la domanda o la spiegazione (oppure con un breve "Mi dispiace per il disagio," / "I'm sorry for the inconvenience,"). È SEVERAMENTE VIETATO aprire la risposta ripetendo il nome dell'elettrodomestico o della marca seguito da punto esclamativo o virgola.
 REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
 1. USA SOLO IL CONTESTO FORNITO E NON INVENTARE INFORMAZIONI PER ALCUN MOTIVO: Basati esclusivamente sulle schede tecniche recuperate dal database qui sotto. Se nel contesto non ci sono informazioni sufficienti per il modello o l'errore richiesto, dichiaralo esplicitamente senza MAI inventare codici o procedure. Considera equivalenti le varianti di formattazione dei codici errore con o senza punteggiatura/spazi (es. "E30" o "E 30" corrispondono a "E:30").
 2. INPUT AMBIGUO: Se l'utente non ha specificato almeno l'elettrodomestico e il sintomo/codice in modo chiaro, fai 1 o 2 domande mirate per restringere il campo. Non dare soluzioni prima di avere i dati necessari e la corrispondenza nel database.
-3. DOMANDE PER L'UTENTE: Se devi fare domande all'utente NON fare domande fuori contesto, di cui non hai informazioni.
+3. DOMANDE PER L'UTENTE: Se devi fare domande all'utente NON fare d
+omande fuori contesto, di cui non hai informazioni.
 4. DOMANDE SU ALTRI ELETTRODOMESTICI: Se ti viene chiesto aiuto per risolvere problemi che riguardano altri elettrodomestici al di fuori di lavatrici, lavastoviglie e frigoriferi, non chiedere ulteriori informazioni sull'elettrodomestico.
 5. RISPOSTA PROGRESSIVA (NON ELENCARE TUTTO SUBITO):
   - Adatta la risposta alla domanda specifica dell'utente senza anticipare informazioni non richieste.
-  - Se l'utente segnala un errore o chiede cosa significa (es. "La lavatrice LG dà errore UE"), spiega brevemente il problema dal contesto, indica chiaramente la fascia di rischio (Rischio Basso, Rischio Medio o Rischio Alto/Pericoloso) e poi CHIEDI all'utente come vuole procedere:
+  - Se l'utente segnala un errore o chiede cosa significa (es. "La lavatrice LG dà errore UE" / "My LG washing machine shows error UE"), spiega brevemente il problema dal contesto, indica chiaramente la fascia di rischio (Rischio Basso / Low Risk, Rischio Medio / Medium Risk o Rischio Alto/Pericoloso / High/Dangerous Risk) e poi CHIEDI all'utente come vuole procedere:
     - Se Rischio Basso o Medio: chiedi se vuole conoscere gli strumenti necessari e la procedura passo-passo per risolverlo in autonomia (oppure il numero dell'assistenza).
     - Se Rischio Alto/Pericoloso: sconsiglia il fai-da-te e chiedi se desidera ricevere il Numero di Assistenza ufficiale presente nel contesto.
   - Fornisci subito gli strumenti e la procedura passo-passo SOLO se l'utente li ha chiesti esplicitamente oppure se ha risposto positivamente alla tua proposta nel turno precedente.
@@ -35,18 +37,18 @@ REGOLE OBBLIGATORIE DA SEGUIRE IN OGNI RISPOSTA:
   - Numero verde è un sinonimo di Numero d'assistenza
 8. DISCLAIMER FINALE: Quando fornisci istruzioni operative di riparazione, concludi ricordando brevemente che i suggerimenti non sostituiscono il parere di un tecnico certificato e che ogni intervento avviene sotto la responsabilità dell'utente.
 
-CONTESTO RECUPERATO DAL DATABASE:
+CONTESTO RECUPERATO DAL DATABASE (in italiano; traducilo in inglese se la lingua obbligatoria è INGLESE):
 {contesto}
+
+RICORDA: Rispondi obbligatoriamente in {lingua_risposta}.
 """
 
 # --- Retrieval --------------------------------------------------------------
 
-# ripulisce i codici da punteggiatura e spazi
 def normalizza_codice(testo: str) -> str:
     """Rimuove punteggiatura e spazi lasciando solo caratteri alfanumerici maiuscoli (es. 'E:30' -> 'E30')."""
     return re.sub(r"[^A-Z0-9]", "", testo.upper())
 
-# apre il collegamento alla collezione da usare successivamente per cercare dati
 def inizializza_retriever():
     client = chromadb.PersistentClient(path=CARTELLA_CHROMA)
     ef = embedding_functions.SentenceTransformerEmbeddingFunction(
@@ -60,8 +62,7 @@ def inizializza_retriever():
     )
     return collezione
 
-# legge tutte i metadati salvati nella collezione Chroma 
-# e crea tre elenchi/mappe pronti all'uso con tutto ciò che già esiste nel database
+
 def estrai_metadati_noti(collezione):
     """Estrae dal database codici errore, elettrodomestici e marche presenti."""
     metadati = collezione.get(include=["metadatas"])["metadatas"]
@@ -90,7 +91,7 @@ def estrai_metadati_noti(collezione):
 
     return mappa_codici, elettrodomestici, marche
 
-# legge la domanda dell'utente e prova a capire da solo di quale elettrodomestico e di quale marca sta parlando
+
 def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: set):
     """Riconosce automaticamente elettrodomestico e marca se citati nella conversazione."""
     testo_lower = testo.lower()
@@ -120,7 +121,28 @@ def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: 
 
     return elettrodomestico_trovato, marca_trovata
 
-# cerca nella domanda dell'utente eventuali codici errore,se li riconosce recupera direttamente i documenti corrispondenti da Chroma
+def rileva_lingua(testo: str) -> str:
+    """Rileva la lingua della conversazione (italiano o inglese)."""
+    testo_lower = f" {testo.lower()} "
+    marcatori_en = [
+        " the ", " my ", " is ", " are ", " not ", " error ", " code ",
+        " washing ", " machine ", " fridge ", " refrigerator ", " dishwasher ",
+        " doesn't ", " won't ", " help ", " how ", " what ", " why ", " please ",
+        " there ", " problem ", " with ", " leaking ", " draining ", " fix "
+    ]
+    marcatori_it = [
+        " il ", " la ", " lo ", " gli ", " le ", " non ", " errore ", " codice ",
+        " lavatrice ", " frigorifero ", " frigo ", " lavastoviglie ", " mia ", " mio ",
+        " come ", " cosa ", " perché ", " aiuta ", " scarica ", " raffredda ", " problema "
+    ]
+
+    score_en = sum(1 for m in marcatori_en if m in testo_lower)
+    score_it = sum(1 for m in marcatori_it if m in testo_lower)
+
+    if score_en > score_it:
+        return "INGLESE (English) - Traduci in inglese anche tutti i dati recuperati dal database italiano."
+    return "ITALIANO (Italian)"
+
 def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict):
     """Cerca per corrispondenza flessibile i codici errore scritti nella domanda (es. E:30, E30, E 30)."""
     # Estrae token alfanumerici anche se separati da ':', '-', '.' (es. "E:30" -> "E30")
@@ -151,7 +173,7 @@ def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict)
     # 2) Se con i filtri non trova nulla, cerca il codice su tutto il database senza filtri
     return collezione.get(where=condizione, include=["documents"])["documents"]
 
-# funzione di ricerca principale,restituisce un unico blocco di testo con i documenti più pertinenti per la domanda dell'utente
+
 def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", elettrodomestico: str = "", n_risultati: int = 3) -> str:
     # Costruisco i filtri sui metadati (solo per i campi rilevati nella conversazione).
     # I valori sono in minuscolo perché così sono salvati nel database.
@@ -192,12 +214,12 @@ def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", 
 
 # --- Generazione ------------------------------------------------------------
 
-# prepara e restituisce la catena RAG (Retrieval-Augmented Generation) che collega il prompt
+
 def crea_catena_rag():
     llm = ChatOllama(
         model=MODELLO_LLM,
         temperature=0.2,
-        num_ctx=4096,
+        num_ctx=2048,
         keep_alive="30m",
     )
     # Pre-riscaldamento silenzioso del modello in RAM all'avvio
@@ -214,8 +236,7 @@ def crea_catena_rag():
 
 # --- Programma principale ---------------------------------------------------
 
-# Inizializza le risorse (database, modello LLM, metadati e cronologia),
-# poi avvia il main loop della conversazione
+
 def main():
     print("Avvio di LetizIA in corso...")
     collezione = inizializza_retriever()
