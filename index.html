@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letizia-AI</title>
+<style>
+  :root {
+    --bg-main: #fcfbf7;
+    --bg-sidebar: #f3f2ee;
+    --bg-surface: #ffffff;
+    --text-primary: #18181b;
+    --text-secondary: #64748b;
+    --border-color: #e4e4e7;
+    --accent-blue: #38bdf8;
+    --accent-blue-hover: #0ea5e9;
+    --sidebar-width: 260px;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    display: flex;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    height: 100vh;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    overflow: hidden;
+  }
+
+  /* Barra fissa in alto a sinistra (sempre visibile anche a sidebar chiusa) */
+  .top-brand-bar {
+    position: fixed;
+    top: 14px;
+    left: 14px;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 34px;
+  }
+
+  .sidebar-toggle {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.15s ease;
+  }
+
+  .sidebar-toggle:hover {
+    background: rgba(0, 0, 0, 0.06);
+  }
+
+  body.sidebar-collapsed .sidebar-toggle {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  }
+
+  .sidebar-toggle svg {
+    width: 18px;
+    height: 18px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+
+  .brand-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .brand-logo {
+    width: 22px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+
+  .brand {
+    display: block;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+  }
+
+  /* Sidebar richiudibile e ridimensionabile */
+  .sidebar {
+    position: relative;
+    width: var(--sidebar-width);
+    min-width: 210px;
+    max-width: 420px;
+    background: var(--bg-sidebar);
+    padding: 68px 14px 62px;
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    transition: width 0.2s ease, padding 0.2s ease, opacity 0.2s ease;
+  }
+
+  body.sidebar-collapsed .sidebar {
+    width: 0 !important;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    border-right: none;
+    overflow: hidden;
+    opacity: 0;
+  }
+
+  .sidebar-resizer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 5px;
+    height: 100%;
+    cursor: col-resize;
+    background: transparent;
+    transition: background 0.15s ease;
+  }
+
+  .sidebar-resizer:hover,
+  .sidebar-resizer.resizing {
+    background: rgba(56, 189, 248, 0.45);
+  }
+
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 9px 10px;
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.15s ease;
+  }
+
+  .nav-item:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+
+  .nav-item svg,
+  .send svg {
+    width: 18px;
+    height: 18px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .section-label {
+    margin: 22px 0 8px;
+    padding-left: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    flex-shrink: 0;
+  }
+
+  .recent-scroll {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  .recent-empty {
+    padding-left: 10px;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  #recent-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  #recent-list button {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    text-align: left;
+    padding: 8px 10px;
+    margin-bottom: 2px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    font-size: 13.5px;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: background 0.15s ease;
+  }
+
+  #recent-list button svg {
+    width: 15px;
+    height: 15px;
+    stroke: var(--text-secondary);
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+
+  #recent-list button span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #recent-list button:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+
+  #recent-list li.active button {
+    font-weight: 600;
+    background: #e4e4e7;
+  }
+
+  /* Selettore lingua fisso in basso a sinistra (sempre visibile anche a sidebar chiusa) */
+  .bottom-lang-bar {
+    position: fixed;
+    bottom: 14px;
+    left: 14px;
+    z-index: 100;
+  }
+
+  .lang-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  }
+
+  .lang-btn:hover {
+    background: #fafafa;
+    border-color: #cbd5e1;
+  }
+
+  .lang-btn svg {
+    width: 16px;
+    height: 16px;
+    stroke: var(--text-secondary);
+    fill: none;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .lang-menu {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 0;
+    min-width: 136px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 5px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.09);
+    z-index: 120;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .lang-menu[hidden] {
+    display: none;
+  }
+
+  .lang-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px 10px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-primary);
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .lang-option:hover {
+    background: #f4f4f5;
+  }
+
+  .lang-option.active {
+    font-weight: 600;
+    background: #f0f9ff;
+    color: #0284c7;
+  }
+
+  .lang-option .check {
+    font-size: 12px;
+    opacity: 0;
+  }
+
+  .lang-option.active .check {
+    opacity: 1;
+  }
+
+  /* Area principale */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    min-width: 0;
+    background: var(--bg-main);
+  }
+
+  .chat {
+    flex: 1;
+    overflow-y: auto;
+    padding: 56px 24px 24px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Schermata di benvenuto con lavatrice mascotte */
+  .welcome {
+    margin: auto;
+    max-width: 660px;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+  }
+
+  .welcome[hidden] {
+    display: none;
+  }
+
+  .mascot-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+
+  .washer-svg {
+    width: 130px;
+    height: 150px;
+    overflow: visible;
+    animation: washer-bob 3.2s ease-in-out infinite;
+  }
+
+  .washer-drum-spin {
+    transform-origin: 60px 67px;
+    animation: drum-spin 4.5s linear infinite;
+  }
+
+  .washer-water {
+    animation: water-slosh 2.4s ease-in-out infinite alternate;
+  }
+
+  .heel-left {
+    transform-origin: 42px 111px;
+    animation: heel-swing-left 1.8s ease-in-out infinite alternate;
+  }
+
+  .heel-right {
+    transform-origin: 78px 111px;
+    animation: heel-swing-right 1.8s ease-in-out infinite alternate;
+  }
+
+  .eye-blink {
+    transform-origin: 69px 25px;
+    animation: eyes-blink 4.2s infinite;
+  }
+
+  @keyframes washer-bob {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+  }
+
+  @keyframes drum-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes water-slosh {
+    0% { transform: translateX(-2px) rotate(-2deg); }
+    100% { transform: translateX(2px) rotate(2deg); }
+  }
+
+  @keyframes heel-swing-left {
+    0% { transform: rotate(-5deg); }
+    100% { transform: rotate(3deg); }
+  }
+
+  @keyframes heel-swing-right {
+    0% { transform: rotate(5deg); }
+    100% { transform: rotate(-3deg); }
+  }
+
+  @keyframes eyes-blink {
+    0%, 92%, 100% { transform: scaleY(1); }
+    95% { transform: scaleY(0.15); }
+  }
+
+  .welcome h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin: 0 0 10px;
+    color: var(--text-primary);
+  }
+
+  .welcome p {
+    font-size: 15.5px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    max-width: 440px;
+    margin: 0 auto 28px;
+  }
+
+  .suggestions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    text-align: left;
+  }
+
+  .suggestion {
+    padding: 15px 18px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--text-primary);
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .suggestion:hover {
+    border-color: #cbd5e1;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+
+  /* Area messaggi */
+  .messages {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .messages[hidden] {
+    display: none;
+  }
+
+  .msg {
+    max-width: 80%;
+    padding: 13px 18px;
+    border-radius: 20px;
+    font-size: 15px;
+    line-height: 1.55;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+  }
+
+  .msg.user {
+    align-self: flex-end;
+    background: var(--accent-blue);
+    color: #ffffff;
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+    border-bottom-right-radius: 6px;
+  }
+
+  .msg.bot {
+    align-self: flex-start;
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-bottom-left-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  }
+
+  .msg.errore {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #991b1b;
+    text-shadow: none;
+  }
+
+  /* Bolle di sapone controllate da classe .is-typing (compatibile con macOS Safari/Chrome e Windows) */
+  #messages.is-typing::after {
+    content: "";
+    align-self: flex-start;
+    width: 102px;
+    height: 48px;
+    border-radius: 20px;
+    border-bottom-left-radius: 6px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 82px 36px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 42'><g><circle cx='20' cy='21' r='2.2' fill='%23e0f2fe' stroke='%2393c5fd' stroke-width='1.4'><animate attributeName='r' values='2.2;7.2;7.2;0;2.2' keyTimes='0;0.34;0.54;0.56;1' dur='1.5s' begin='0s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.55;1;1;0;0.55' keyTimes='0;0.34;0.54;0.56;1' dur='1.5s' begin='0s' repeatCount='indefinite'/></circle><circle cx='20' cy='21' r='7.5' fill='none' stroke='%2338bdf8' stroke-width='1.4' stroke-dasharray='2.4 2.4' opacity='0'><animate attributeName='r' values='7.2;7.2;9.6;9.6' keyTimes='0;0.54;0.82;1' dur='1.5s' begin='0s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0;1;0' keyTimes='0;0.53;0.56;0.84' dur='1.5s' begin='0s' repeatCount='indefinite'/></circle></g><g><circle cx='48' cy='21' r='2.2' fill='%23e0f2fe' stroke='%2393c5fd' stroke-width='1.4'><animate attributeName='r' values='2.2;7.2;7.2;0;2.2' keyTimes='0;0.34;0.54;0.56;1' dur='1.5s' begin='-0.95s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.55;1;1;0;0.55' keyTimes='0;0.34;0.54;0.56;1' dur='1.5s' begin='-0.95s' repeatCount='indefinite'/></circle><circle cx='48' cy='21' r='7.5' fill='none' stroke='%2338bdf8' stroke-width='1.4' stroke-dasharray='2.4 2.4' opacity='0'><animate attributeName='r' values='7.2;7.2;9.6;9.6' keyTimes='0;0.54;0.82;1' dur='1.5s' begin='-0.95s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0;1;0' keyTimes='0;0.53;0.56;0.84' dur='1.5s' begin='-0.95s' repeatCount='indefinite'/></circle></g><g><circle cx='76' cy='21' r='7.2' fill='%23bae6fd' stroke='%230284c7' stroke-width='1.6'><animate attributeName='r' values='2.2;7.2;7.2;0;2.2' keyTimes='0;0.34;0.54;0.56;1' dur='1.5s' begin='-0.55s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.55;1;1;0;0.55' keyTimes='0;0.34;0.54;0.56;1' dur='1.5s' begin='-0.55s' repeatCount='indefinite'/></circle><circle cx='76' cy='21' r='7.5' fill='none' stroke='%2338bdf8' stroke-width='1.4' stroke-dasharray='2.4 2.4' opacity='0'><animate attributeName='r' values='7.2;7.2;9.6;9.6' keyTimes='0;0.54;0.82;1' dur='1.5s' begin='-0.55s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0;1;0' keyTimes='0;0.53;0.56;0.84' dur='1.5s' begin='-0.55s' repeatCount='indefinite'/></circle></g></svg>");
+  }
+
+  /* Barra inserimento messaggio in basso */
+  .composer-wrap {
+    padding: 10px 24px 14px;
+    background: var(--bg-main);
+  }
+
+  .composer {
+    max-width: 780px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--bg-surface);
+    border: 1px solid #d4d4d8;
+    border-radius: 26px;
+    padding: 8px 10px 8px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .composer:focus-within {
+    border-color: #a1a1aa;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  }
+
+  #input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: var(--text-primary);
+    font-family: inherit;
+  }
+
+  #input::placeholder {
+    color: #94a3b8;
+  }
+
+  .send {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 12px;
+    background: var(--accent-blue);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.15s ease, opacity 0.15s ease;
+  }
+
+  .send:hover:not(:disabled) {
+    background: var(--accent-blue-hover);
+  }
+
+  .send:disabled {
+    background: #cbd5e1;
+    color: #ffffff;
+    cursor: not-allowed;
+  }
+
+  .disclaimer-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin: 10px 0 0;
+  }
+
+  @media (max-width: 720px) {
+    .suggestions {
+      grid-template-columns: 1fr;
+    }
+    .msg {
+      max-width: 90%;
+    }
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      z-index: 90;
+      box-shadow: 4px 0 16px rgba(0, 0, 0, 0.08);
+    }
+  }
+</style>
+</head>
+<body class="sidebar-collapsed">
+
+<div class="top-brand-bar">
+  <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Apri o chiudi barra laterale" title="Barra laterale">
+    <svg viewBox="0 0 24 24">
+      <line x1="4" y1="6" x2="20" y2="6"/>
+      <line x1="4" y1="12" x2="20" y2="12"/>
+      <line x1="4" y1="18" x2="20" y2="18"/>
+    </svg>
+  </button>
+  <div class="brand-header">
+    <svg class="brand-logo" viewBox="0 0 24 28" aria-hidden="true">
+      <rect x="2" y="2" width="20" height="24" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+      <line x1="2" y1="8" x2="22" y2="8" stroke="#1e293b" stroke-width="1.8"/>
+      <line x1="5" y1="5" x2="10" y2="5" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="15" cy="5" r="1.2" fill="#0a84ff"/>
+      <circle cx="18.5" cy="5" r="1.2" fill="#1e293b"/>
+      <circle cx="12" cy="17" r="5.5" fill="#bae6fd" stroke="#1e293b" stroke-width="2"/>
+    </svg>
+    <span class="brand">LetizIA</span>
+  </div>
+</div>
+
+<div class="bottom-lang-bar">
+  <div class="lang-menu" id="lang-menu" hidden>
+    <button type="button" class="lang-option" data-lang="it"><span>Italiano</span><span class="check">✓</span></button>
+    <button type="button" class="lang-option" data-lang="en"><span>English</span><span class="check">✓</span></button>
+  </div>
+  <button type="button" class="lang-btn" id="lang-toggle" aria-label="Lingua" title="Lingua">
+    <svg viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <path d="M12 3a14 14 0 0 1 0 18"/>
+      <path d="M12 3a14 14 0 0 0 0 18"/>
+    </svg>
+    <span id="lang-code">IT</span>
+  </button>
+</div>
+
+<aside class="sidebar" id="sidebar">
+  <button class="nav-item" id="new-chat">
+    <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+    <span id="new-chat-label">Nuova conversazione</span>
+  </button>
+
+  <p class="section-label" id="recent-section-label">Conversazioni recenti</p>
+  <div class="recent-scroll">
+    <p class="recent-empty" id="recent-empty">Nessuna conversazione ancora.</p>
+    <ul id="recent-list"></ul>
+  </div>
+
+  <div class="sidebar-resizer" id="sidebar-resizer"></div>
+</aside>
+
+<main class="main">
+  <div class="chat" id="chat">
+    <!-- Schermata iniziale (sparisce al primo messaggio) -->
+    <section class="welcome" id="welcome">
+      <!-- Lavatrice mascotte animata con tacchi rossi e ciglia -->
+      <div class="mascot-wrap" aria-hidden="true">
+        <svg class="washer-svg" viewBox="0 0 120 142">
+          <!-- Tacchi rossi -->
+          <g class="heel-left">
+            <path d="M38 111 L47 111 L47 128 L43.5 128 L43.5 122 L38 128 L25 128 C25 124, 31 122, 38 120 Z" fill="#ef4444" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+          </g>
+          <g class="heel-right">
+            <path d="M82 111 L73 111 L73 128 L76.5 128 L76.5 122 L82 128 L95 128 C95 124, 89 122, 82 120 Z" fill="#ef4444" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+          </g>
+
+          <!-- Scocca lavatrice -->
+          <rect x="22" y="14" width="76" height="98" rx="15" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
+
+          <!-- Pannello comandi superiore -->
+          <line x1="22" y1="36" x2="98" y2="36" stroke="#1e293b" stroke-width="3"/>
+
+          <!-- Cassetto detersivo a sinistra -->
+          <rect x="29" y="20" width="22" height="10" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+          <line x1="34" y1="25" x2="46" y2="25" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+
+          <!-- Display scuro al centro con occhi azzurri e ciglia -->
+          <rect x="55" y="19" width="28" height="12" rx="3" fill="#0f172a"/>
+          <g class="eye-blink">
+            <!-- Occhio sinistro + ciglia -->
+            <circle cx="63" cy="26.5" r="2.3" fill="#38bdf8"/>
+            <path d="M59.5 23.2 Q63 20.6 66.5 23.2" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="59.5" y1="23.2" x2="58.2" y2="21.6" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+            <line x1="63" y1="21.8" x2="63" y2="20.2" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+            <line x1="66.5" y1="23.2" x2="67.8" y2="21.6" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+
+            <!-- Occhio destro + ciglia -->
+            <circle cx="75" cy="26.5" r="2.3" fill="#38bdf8"/>
+            <path d="M71.5 23.2 Q75 20.6 78.5 23.2" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="71.5" y1="23.2" x2="70.2" y2="21.6" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+            <line x1="75" y1="21.8" x2="75" y2="20.2" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+            <line x1="78.5" y1="23.2" x2="79.8" y2="21.6" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+          </g>
+
+          <!-- Pulsante accensione a destra -->
+          <circle cx="90" cy="25" r="4.8" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+          <line x1="90" y1="20.5" x2="90" y2="25" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+
+          <!-- Oblò esterno -->
+          <circle cx="60" cy="67" r="25" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
+          <!-- Vetro oblò -->
+          <circle cx="60" cy="67" r="19" fill="#e0f2fe" stroke="#1e293b" stroke-width="2.4"/>
+
+          <!-- Contenuto interno oblò clippato -->
+          <defs>
+            <clipPath id="drum-clip">
+              <circle cx="60" cy="67" r="18"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#drum-clip)">
+            <!-- Acqua -->
+            <path class="washer-water" d="M36 62 Q50 58 62 67 T84 72 L84 90 L36 90 Z" fill="#38bdf8"/>
+            <!-- Panni arancione/giallo e bolle bianche che girano -->
+            <g class="washer-drum-spin">
+              <rect x="52" y="54" width="10" height="8" rx="2.5" fill="#f97316" transform="rotate(22 57 58)"/>
+              <rect x="52" y="69" width="10" height="8" rx="2.5" fill="#facc15" transform="rotate(-28 57 73)"/>
+              <circle cx="63" cy="52" r="2.3" fill="#ffffff"/>
+              <circle cx="71" cy="63" r="1.8" fill="#ffffff"/>
+              <circle cx="49" cy="70" r="2.2" fill="#ffffff"/>
+            </g>
+          </g>
+
+          <!-- Guancette rosa e sorriso sotto l'oblò -->
+          <ellipse cx="41" cy="96" rx="4.5" ry="2.6" fill="#fda4af"/>
+          <ellipse cx="79" cy="96" rx="4.5" ry="2.6" fill="#fda4af"/>
+          <path d="M54 96 Q60 102 66 96" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <h1 id="welcome-title">Ciao! Come posso aiutarti?</h1>
+      <p id="welcome-subtitle">Dimmi elettrodomestico o marca o codice errore: ti guido passo-passo.</p>
+      <div class="suggestions" id="suggestions"></div>
+    </section>
+
+    <!-- Messaggi della conversazione -->
+    <div class="messages" id="messages" hidden></div>
+  </div>
+
+  <div class="composer-wrap">
+    <div class="composer"> <!-- CASELLA DI TESTO -->
+      <input id="input" type="text" placeholder="Scrivi il problema o il codice..." autocomplete="off">
+      <button class="send" id="send" aria-label="Invia" disabled>
+        <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </div>
+    <p class="disclaimer-note" id="disclaimer-note">LetizIA può commettere errori. Per guasti elettrici o gas contatta un tecnico qualificato.</p>
+  </div>
+</main>
+
+<script>
+  const chat = document.getElementById("chat");
+  const welcome = document.getElementById("welcome");
+  const messages = document.getElementById("messages");
+  const input = document.getElementById("input");
+  const sendBtn = document.getElementById("send");
+  const recentList = document.getElementById("recent-list");
+  const recentEmpty = document.getElementById("recent-empty");
+
+  const LANG_STORAGE_KEY = "letizia_ai_lang_v1";
+  let currentLang = localStorage.getItem(LANG_STORAGE_KEY) === "en" ? "en" : "it";
+
+  const TRANSLATIONS = {
+    it: {
+      sidebarToggle: "Apri o chiudi barra laterale",
+      newChat: "Nuova conversazione",
+      recentChats: "Conversazioni recenti",
+      noChats: "Nessuna conversazione ancora.",
+      welcomeTitle: "Ciao! Come posso aiutarti?",
+      welcomeSubtitle: "Dimmi elettrodomestico o marca o codice errore: ti guido passo-passo.",
+      inputPlaceholder: "Scrivi il problema o il codice...",
+      sendLabel: "Invia",
+      disclaimer: "LetizIA può commettere errori. Per guasti elettrici o gas contatta un tecnico qualificato.",
+      errorReply: "⚠️ Qualcosa è andato storto, riprova.",
+      langLabel: "Lingua",
+      suggestions: [
+        "La lavatrice non scarica l’acqua",
+        "La lavatrice fa rumore forte in centrifuga",
+        "La lavatrice non fa partire il programma",
+        "L'oblò della lavatrice non si apre",
+        "La lavatrice perde acqua da sotto",
+        "Lavastoviglie Bosch errore E15",
+        "La lavastoviglie non scarica l’acqua",
+        "La lavastoviglie non scalda l’acqua",
+        "La lavastoviglie lascia i piatti bagnati",
+        "La lavastoviglie non si accende",
+        "Il frigorifero non raffredda abbastanza",
+        "Il congelatore fa troppo ghiaccio",
+        "Il frigorifero perde acqua all'interno",
+        "Il frigorifero fa un ronzio continuo",
+        "La luce del frigorifero non funziona"
+      ]
+    },
+    en: {
+      sidebarToggle: "Toggle sidebar",
+      newChat: "New chat",
+      recentChats: "Recent chats",
+      noChats: "No conversations yet.",
+      welcomeTitle: "Hi! How can I help you?",
+      welcomeSubtitle: "Tell me the appliance, brand, or error code: I'll guide you step by step.",
+      inputPlaceholder: "Describe the problem or enter the code...",
+      sendLabel: "Send",
+      disclaimer: "LetizIA can make mistakes. For electrical or gas faults, contact a qualified technician.",
+      errorReply: "⚠️ Something went wrong, please try again.",
+      langLabel: "Language",
+      suggestions: [
+        "The washing machine won't drain water",
+        "The washing machine makes a loud noise when spinning",
+        "The washing machine won't start the cycle",
+        "The washing machine door won't open",
+        "The washing machine is leaking from underneath",
+        "Bosch dishwasher error E15",
+        "The dishwasher won't drain water",
+        "The dishwasher isn't heating the water",
+        "The dishwasher leaves dishes wet",
+        "The dishwasher won't turn on",
+        "The refrigerator isn't cooling enough",
+        "The freezer builds up too much ice",
+        "The refrigerator is leaking water inside",
+        "The refrigerator makes a continuous buzzing noise",
+        "The refrigerator light isn't working"
+      ]
+    }
+  };
+
+  function applyLanguage(lang) {
+    currentLang = lang === "en" ? "en" : "it";
+    localStorage.setItem(LANG_STORAGE_KEY, currentLang);
+    document.documentElement.lang = currentLang;
+
+    const t = TRANSLATIONS[currentLang];
+    document.getElementById("sidebar-toggle").setAttribute("aria-label", t.sidebarToggle);
+    document.getElementById("sidebar-toggle").title = t.sidebarToggle;
+    document.getElementById("new-chat-label").textContent = t.newChat;
+    document.getElementById("recent-section-label").textContent = t.recentChats;
+    recentEmpty.textContent = t.noChats;
+    document.getElementById("welcome-title").textContent = t.welcomeTitle;
+    document.getElementById("welcome-subtitle").textContent = t.welcomeSubtitle;
+    input.placeholder = t.inputPlaceholder;
+    sendBtn.setAttribute("aria-label", t.sendLabel);
+    document.getElementById("disclaimer-note").textContent = t.disclaimer;
+
+    const langToggle = document.getElementById("lang-toggle");
+    langToggle.setAttribute("aria-label", t.langLabel);
+    langToggle.title = t.langLabel;
+    document.getElementById("lang-code").textContent = currentLang.toUpperCase();
+
+    document.querySelectorAll(".lang-option").forEach(opt => {
+      opt.classList.toggle("active", opt.dataset.lang === currentLang);
+    });
+
+    mostraSuggerimentiCasuali();
+  }
+
+  const langToggle = document.getElementById("lang-toggle");
+  const langMenu = document.getElementById("lang-menu");
+
+  langToggle.addEventListener("click", e => {
+    e.stopPropagation();
+    langMenu.hidden = !langMenu.hidden;
+  });
+
+  document.querySelectorAll(".lang-option").forEach(opt => {
+    opt.addEventListener("click", () => {
+      applyLanguage(opt.dataset.lang);
+      langMenu.hidden = true;
+    });
+  });
+
+  document.addEventListener("click", e => {
+    if (!langMenu.hidden && !langMenu.contains(e.target) && e.target !== langToggle) {
+      langMenu.hidden = true;
+    }
+  });
+
+  // Gestione apertura/chiusura e ridimensionamento sidebar
+  const sidebar = document.getElementById("sidebar");
+  const sidebarToggle = document.getElementById("sidebar-toggle");
+  const sidebarResizer = document.getElementById("sidebar-resizer");
+
+  sidebarToggle.addEventListener("click", () => {
+    document.body.classList.toggle("sidebar-collapsed");
+  });
+
+  let isResizing = false;
+  sidebarResizer.addEventListener("mousedown", () => {
+    isResizing = true;
+    sidebarResizer.classList.add("resizing");
+    document.body.style.userSelect = "none";
+  });
+
+  window.addEventListener("mousemove", e => {
+    if (!isResizing) return;
+    const newWidth = Math.min(420, Math.max(210, e.clientX));
+    sidebar.style.width = newWidth + "px";
+  });
+
+  window.addEventListener("mouseup", () => {
+    if (!isResizing) return;
+    isResizing = false;
+    sidebarResizer.classList.remove("resizing");
+    document.body.style.userSelect = "";
+  });
+
+  const STORAGE_KEY = "letizia_ai_sessions_v1";
+  const MAX_SESSIONS = 30;
+  let sessions = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+  let currentChatId = null; // null = chat pulita (schermata iniziale)
+  const pendingChats = new Set();
+
+  function syncTypingIndicator() {
+    messages.classList.toggle("is-typing", Boolean(currentChatId && pendingChats.has(currentChatId)));
+  }
+
+  // L'array è ordinato dalla chat più recente (inizio) alla meno recente (fine)
+  function eliminaChatVecchie() {
+    while (sessions.length > MAX_SESSIONS) {
+      sessions.pop(); // toglie l'ultima, cioè la meno recente
+    }
+  }
+
+  // Porta in cima la chat in cui si è appena scritto
+  function portaInCima(session) {
+    sessions = [session, ...sessions.filter(s => s.id !== session.id)];
+  }
+
+  function saveSessions() {
+    eliminaChatVecchie();
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
+  }
+
+  // Converte **testo** in <strong>testo</strong> proteggendo l'HTML
+  function formattaTestoBot(testo) {
+    const sicuro = testo
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+    return sicuro.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  }
+
+  function renderMessageBubble(text, who) {
+    const el = document.createElement("div");
+    el.className = "msg " + who;
+    if (who.startsWith("bot")) {
+      el.innerHTML = formattaTestoBot(text);
+    } else {
+      el.textContent = text;
+    }
+    messages.appendChild(el);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function showMessages() {
+    welcome.hidden = true;
+    messages.hidden = false;
+  }
+
+  function renderRecents() { // funzione per salvare chat
+    recentList.innerHTML = "";
+    recentEmpty.hidden = sessions.length > 0;
+
+    sessions.forEach(session => {
+      const li = document.createElement("li");
+      if (session.id === currentChatId) li.classList.add("active");
+
+      const b = document.createElement("button");
+      b.title = session.title;
+      b.innerHTML = `
+        <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span></span>
+      `;
+      b.querySelector("span").textContent = session.title;
+      b.onclick = () => loadChat(session.id);
+
+      li.appendChild(b);
+      recentList.appendChild(li);
+    });
+  }
+
+  // Riapre una chat salvata per rileggerla o riprenderla
+  function loadChat(id) {
+    const session = sessions.find(s => s.id === id);
+    if (!session) return;
+
+    currentChatId = id;
+    showMessages();
+    messages.innerHTML = "";
+    session.messages.forEach(m => renderMessageBubble(m.text, m.who));
+    renderRecents();
+    syncTypingIndicator();
+    input.focus();
+    mostraSuggerimentiCasuali();
+  }
+
+  // Chiamata al backend Flask: invia lo storico precedente e la lingua selezionata
+  async function askBot(text, history) {
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: text, history: history, lang: currentLang })
+      });
+      if (!res.ok) throw new Error("Errore " + res.status);
+      const data = await res.json();
+      return data.reply;
+    } catch (err) {
+      console.error(err);
+      return null;
+    }
+  }
+
+  async function sendMessage(text) {
+    text = text.trim();
+    if (!text) return;
+    document.querySelectorAll(".errore").forEach(e => e.remove());
+
+    let session = sessions.find(s => s.id === currentChatId);
+
+    // Nessuna chat attiva: ne crea una nuova al primo messaggio
+    if (!session) {
+      session = { id: crypto.randomUUID(), title: text, messages: [] };
+      currentChatId = session.id;
+      showMessages();
+    }
+
+    portaInCima(session); // vale sia per le chat nuove sia per quelle riprese
+
+    const history = session.messages.slice(); // storico prima del nuovo messaggio
+
+    session.messages.push({ who: "user", text: text });
+    renderMessageBubble(text, "user");
+    saveSessions();
+    renderRecents();
+
+    input.value = "";
+    updateSendState();
+
+    pendingChats.add(session.id);
+    syncTypingIndicator();
+
+    let reply = null;
+    try {
+      reply = await askBot(text, history);
+    } finally {
+      pendingChats.delete(session.id);
+      syncTypingIndicator();
+    }
+
+    if (reply === null) {
+      session.messages.pop(); // toglie la domanda dallo storico
+      saveSessions();
+      if (currentChatId === session.id) {
+        messages.lastChild.classList.add("errore");
+        renderMessageBubble(TRANSLATIONS[currentLang].errorReply, "bot errore");
+        input.value = text; // così ti basta premere Invio
+        updateSendState();
+      }
+      return;
+    }
+
+    session.messages.push({ who: "bot", text: reply });
+    saveSessions();
+    // Mostra la risposta solo se l'utente è ancora in quella chat
+    if (currentChatId === session.id) renderMessageBubble(reply, "bot");
+  }
+
+  function updateSendState() {
+    sendBtn.disabled = input.value.trim().length === 0;
+  }
+
+  function resetChat() {
+    currentChatId = null;
+    messages.innerHTML = "";
+    messages.hidden = true;
+    welcome.hidden = false;
+    input.value = "";
+    updateSendState();
+    renderRecents();
+    syncTypingIndicator();
+    input.focus();
+    mostraSuggerimentiCasuali();
+  }
+
+  input.addEventListener("input", updateSendState);
+  input.addEventListener("keydown", e => { if (e.key === "Enter") sendMessage(input.value); });
+  sendBtn.addEventListener("click", () => sendMessage(input.value));
+  document.getElementById("new-chat").addEventListener("click", resetChat);
+
+  // All'avvio: chat pulita, con le conversazioni precedenti solo nella sidebar
+  saveSessions();
+  renderRecents();
+
+  const suggestionsEl = document.getElementById("suggestions");
+
+  function mostraSuggerimentiCasuali(numero = 4) {
+    suggestionsEl.innerHTML = "";
+    const pesca = [...TRANSLATIONS[currentLang].suggestions]
+      .sort(() => Math.random() - 0.5)
+      .slice(0, numero);
+
+    pesca.forEach(frase => {
+      const btn = document.createElement("button");
+      btn.className = "suggestion";
+      btn.textContent = frase;
+      btn.addEventListener("click", () => sendMessage(frase));
+      suggestionsEl.appendChild(btn);
+    });
+  }
+
+  applyLanguage(currentLang);
+</script>
+</body>
+</html>
