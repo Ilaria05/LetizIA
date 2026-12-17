@@ -41,15 +41,9 @@
   <div class="chat" id="chat">
     <!-- Schermata iniziale (sparisce al primo messaggio) -->
     <section class="welcome" id="welcome">
-      <!-- FRASI CHE DOVREBBERO ESSERE COLLEGATE AL CHATBOT-->
       <h1>Ciao! Come posso aiutarti?</h1>
       <p>Dimmi elettrodomestico o marca o codice errore: ti guido passo-passo.</p>
-      <div class="suggestions">
-        <button class="suggestion">La lavatrice non scarica l’acqua</button>
-        <button class="suggestion">Lavastoviglie Bosch errore E15</button>
-        <button class="suggestion">Il frigo non raffredda abbastanza</button>
-        <button class="suggestion">Il condizionatore lampeggia</button> <!--TOGLI-->
-      </div> <!-- bottoni che possono essere tolti-->
+      <div class="suggestions" id="suggestions"></div>
     </section>
 
     <!-- Messaggi della conversazione -->
@@ -138,6 +132,7 @@
     session.messages.forEach(m => renderMessageBubble(m.text, m.who));
     renderRecents();
     input.focus();
+    mostraSuggerimentiCasuali();
   }
 
   // Chiamata al backend Flask: invia lo storico precedente per dare memoria all'AI
@@ -205,6 +200,7 @@
     updateSendState();
     renderRecents();
     input.focus();
+    mostraSuggerimentiCasuali();
     //Non cancella nulla dallo storico: chiude la chat aperta. 
     // Mette currentChatId a null, svuota e nasconde i messaggi, 
     // rimostra il benvenuto, pulisce la casella, aggiorna il pulsante e la sidebar (così nessuna chat risulta evidenziata) 
@@ -216,15 +212,49 @@
   input.addEventListener("input", updateSendState);
   input.addEventListener("keydown", e => { if (e.key === "Enter") sendMessage(input.value); });
   sendBtn.addEventListener("click", () => sendMessage(input.value));
-  document.querySelectorAll(".suggestion").forEach(b =>
-    b.addEventListener("click", () => sendMessage(b.textContent))
-  );
   document.getElementById("new-chat").addEventListener("click", resetChat);
 
   // All'avvio: chat pulita, con le conversazioni precedenti solo nella sidebar
   saveSessions(); // applica il limite anche allo storico già salvato
   renderRecents();
-  //non chiamo loadChat() perché non voglio aprire nessuna chat, solo mostrare la lista nella sidebar.
+  //non chiamo loadChat() perché non voglio aprire nessuna chat, solo mostrare la lista nella sidebar.7
+  const suggestionsEl = document.getElementById("suggestions");
+
+  const FRASI_SUGGERIMENTI = [
+    "La lavatrice non scarica l’acqua",
+    "La lavatrice fa rumore forte in centrifuga",
+    "La lavatrice non fa partire il programma",
+    "L'oblò della lavatrice non si apre",
+    "La lavatrice perde acqua da sotto",
+    "Lavastoviglie Bosch errore E15",
+    "La lavastoviglie non scarica l’acqua",
+    "La lavastoviglie non scalda l’acqua",
+    "La lavastoviglie lascia i piatti bagnati",
+    "La lavastoviglie non si accende",
+    "Il frigorifero non raffredda abbastanza",
+    "Il congelatore fa troppo ghiaccio",
+    "Il frigorifero perde acqua all'interno",
+    "Il frigorifero fa un ronzio continuo",
+    "La luce del frigorifero non funziona"
+  ];
+
+  function mostraSuggerimentiCasuali(numero = 4) {
+    suggestionsEl.innerHTML = "";
+    const pesca = [...FRASI_SUGGERIMENTI]
+      .sort(() => Math.random() - 0.5)
+      .slice(0, numero);
+
+    pesca.forEach(frase => {
+      const btn = document.createElement("button");
+      btn.className = "suggestion";
+      btn.textContent = frase;
+      btn.addEventListener("click", () => sendMessage(frase));
+      suggestionsEl.appendChild(btn);
+    });
+  }
+
+  mostraSuggerimentiCasuali();
+  
 </script>
 </body>
 </html>
