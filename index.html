@@ -147,9 +147,12 @@
       const data = await res.json();
       return data.reply;
     } catch (err) {
-      return "--METTI UNA RISPOSTA DIVERSA--";
+      console.error(err);
+      return "qualcosa è andato storto, riprova";
     }
   }
+
+
 
   async function sendMessage(text) { //se tolgo tutta questa funzione non invia nessun messaggio
     text = text.trim();
@@ -254,7 +257,7 @@
   }
 
   mostraSuggerimentiCasuali();
-  
+
 </script>
 </body>
 </html>
