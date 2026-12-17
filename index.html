@@ -179,7 +179,7 @@
     updateSendState();
 
 
-    const reply = await askBot(text, history); //se non cè questa funzione, non vi è l'avviso di erorre e l'eliminnazione del messaggio dallo storico
+    const reply = await askBot(text, history); //se non cè questa funzione, non vi è l'avviso di erorre e neanche l'eliminnazione del messaggio dallo storico
         if (reply === null) {
       session.messages.pop(); // toglie la domanda dallo storico
       saveSessions();
@@ -231,7 +231,7 @@
   // All'avvio: chat pulita, con le conversazioni precedenti solo nella sidebar
   saveSessions(); // applica il limite anche allo storico già salvato
   renderRecents();
-  //non chiamo loadChat() perché non voglio aprire nessuna chat, solo mostrare la lista nella sidebar.7
+  //non chiamo loadChat() perché non voglio aprire nessuna chat, solo mostrare la lista nella sidebar.
   const suggestionsEl = document.getElementById("suggestions");
 
   const FRASI_SUGGERIMENTI = [
