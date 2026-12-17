@@ -148,15 +148,14 @@
       return data.reply;
     } catch (err) {
       console.error(err);
-      return "qualcosa è andato storto, riprova";
+      return null;;
     }
   }
-
-
 
   async function sendMessage(text) { //se tolgo tutta questa funzione non invia nessun messaggio
     text = text.trim();
     if (!text) return;
+        document.querySelectorAll(".errore").forEach(e => e.remove());
 
     let session = sessions.find(s => s.id === currentChatId);
 
@@ -180,6 +179,17 @@
     updateSendState();
 
     const reply = await askBot(text, history);
+        if (reply === null) {
+      session.messages.pop(); // toglie la domanda dallo storico
+      saveSessions();
+      if (currentChatId === session.id) {
+        messages.lastChild.classList.add("errore");
+        renderMessageBubble("⚠️ Qualcosa è andato storto, riprova.", "bot errore");
+        input.value = text; // così ti basta premere Invio
+        updateSendState();
+      }
+      return;
+    }
 
     session.messages.push({ who: "bot", text: reply });
     saveSessions();
