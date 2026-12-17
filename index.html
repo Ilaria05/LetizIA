@@ -178,14 +178,15 @@
     input.value = "";
     updateSendState();
 
-    const reply = await askBot(text, history);
+
+    const reply = await askBot(text, history); //se non cè questa funzione, non vi è l'avviso di erorre e l'eliminnazione del messaggio dallo storico
         if (reply === null) {
       session.messages.pop(); // toglie la domanda dallo storico
       saveSessions();
       if (currentChatId === session.id) {
         messages.lastChild.classList.add("errore");
         renderMessageBubble("⚠️ Qualcosa è andato storto, riprova.", "bot errore");
-        input.value = text; // così ti basta premere Invio
+        input.value = text; // così ti basta premere Invio, senza dover riscrivere il messaggio totalmente 
         updateSendState();
       }
       return;
