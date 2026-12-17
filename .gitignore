@@ -1,9 +1,10 @@
 .venv/
-chroma_db/
 __pycache__/
-.env 
+.env
 venv/
 .DS_Store
 data/excel/
 data/json/
 data/chroma/
+*.py[cod]
+~$*.xlsx
