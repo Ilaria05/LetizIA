@@ -795,7 +795,7 @@
   const LANG_STORAGE_KEY = "letizia_ai_lang_v1";
   let currentLang = localStorage.getItem(LANG_STORAGE_KEY) === "en" ? "en" : "it";
 
-  const TRANSLATIONS = {
+  const TRANSLATIONS = { //frasi prese dal nostro database che vengono proposte randomicamente in ogni nuova conversazione
     it: {
       sidebarToggle: "Apri o chiudi barra laterale",
       newChat: "Nuova conversazione",
@@ -857,44 +857,57 @@
       ]
     }
   };
-
-  function applyLanguage(lang) {
+  //applyLanguage viene chiamata all'avvio e ogni volta che si cambia lingua, aggiorna tutti i testi dell'interfaccia
+  function applyLanguage(lang) { 
+    //accetta solo en, qualsiasi altro valore diventa it (default)
     currentLang = lang === "en" ? "en" : "it";
+    //salva la scelta nel browser e resta dopo il ricaricamento
     localStorage.setItem(LANG_STORAGE_KEY, currentLang);
     document.documentElement.lang = currentLang;
-
+    
+    //t= dizionario con i testi della lingua scelta
     const t = TRANSLATIONS[currentLang];
+    //etichetta accessibile e tooltip del pulsante per aprire/chiudere la barra laterale
     document.getElementById("sidebar-toggle").setAttribute("aria-label", t.sidebarToggle);
     document.getElementById("sidebar-toggle").title = t.sidebarToggle;
+    //testi di: nuova chat,sezione recenti,avviso "nessuna chat"
     document.getElementById("new-chat-label").textContent = t.newChat;
     document.getElementById("recent-section-label").textContent = t.recentChats;
     recentEmpty.textContent = t.noChats;
+    //titolo e sottotitolo della schermata iniziale
     document.getElementById("welcome-title").textContent = t.welcomeTitle;
     document.getElementById("welcome-subtitle").textContent = t.welcomeSubtitle;
+    //testo placeholder della casella di testo e etichetta accessibile del pulsante invio
     input.placeholder = t.inputPlaceholder;
     sendBtn.setAttribute("aria-label", t.sendLabel);
     document.getElementById("disclaimer-note").textContent = t.disclaimer;
 
+    //pulsante lingua: etichetta, tooltip e sigla mostrata (IT/EN)
     const langToggle = document.getElementById("lang-toggle");
     langToggle.setAttribute("aria-label", t.langLabel);
     langToggle.title = t.langLabel;
     document.getElementById("lang-code").textContent = currentLang.toUpperCase();
 
+    //evidenzia nel menu a tendina solo la lingua attiva
     document.querySelectorAll(".lang-option").forEach(opt => {
       opt.classList.toggle("active", opt.dataset.lang === currentLang);
     });
 
+    //rigenera i suggerimenti nella nuova lingua 
     mostraSuggerimentiCasuali();
   }
 
+  //riferimenti al pulsante e al menu della lingua
   const langToggle = document.getElementById("lang-toggle");
   const langMenu = document.getElementById("lang-menu");
 
+  //clic sul pulsane apre/chiude il menu a tendina della lingua
   langToggle.addEventListener("click", e => {
     e.stopPropagation();
     langMenu.hidden = !langMenu.hidden;
   });
 
+  //clic su una lingua la seleziona e chiude il menu
   document.querySelectorAll(".lang-option").forEach(opt => {
     opt.addEventListener("click", () => {
       applyLanguage(opt.dataset.lang);
@@ -902,6 +915,7 @@
     });
   });
 
+  //clic fuori dal menu chiude il menu
   document.addEventListener("click", e => {
     if (!langMenu.hidden && !langMenu.contains(e.target) && e.target !== langToggle) {
       langMenu.hidden = true;
@@ -909,27 +923,35 @@
   });
 
   // Gestione apertura/chiusura e ridimensionamento sidebar
+  //riferimenti a sidebar, pulsante di apertura e maniglia di ridimensionamento
   const sidebar = document.getElementById("sidebar");
   const sidebarToggle = document.getElementById("sidebar-toggle");
   const sidebarResizer = document.getElementById("sidebar-resizer");
 
+  //aggiunge/toglie la classe che il css usa per nascondere la sidebar
   sidebarToggle.addEventListener("click", () => {
     document.body.classList.toggle("sidebar-collapsed");
   });
 
+  //isResizing=true se si trascina la maniglia
   let isResizing = false;
+  //pressione del mouse sulla maniglia e inizia il ridimensionamento
+  //  blocca la selezione del testo durante il trascinamento
   sidebarResizer.addEventListener("mousedown", () => {
     isResizing = true;
     sidebarResizer.classList.add("resizing");
     document.body.style.userSelect = "none";
   });
 
+  //movimento del mouse,larghezza segue il cursore
+  //limita tra 210 e 420 px
   window.addEventListener("mousemove", e => {
     if (!isResizing) return;
     const newWidth = Math.min(420, Math.max(210, e.clientX));
     sidebar.style.width = newWidth + "px";
   });
 
+  //rilascio mouse: termina ridimensionamento e riabilita la selezione
   window.addEventListener("mouseup", () => {
     if (!isResizing) return;
     isResizing = false;
@@ -937,17 +959,24 @@
     document.body.style.userSelect = "";
   });
 
+  //chiave con cui le chat sono salvate nel local storage
   const STORAGE_KEY = "letizia_ai_sessions_v1";
+  //numero massimo chat conservate
   const MAX_SESSIONS = 30;
+  //carica le chat salvate
   let sessions = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+  //id chat aperta 
   let currentChatId = null; // null = chat pulita (schermata iniziale)
+  //id chat che stanno aspettando una risposta
   const pendingChats = new Set();
 
+  //mostra l'indicatore "sta scrivendo" solo se la chat aperta è in attesa
   function syncTypingIndicator() {
     messages.classList.toggle("is-typing", Boolean(currentChatId && pendingChats.has(currentChatId)));
   }
 
   // L'array è ordinato dalla chat più recente (inizio) alla meno recente (fine)
+  //eliminaChatVecchie rimuove le chat in eccesso oltre MAX_SESSION
   function eliminaChatVecchie() {
     while (sessions.length > MAX_SESSIONS) {
       sessions.pop(); // toglie l'ultima, cioè la meno recente
@@ -959,12 +988,14 @@
     sessions = [session, ...sessions.filter(s => s.id !== session.id)];
   }
 
+  //salva array come stringa json
   function saveSessions() {
     eliminaChatVecchie();
     localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
   }
 
   // Converte **testo** in <strong>testo</strong> proteggendo l'HTML
+  // poi trasforma **testo** in grassetto
   function formattaTestoBot(testo) {
     const sicuro = testo
       .replace(/&/g, "&amp;")
@@ -973,31 +1004,39 @@
     return sicuro.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   }
 
+  //crea un fumetto (who="user", "bot" o "bot errore")
   function renderMessageBubble(text, who) {
     const el = document.createElement("div");
     el.className = "msg " + who;
+    //il bot usa innerHTML (testo già ripulito); l'utente textContent
     if (who.startsWith("bot")) {
       el.innerHTML = formattaTestoBot(text);
     } else {
       el.textContent = text;
     }
+    //aggiunge il fumetto e scorre la chat fino in fondo
     messages.appendChild(el);
     chat.scrollTop = chat.scrollHeight;
   }
 
+  //nasconde il benvenuto e mostra l'area messaggi
   function showMessages() {
     welcome.hidden = true;
     messages.hidden = false;
   }
 
+  //ridisegna l'elenco delle chat recenti nella sidebar(non salva ci pensa saveSession)
   function renderRecents() { // funzione per salvare chat
+    //svuota l'elenco e mostra l'avviso "nessuna chat" solo se non ce ne sono
     recentList.innerHTML = "";
     recentEmpty.hidden = sessions.length > 0;
 
+    //per ogni chat crea una voce <li>, evidenziata se è quella aperta
     sessions.forEach(session => {
       const li = document.createElement("li");
       if (session.id === currentChatId) li.classList.add("active");
 
+      //pulsante con icona a fumetto e titolo (inserito con textContent)
       const b = document.createElement("button");
       b.title = session.title;
       b.innerHTML = `
@@ -1013,10 +1052,12 @@
   }
 
   // Riapre una chat salvata per rileggerla o riprenderla
+  //loadChat cerca la chat per id, se non esiste esce
   function loadChat(id) {
     const session = sessions.find(s => s.id === id);
     if (!session) return;
 
+    //la rende attiva, ridisegna messaggi elenco e indicatore, porta il cursore sull'input e rinnova i suggerimenti
     currentChatId = id;
     showMessages();
     messages.innerHTML = "";
@@ -1028,6 +1069,7 @@
   }
 
   // Chiamata al backend Flask: invia lo storico precedente e la lingua selezionata
+  //askBot funzione asincrona che restituisce la risposta del bot o null se fallisce
   async function askBot(text, history) {
     try {
       const res = await fetch("/api/chat", {
@@ -1035,24 +1077,32 @@
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: text, history: history, lang: currentLang })
       });
+      //res.ok è false per gli HTTP fuori da 200-299
       if (!res.ok) throw new Error("Errore " + res.status);
+      //legge il json e restituisce iil campo reply che è la risposta del bot
       const data = await res.json();
       return data.reply;
+      //errore di rete, HTTP o lettura json, lo registra in console
     } catch (err) {
       console.error(err);
       return null;
     }
   }
 
-  async function sendMessage(text) {
+  //gesisce l'intero invio del messagggio
+  async function sendMessage(text) { 
+    //toglie spazi ai lati e se il testo è vuoto non fa nulla
     text = text.trim();
     if (!text) return;
+    //rimuove eventuali messaggi di errore precedenti
     document.querySelectorAll(".errore").forEach(e => e.remove());
 
+    //cerca chat aperta
     let session = sessions.find(s => s.id === currentChatId);
 
     // Nessuna chat attiva: ne crea una nuova al primo messaggio
     if (!session) {
+      //id univoco, titolo = primo messaggio
       session = { id: crypto.randomUUID(), title: text, messages: [] };
       currentChatId = session.id;
       showMessages();
@@ -1062,17 +1112,21 @@
 
     const history = session.messages.slice(); // storico prima del nuovo messaggio
 
+    //aggiunge il messaggio dell'utente allo storico, lo mostra e salva e aggiorna la sidebar
     session.messages.push({ who: "user", text: text });
     renderMessageBubble(text, "user");
     saveSessions();
     renderRecents();
 
+    //svuota input e disabilita il pulsante invio
     input.value = "";
     updateSendState();
 
+    //segna le chat come in attesa
     pendingChats.add(session.id);
     syncTypingIndicator();
 
+    //attende la risposta del bot, se fallisce rimuove il messaggio dell'utente e mostra un errore
     let reply = null;
     try {
       reply = await askBot(text, history);
@@ -1081,9 +1135,12 @@
       syncTypingIndicator();
     }
 
+    //se invio fallito
     if (reply === null) {
       session.messages.pop(); // toglie la domanda dallo storico
       saveSessions();
+      //solo se l'utente è ancora in quella chat segna la domanda come errore
+      //mostra il messaggio di errore e rimette in input il testo
       if (currentChatId === session.id) {
         messages.lastChild.classList.add("errore");
         renderMessageBubble(TRANSLATIONS[currentLang].errorReply, "bot errore");
@@ -1093,21 +1150,25 @@
       return;
     }
 
+    //successo: aggiunge la risposta allo storico e salva
     session.messages.push({ who: "bot", text: reply });
     saveSessions();
     // Mostra la risposta solo se l'utente è ancora in quella chat
     if (currentChatId === session.id) renderMessageBubble(reply, "bot");
   }
 
+  //disabilita il pulsante invio se l'input è vuoto o di soli spazi
   function updateSendState() {
     sendBtn.disabled = input.value.trim().length === 0;
   }
 
+  //resetChat: torna alla schermata iniziale per una nuova chat
   function resetChat() {
     currentChatId = null;
     messages.innerHTML = "";
     messages.hidden = true;
     welcome.hidden = false;
+    //pulisce l'input e aggiorna pulsante, elenco, indicatore, suggerimenti
     input.value = "";
     updateSendState();
     renderRecents();
@@ -1116,6 +1177,7 @@
     mostraSuggerimentiCasuali();
   }
 
+  //collegamento eventi: digitazione,tasto invio,pulsante invio, "nuova chat"
   input.addEventListener("input", updateSendState);
   input.addEventListener("keydown", e => { if (e.key === "Enter") sendMessage(input.value); });
   sendBtn.addEventListener("click", () => sendMessage(input.value));
@@ -1125,14 +1187,19 @@
   saveSessions();
   renderRecents();
 
+  //contenitore dei pulsanti di suggerimento
   const suggestionsEl = document.getElementById("suggestions");
 
+  //mostraSuggerimentiCasuali: mostra alcune frasi a caso (4)
   function mostraSuggerimentiCasuali(numero = 4) {
+    //svuota i suggerimenti precedenti
     suggestionsEl.innerHTML = "";
+    //copia l'array, lo mescola e prende i primi elementi
     const pesca = [...TRANSLATIONS[currentLang].suggestions]
       .sort(() => Math.random() - 0.5)
       .slice(0, numero);
 
+    //per ogni frase crea un pulsante che se cliccato lo invia
     pesca.forEach(frase => {
       const btn = document.createElement("button");
       btn.className = "suggestion";
@@ -1142,6 +1209,7 @@
     });
   }
 
+  //Avvio: applica la lingua corrente (e mostra anche i suggerimenti)
   applyLanguage(currentLang);
 </script>
 </body>
