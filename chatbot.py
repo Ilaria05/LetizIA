@@ -49,10 +49,12 @@ RICORDA: Rispondi obbligatoriamente in {lingua_risposta}.
 
 # --- Retrieval --------------------------------------------------------------
 
+# normalizza il testo togliendo spazi e punteggiature
 def normalizza_codice(testo: str) -> str:
     """Rimuove punteggiatura e spazi lasciando solo caratteri alfanumerici maiuscoli (es. 'E:30' -> 'E30')."""
     return re.sub(r"[^A-Z0-9]", "", testo.upper())
 
+# apre il database già creato e lo restituisce, pronto per farci ricerche
 def inizializza_retriever():
     client = chromadb.PersistentClient(path=CARTELLA_CHROMA)
     ef = embedding_functions.SentenceTransformerEmbeddingFunction(
@@ -66,7 +68,8 @@ def inizializza_retriever():
     )
     return collezione
 
-
+# legge tutto il database e prepara tre elenchi di ciò che contiene: 
+# codici errore, tipi di elettrodomestico e marche. Così facendo, il chatbot può riconoscerli quando l'utente li scrive.
 def estrai_metadati_noti(collezione):
     """Estrae dal database codici errore, elettrodomestici e marche presenti."""
     metadati = collezione.get(include=["metadatas"])["metadatas"]
@@ -95,7 +98,7 @@ def estrai_metadati_noti(collezione):
 
     return mappa_codici, elettrodomestici, marche
 
-
+# cerca in quello che scrive l'utente di quale elettrodomestico e di quale marca sta parlando
 def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: set):
     """Riconosce automaticamente elettrodomestico e marca se citati nella conversazione."""
     testo_lower = testo.lower()
@@ -124,7 +127,7 @@ def rileva_filtri_da_testo(testo: str, elettrodomestici_noti: set, marche_note: 
             break
 
     return elettrodomestico_trovato, marca_trovata
-
+# cerca di capire se l'utente sta scrivendo in italiano o in inglese, contando le parole tipiche di ciascuna lingua
 def rileva_lingua(testo: str) -> str:
     """Rileva la lingua della conversazione (italiano o inglese)."""
     testo_lower = f" {testo.lower()} "
@@ -147,6 +150,7 @@ def rileva_lingua(testo: str) -> str:
         return "INGLESE (English) - Traduci in inglese anche tutti i dati recuperati dal database italiano."
     return "ITALIANO (Italian)"
 
+# cerca nella domanda un codice errore e, se lo trova nel database, restituisce le schede corrispondenti
 def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict):
     """Cerca per corrispondenza flessibile i codici errore scritti nella domanda (es. E:30, E30, E 30)."""
     # Estrae token alfanumerici anche se separati da ':', '-', '.' (es. "E:30" -> "E30")
@@ -177,7 +181,7 @@ def trova_per_codice(collezione, domanda: str, where_clause, mappa_codici: dict)
     # 2) Se con i filtri non trova nulla, cerca il codice su tutto il database senza filtri
     return collezione.get(where=condizione, include=["documents"])["documents"]
 
-
+# trova nel database le schede più utili per rispondere alla domanda
 def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", elettrodomestico: str = "", n_risultati: int = 3) -> str:
     # Costruisco i filtri sui metadati (solo per i campi rilevati nella conversazione).
     # I valori sono in minuscolo perché così sono salvati nel database.
@@ -218,7 +222,7 @@ def cerca_nel_db(collezione, domanda: str, mappa_codici: dict, marca: str = "", 
 
 # --- Generazione ------------------------------------------------------------
 
-
+# prepara la "catena di montaggio" che genera le risposte del chatbot
 def crea_catena_rag():
     llm = ChatOllama(
         model=MODELLO_LLM,
@@ -240,7 +244,7 @@ def crea_catena_rag():
 
 # --- Programma principale ---------------------------------------------------
 
-
+# mette insieme i pezzi visti finora e fa funzionare la chat da terminale
 def main():
     print("Avvio di LetizIA in corso...")
     collezione = inizializza_retriever()
