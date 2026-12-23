@@ -58,7 +58,7 @@ def processa_excel(percorso_excel):
 
     print(f"Creato {percorso_output} con {len(lista_errori)} errori!")
 
-#Crea una lista co  tutti i file Excel nella cartella 'data/excel' che finiscono con '.xlsx'(ignorando file temporanei '~$')
+#Crea una lista con  tutti i file Excel nella cartella 'data/excel' che finiscono con '.xlsx'(ignorando file temporanei '~$')
 
 def main():
     files=[f
