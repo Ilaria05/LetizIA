@@ -49,8 +49,8 @@ def processa_excel(percorso_excel):
 
     #Conversione in JSON
     
-    prima_categoria= lista_errori[0]["elettrodomestico"].split()[0].lower()
-    nome_file= re.sub(r"[^a-z0-9\-]","-", prima_categoria)+".json"
+    nome_base = os.path.splitext(os.path.basename(percorso_excel))[0].lower()
+    nome_file = re.sub(r"[^a-z0-9_\-]", "_", nome_base) + ".json"
     percorso_output= os.path.join(CARTELLA_JSON, nome_file)
 
     with open(percorso_output,"w",encoding="utf-8") as f:
