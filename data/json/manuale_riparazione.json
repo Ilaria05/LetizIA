@@ -1,0 +1,1212 @@
+[
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Preparazione e precauzioni prima di ogni riparazione (DW50R40** e DW60M****)",
+    "descrizione": [
+      "Valido per entrambi i manuali Samsung. Samsung non risponde di danni o problemi di sicurezza causati da riparazioni non eseguite da Samsung o da un fornitore autorizzato e i danni da tentativi di riparazione di personale non autorizzato non sono coperti dalla garanzia",
+      "Le parti riparabili dall'utente sono limitate a cerniera della porta e guarnizioni, altre guarnizioni, bracci irroratori, filtri di scarico, ripiani interni e parti periferiche in plastica come cestini e coperchi",
+      "L'etichetta con il codice del modello si trova sul bordo della vasca (con la porta aperta, sull'etichetta del codice a barre sul lato sinistro della vasca)",
+      "Il nome della parte sul sito dei ricambi (samsung.com) potrebbe differire da quello del manuale: scegliere il nome corretto"
+    ],
+    "soluzione": [
+      "Indossare guanti di sicurezza durante le riparazioni",
+      "Per manipolare carichi pesanti devono lavorare più di 2 persone",
+      "Rimuovere l'acqua residua all'interno del prodotto (scaricare l'acqua azionando la pompa di scarico)",
+      "Chiudere la valvola di alimentazione dell'acqua (bloccare il rubinetto collegato al tubo di ingresso)",
+      "Spegnere l'alimentazione e scollegare il cavo di alimentazione (disattivare anche l'interruttore di circuito collegato al prodotto)",
+      "Rimuovere tutti gli oggetti, compresi i cestelli, dall'interno della lavastoviglie",
+      "Estrarre l'unità dal lavello e appoggiarla sul pavimento facendo attenzione al tubo di scarico",
+      "Disinstallare la lavastoviglie dal mobile salvo semplici lavori",
+      "Scollegare i tubi di ingresso e scarico dal condotto se sono troppo corti per estrarre abbastanza la lavastoviglie dal mobile",
+      "Rimuovere l'acqua residua nella coppa e nei tubi con uno straccio o un aspirapolvere (rischio che l'acqua fuoriesca sul pavimento)",
+      "Strumenti: chiave regolabile, chiave a bocca 1-7/16\", pinze per morsa, cacciavite Phillips, piatto e Torx T15, pinza, pinza a becchi lunghi, strumento di bloccaggio dell'orecchio (per il rimontaggio del morsetto-piega con la parte SVC)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione coperchio dell'involucro del freno / guarnizione del freno (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambi: coperchio dell'involucro del freno DD81-02725A",
+      "guarnizione del freno DD81-02726A",
+      "viti Tipo A DD81-02693A (2 pezzi), Tipo B DD81-02694A, Tipo C DD81-02692A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere le 3 viti che collegano il pannello laterale sinistro al lato anteriore (Tipo A 2 pezzi, Tipo B 1 pezzo; nei modelli da libera installazione non si usano viti di tipo B)",
+      "Smontaggio 2) Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio",
+      "Smontaggio 3) Rimuovere le 3 viti sul lato posteriore (Tipo C 1 pezzo, Tipo B 2 pezzi); nei modelli da libera installazione togliere il coperchio superiore rimuovendo 2 viti di tipo A, tirandolo prima all'indietro e poi verso l'alto",
+      "Smontaggio 4) Rimuovere 1 vite sul lato sinistro della guida superiore della vasca (DD81-02694A)",
+      "Smontaggio 5) Togliere il pannello laterale sinistro. Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni",
+      "Smontaggio 6) Rimuovere il coperchio dell'involucro del freno ruotandolo in senso antiorario con una pinza a becchi lunghi (cautela: la parte metallica delle pinze può causare danni, usare le maniglie delle pinze)",
+      "Smontaggio 7) Rimuovere la guarnizione del freno dall'involucro del freno",
+      "Montaggio 1) Mettere la guarnizione del freno sull'involucro del freno e fissare il coperchio ruotandolo in senso orario con una pinza a becchi lunghi (usare la parte della maniglia). Cautela: verificare il corretto assemblaggio della guarnizione, un montaggio errato potrebbe provocare perdite d'acqua",
+      "Montaggio 2) Montare il pannello laterale sinistro con le viti nelle loro posizioni originali, senza mischiarle. Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cerniera della porta (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambi: gruppo cerniera destro DD82-01675A",
+      "gruppo cerniera sinistro DD82-01676A",
+      "viti Tipo A DD81-02756A (2), Tipo B DD81-02758A (6), Tipo C DD81-02757A (6), supporto telaio porta DD81-02728A (2), viti cerniera DD81-02764A (4)",
+      "La cerniera della porta e la cerniera della guida vengono sostituite come prodotto assemblato (non sono fornite parti separate)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Preparazione: rimuovere il pannello laterale sinistro e destro (vedi coperchio dell'involucro del freno)",
+      "Smontaggio 2) Rimuovere le 8 viti che fissano il gruppo del pannello di controllo con cacciavite Torx T15 (Tipo A 2 pezzi, Tipo B 6 pezzi). Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio; le viti possono cadere nella coppa, conservarle per il riassemblaggio",
+      "Smontaggio 3) Rimuovere il connettore del filo che collega la PBA principale alla PBA secondaria",
+      "Smontaggio 4) Rimuovere le 6 viti (Tipo C) per togliere la porta esterna con Torx T15. Cautela: fare attenzione a evitare lesioni quando si chiude la porta dopo aver rimosso la porta esterna",
+      "Smontaggio 5) Rimuovere i 2 morsetti collegati all'erogatore del detersivo e 1 filo di messa a terra collegato al supporto del telaio della porta (attenzione ai ganci dei morsetti; staccare la spina)",
+      "Smontaggio 6) Rimuovere la fune del supporto della porta dalle cerniere destra e sinistra mentre la porta è chiusa (cautela: la porta potrebbe cadere e causare lesioni)",
+      "Smontaggio 7) Spingere entrambe le coste della cerniera della guida per estrarre la porta (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Smontaggio 8) Ripetere sul lato opposto ed estrarre la porta interna con un angolo di circa 15 gradi",
+      "Smontaggio 9) Rimuovere le 2 viti per togliere il supporto del telaio della porta dalla porta interna",
+      "Smontaggio 10) Rimuovere 2 viti per lato per togliere le cerniere della porta dalla porta interna",
+      "Smontaggio 11) Togliere la cerniera della guida dalla cerniera della porta",
+      "Montaggio 1) Assemblare il gruppo cerniera della porta e il supporto del telaio della porta con le viti (4 viti cerniera, 2 viti supporto)",
+      "Montaggio 2) Mettere la porta interna nel supporto della vasca per bloccare il gancio della cerniera (angolo circa 15 gradi)",
+      "Montaggio 3) Posizionare la fune del supporto della porta su entrambi i lati della cerniera mantenendo la porta chiusa",
+      "Montaggio 4) Collegare i 2 morsetti dell'erogatore del detersivo e 1 filo di terra, evitando che il fascio di fili si blocchi in altre parti",
+      "Montaggio 5) Collegare il fascio di fili alla PBA secondaria, evitando che si blocchi in altre parti",
+      "Montaggio 6) Fissare le 8 viti per montare il gruppo del pannello di controllo con Torx T15 (Tipo A 2 pezzi, Tipo B 6 pezzi)",
+      "Montaggio 7) Assemblare i fori della porta esterna ai ganci/nervature del pannello di controllo",
+      "Montaggio 8) Serrare le 6 viti (Tipo C) per fissare la porta esterna con Torx T15"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cerniera del supporto (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambio: cerniera del supporto DD81-02763A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Preparazione: smontare il pannello laterale sinistro e destro",
+      "Smontaggio 2) Rimuovere la fune del supporto della porta dalle cerniere destra e sinistra mentre la porta è chiusa. Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio; cautela: la porta potrebbe cadere e causare lesioni",
+      "Smontaggio 3) Rimuovere la cerniera del supporto dalla cerniera della porta ruotandola per sganciarla dal gancio (cautela: attenzione alla porta senza fune)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso allo smontaggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione guarnizione della vasca (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambio: guarnizione della vasca DD81-02898A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Estrarre la vecchia guarnizione dalla staffa della vasca (Avvertenza: fare attenzione a toccare la guarnizione della staffa della vasca dopo la rimozione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 1) Versare un po' d'acqua sulla nuova guarnizione per facilitare il montaggio e piegarla a metà con la punta rivolta verso l'interno (Verificare la direzione della guarnizione: se è assemblata rivolta verso l'esterno potrebbe causare perdite di vapore o acqua)",
+      "Montaggio 2) Montare la guarnizione al centro della guarnizione della staffa della vasca e premerla per circa 20 cm su entrambi i lati rispetto alla linea centrale",
+      "Montaggio 3) Posare la guarnizione sui lati inferiori sinistro e destro (la guarnizione piegata deve essere lunga circa 3-4 cm)",
+      "Montaggio 4) Premere la guarnizione dall'angolo superiore verso entrambi i lati senza deformare la punta all'angolo (uno spazio vuoto potrebbe causare perdite di vapore)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione gruppo del rotore inferiore / gruppo dell'ugello del condotto (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambi: rotore inferiore DD81-02874A",
+      "gruppo dell'ugello del condotto DD82-01713A (DW50R4070/4060/4050) o DD82-01713B (DW50R4040)",
+      "viti DD81-02718A (2 pezzi)",
+      "Nota: non esiste un rotore superiore per il modello DW50R4040**"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta della lavastoviglie",
+      "Smontaggio 2) Togliere il rotore inferiore sollevandolo verso l'alto",
+      "Smontaggio 3) Ruotare il filtro grossolano in senso antiorario per sbloccarlo",
+      "Smontaggio 4) Rimuovere 2 viti per togliere il gruppo dell'ugello del condotto",
+      "Smontaggio 5) Rilasciare i ganci dai supporti della vasca (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni). Cautela: Assicurarsi di rimontare le parti nelle posizioni corrette: rischio di perdite o prestazioni scadenti in caso di assemblaggio errato",
+      "Montaggio 1) Mettere il supporto del rotore inferiore sulla coppa, controllando che sia montato correttamente (rischio di perdite o prestazioni scadenti)",
+      "Montaggio 2) Montare il gruppo dell'ugello del condotto ai ganci e sul supporto del rotore inferiore (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni). Cautela: Assicurarsi di rimontare le parti nelle posizioni corrette: rischio di perdite o prestazioni scadenti in caso di assemblaggio errato",
+      "Montaggio 3) Fissare le 2 viti del gruppo dell'ugello del condotto",
+      "Montaggio 4) Mettere il rotore inferiore sul supporto del rotore inferiore"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione gruppo del rotore centrale (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambio: gruppo del rotore centrale DD82-01776A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il cestello intermedio",
+      "Smontaggio 2) Rilasciare i 2 ganci per rimuovere il gruppo del rotore centrale dal cestello intermedio (cautela: non rompere i ganci)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso rispetto allo smontaggio",
+      "Montaggio 2) Nota: per smontare solo il rotore centrale allentare il supporto del rotore centrale in senso antiorario",
+      "Montaggio 3) Nota: inserire il gancio (lungo/corto) nella posizione corretta nel rotore centrale"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione filtro grossolano / filtro fine / microfiltro (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambi: filtro grossolano DD81-02452A",
+      "filtro fine DD81-02873A",
+      "microfiltro DD81-02453A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Ruotare il filtro grossolano in senso antiorario per sbloccarlo",
+      "Smontaggio 2) Separare i filtri rilasciando i ganci (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso rispetto allo smontaggio, verificando la direzione del microfiltro (i ganci devono essere rivolti verso l'alto)",
+      "Montaggio 2) Cautela: assicurarsi che il filtro grossolano sia fissato, un coperchio allentato può ridurre le prestazioni di filtraggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cestello intermedio / gruppo regolatore / staffa del regolatore (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambi: gruppo cestello intermedio DD82-01729* (DW50R4060/4050/4040) o DD82-01714B (DW50R4070)",
+      "gruppo regolatore SX/DX DD82-01719A e DD82-01720A (DW50R4070/4060)",
+      "gruppo staffa regolatore sinistro/destro DD82-01717A e DD82-01718A (DW50R4070/4060)",
+      "Nota: nei modelli DW50R4050** e DW50R4040** si usano rulli (DD82-01667A) al posto del regolatore"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il cestello intermedio (per il rotore centrale vedere la sezione gruppo del rotore centrale)",
+      "Smontaggio 2) Rilasciare i 4 ganci del gruppo regolatore (su ogni lato) dal cestello intermedio (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni). Cautela: non rompere i ganci",
+      "Montaggio 1) Assemblare il cestello intermedio con il regolatore e il regolatore della staffa insieme (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni; cautela: non rompere i ganci)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cestello inferiore (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambi: gruppo cestello inferiore DD82-01731A",
+      "viti maniglia DD81-02901A (2 pezzi)",
+      "gruppo rulli inferiori DD82-01669A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il cestello inferiore",
+      "Smontaggio 2) Svitare le 2 viti per rimuovere la maniglia del cestello",
+      "Smontaggio 3) Rilasciare il gancio per rimuovere il rullo del cestello",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso rispetto allo smontaggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione 3° cestello (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambio: gruppo 3° cestello DD82-01769A (DW50R4070/DW50R4050)",
+      "Il 3° cestello viene sostituito come prodotto assemblato (non sono fornite parti separate)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il 3° cestello dalla guida del cestello",
+      "Smontaggio 2) Tirare il 3° cestello in avanti e poi rimuoverlo sollevandolo leggermente (cautela: non rimuoverlo con forza eccessiva, potrebbe danneggiarsi)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso allo smontaggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione guida del cestello / guida del supporto posteriore (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambi: guida intermedia sinistra/destra DD81-02766A e DD81-02767A (tutti i modelli)",
+      "guida 3° sinistra/destra DD81-02958A e DD81-02959A (DW50R4070/4050)",
+      "guida di supporto intermedio posteriore DD81-02768A (tutti i modelli)",
+      "guida di supporto posteriore 3° DD81-02960A (DW50R4070/4050)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere la guida del supporto posteriore tirandola indietro dopo aver rilasciato il gancio",
+      "Smontaggio 2) Estrarre la guida del cestello (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 1) Posizionare la guida del cestello sul rullo della guida (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni); cautela: la parte anteriore della guida deve essere rivolta verso l'alto",
+      "Montaggio 2) Montare la guida del supporto posteriore alla guida del cestello, bloccando il gancio nel foro della guida del cestello"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cestello per le posate (DW50R4060BB / DW50R4040BB)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambio: cestello per le posate DD81-02924A (DW50R4060BB / DW50R4040BB)",
+      "Viene sostituito come prodotto assemblato (non sono fornite parti separate)"
+    ],
+    "soluzione": [
+      "Sostituire il cestello per le posate come prodotto assemblato (smontaggio/montaggio senza parti separate)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione tappo dell'addolcitore (DW50R40**)",
+    "descrizione": [
+      "Manuale DW50R40** (DW50R4070/4060/4050/4040 Series). Ricambio: tappo dell'addolcitore del serbatoio dell'acqua DD81-02918A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rilasciare il tappo dell'addolcitore ruotandolo in senso antiorario",
+      "Riassemblaggio: rimontare seguendo l'ordine inverso rispetto allo smontaggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione coperchio dell'involucro del freno / guarnizione del freno (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: coperchio dell'involucro del freno DD81-01387A (dado dell'interruttore dell'aria)",
+      "guarnizione del freno DD81-01388A (anello di tenuta)",
+      "viti Tipo A DD81-02693A (2 pezzi), Tipo B DD81-02694A, Tipo C DD81-02692A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere le 3 viti che collegano il pannello laterale sinistro al lato anteriore (Tipo A 2 pezzi, Tipo B 1 pezzo; nei modelli da libera installazione non si usano viti di tipo B)",
+      "Smontaggio 2) Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio",
+      "Smontaggio 3) Rimuovere le 3 viti sul lato posteriore (Tipo C 1 pezzo, Tipo B 2 pezzi); nei modelli da libera installazione togliere il coperchio superiore rimuovendo 2 viti di tipo A, tirandolo prima all'indietro e poi verso l'alto",
+      "Smontaggio 4) Rimuovere 1 vite sul lato sinistro della guida superiore della vasca (DD81-02694A)",
+      "Smontaggio 5) Togliere il pannello laterale sinistro. Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni",
+      "Smontaggio 6) Rimuovere il coperchio dell'involucro del freno ruotandolo in senso antiorario con una pinza a becchi lunghi (cautela: la parte metallica delle pinze può causare danni, usare le maniglie)",
+      "Smontaggio 7) Rimuovere la guarnizione del freno dal gruppo dell'involucro del freno",
+      "Montaggio 1) Mettere la guarnizione del freno sull'involucro del freno e fissare il coperchio ruotandolo in senso orario con una pinza a becchi lunghi (usare le maniglie delle pinze). Cautela: verificare il corretto assemblaggio della guarnizione, un montaggio errato potrebbe provocare perdite d'acqua",
+      "Montaggio 2) Montare il pannello laterale sinistro con le viti nelle loro posizioni originali, senza mischiarle. Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cerniera della porta (DW60M****, eccetto DW60M****IB)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: gruppo del collegamento della porta DX/SX DD82-01505A e DD82-01506A (eccetto DW60M****IB)",
+      "viti Tipo A DD81-01371A (2), Tipo B DD81-02466A (6), Tipo C DD81-01370A (6), supporto telaio porta DD81-02728A (2), viti cerniera DD81-02764A (4)",
+      "Nota: la cerniera della porta e la cerniera della guida vengono utilizzate solo durante il montaggio"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Preparazione: rimuovere i pannelli laterali sinistro e destro (vedi coperchio dell'involucro del freno)",
+      "Smontaggio 2) Rimuovere le 8 viti che fissano il gruppo del pannello di controllo con cacciavite Torx T15 (Tipo A 2 pezzi, Tipo B 6 pezzi). Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio; le viti possono cadere nella coppa, conservarle per il riassemblaggio",
+      "Smontaggio 3) Rimuovere il connettore del cavo della PBA secondaria (per i modelli DW6*M5*** rimuovere anche il gruppo dell'interruttore della porta)",
+      "Smontaggio 4) Rimuovere le 6 viti (Tipo C) per togliere la porta esterna con Torx T15. Cautela: fare attenzione a evitare lesioni quando si chiude la porta dopo aver rimosso la porta esterna",
+      "Smontaggio 5) Rimuovere i 2 morsetti collegati all'erogatore del detersivo e 1 filo di messa a terra collegato al supporto del telaio della porta (attenzione ai ganci dei morsetti; staccare la spina)",
+      "Smontaggio 6) Rimuovere la fune del supporto della porta dalle cerniere destra e sinistra mentre la porta è chiusa (cautela: la porta potrebbe cadere e causare lesioni)",
+      "Smontaggio 7) Spingere entrambe le coste della cerniera della guida per estrarre la porta (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Smontaggio 8) Ripetere sul lato opposto ed estrarre la porta interna con un angolo di 15 gradi",
+      "Smontaggio 9) Rimuovere le 2 viti per togliere il supporto del telaio della porta dalla porta interna",
+      "Smontaggio 10) Rimuovere 2 viti per lato per togliere le cerniere della porta dalla porta interna",
+      "Smontaggio 11) Togliere la cerniera della guida dalla cerniera della porta",
+      "Montaggio 1) Assemblare la cerniera della porta e il supporto del telaio della porta con le viti (4 viti cerniera, 2 viti supporto)",
+      "Montaggio 2) Posizionare il gruppo della porta interna nel supporto della vasca per bloccare il gancio della cerniera (angolo circa 15 gradi)",
+      "Montaggio 3) Posizionare la fune del supporto della porta su entrambi i lati della cerniera mantenendo la porta chiusa",
+      "Montaggio 4) Collegare i 2 morsetti dell'erogatore del detersivo e 1 filo di terra, evitando che il fascio di fili si blocchi in altre parti",
+      "Montaggio 5) Collegare il fascio di fili alla PBA secondaria, evitando che si blocchi in altre parti (per i modelli DW6*M5*** posizionare anche il gruppo interruttore della porta sul pannello di controllo)",
+      "Montaggio 6) Fissare le 8 viti per montare il gruppo del pannello di controllo con Torx T15 (Tipo A 2 pezzi, Tipo B 6 pezzi)",
+      "Montaggio 7) Assemblare i fori della porta esterna ai ganci del pannello di controllo",
+      "Montaggio 8) Serrare le 6 viti (Tipo C) per fissare la porta esterna con Torx T15"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione porta interna / cerniera della porta (DW60M****IB)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: gruppo porta interna DD82-01494B (DW60M6070IB) o DD82-01619B (DW60M5070IB)",
+      "gruppo del collegamento della porta SX, DX DD82-01773A e DD82-01774A (DW60M****IB)",
+      "La cerniera della porta deve essere collegata alla porta interna durante il montaggio (gruppo porta interna SVC)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Preparazione: smontare la porta esterna, il pannello di controllo, il fascio di fili e il pannello laterale",
+      "Smontaggio 2) Aprire la porta con un angolo di circa 45 gradi. Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio. Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni",
+      "Smontaggio 3) Inserire un perno o un bastoncino sottile per fissare la molla della porta (cautela: usare un perno abbastanza forte da sopportare la forza della molla)",
+      "Smontaggio 4) Rimuovere le 2 viti per lato (4 pezzi in totale) che fissano la porta interna (cautela: non ammaccare la porta interna)",
+      "Smontaggio 5) Rimuovere il fermo con cautela (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Smontaggio 6) Rimuovere il fermo con cautela facendo attenzione a non far saltare fuori la molla (potrebbe causare gravi lesioni)",
+      "Montaggio 1) Estrarre la molla e inserire un perno o un bastoncino sottile per fissarla (attenzione a non far saltare fuori la molla, gravi lesioni)",
+      "Montaggio 2) Appendere la cerniera della porta al foro della molla (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 3) Montare il fermo con cautela (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 4) Fissare le 2 viti per lato (4 pezzi in totale) per fissare la porta interna (non ammaccare la porta interna)",
+      "Montaggio 5) Rimuovere il perno. Dopo il montaggio della porta interna assemblare il fascio di fili, la porta esterna, il pannello di controllo e il pannello laterale"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cerniera del supporto (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambio: guida del collegamento della porta DD81-01367A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Preparazione: smontare il pannello laterale sinistro e destro",
+      "Smontaggio 2) Rimuovere la fune del supporto della porta dalle cerniere destra e sinistra mentre la porta è chiusa. Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio; cautela: la porta potrebbe cadere e causare lesioni",
+      "Smontaggio 3) Rimuovere la cerniera del supporto dalla cerniera della porta ruotandola per sganciarla dal gancio (cautela: attenzione alla porta senza fune)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso allo smontaggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione guarnizione della vasca (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambio: guarnizione della vasca DD81-01381A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Avvertenza: staccare la spina di alimentazione prima di procedere allo smontaggio",
+      "Smontaggio 2) Estrarre la vecchia guarnizione dalla staffa della vasca (avvertenza: fare attenzione a toccare la guarnizione della staffa della vasca dopo la rimozione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 1) Mettere un po' d'acqua sulla nuova guarnizione per montarla facilmente e piegarla a metà con la punta rivolta verso l'interno (Verificare la direzione della guarnizione: se è assemblata rivolta verso l'esterno potrebbe causare perdite di vapore o acqua)",
+      "Montaggio 2) Montare la guarnizione al centro della guarnizione della staffa della vasca e premerla per circa 20 cm su entrambi i lati rispetto alla linea centrale",
+      "Montaggio 3) Posare la guarnizione sui lati inferiori sinistro e destro (la guarnizione piegata deve essere lunga circa 3-4 cm)",
+      "Montaggio 4) Premere la guarnizione dall'angolo superiore verso il lato rimanente senza deformare la punta all'angolo (uno spazio vuoto potrebbe causare perdite di vapore)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione gruppo del rotore inferiore / gruppo dell'ugello del condotto (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: rotore inferiore (ugello inferiore) DD81-01847A",
+      "gruppo dell'ugello del condotto DD82-01501A (DW6*M6***) o DD82-01646A (DW6*M5***)",
+      "viti DD81-02718A (2 pezzi)",
+      "Nota: non esiste un rotore superiore per i modelli DW6*M5***"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta e rimuovere il rotore inferiore",
+      "Smontaggio 2) Ruotare il filtro grossolano in senso antiorario per sbloccarlo e rimuoverlo",
+      "Smontaggio 3) Rimuovere le 2 viti per togliere il gruppo dell'ugello del condotto",
+      "Smontaggio 4) Rilasciare i ganci dai supporti della vasca (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni). Cautela: Assicurarsi di rimontare le parti nelle posizioni corrette: rischio di perdite o prestazioni scadenti in caso di assemblaggio errato",
+      "Montaggio 1) Mettere il supporto del rotore inferiore sulla coppa, montandolo correttamente (rischio di perdite o prestazioni scadenti)",
+      "Montaggio 2) Montare il gruppo dell'ugello del condotto sui ganci e sul supporto del rotore inferiore (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni). Cautela: Assicurarsi di rimontare le parti nelle posizioni corrette: rischio di perdite o prestazioni scadenti in caso di assemblaggio errato",
+      "Montaggio 3) Serrare le 2 viti del gruppo dell'ugello del condotto",
+      "Montaggio 4) Mettere il rotore inferiore sul supporto del rotore inferiore"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione gruppo del rotore centrale (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambio: gruppo dell'ugello centrale DD82-01500A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il cestello intermedio",
+      "Smontaggio 2) Rilasciare i 2 ganci per rimuovere il gruppo del rotore centrale dal cestello intermedio (cautela: non rompere i ganci)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso rispetto allo smontaggio",
+      "Montaggio 2) Nota: per smontare solo il rotore centrale allentare il supporto del rotore centrale in senso antiorario",
+      "Montaggio 3) Nota: inserire il gancio (lungo/corto) nella posizione corretta nel rotore centrale"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione filtro grossolano / filtro fine / microfiltro (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: filtro grossolano DD81-02452A",
+      "filtro fine DD81-02454A",
+      "microfiltro DD81-02453A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Smontare il filtro grossolano / filtro fine / microfiltro",
+      "Smontaggio 2) Separare i filtri rilasciando i ganci (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso rispetto allo smontaggio, verificando la direzione del microfiltro (i ganci devono essere rivolti verso l'alto)",
+      "Montaggio 2) Cautela: assicurarsi che il filtro grossolano sia fissato, un coperchio allentato può ridurre le prestazioni di filtraggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cestello intermedio / gruppo regolatore / staffa del regolatore (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: gruppo cestello superiore DD82-01496E (DW6*R707***/DW6*R705***) o DD82-01496F (DW6*R704***)",
+      "gruppo regolatore SX, DX DD82-01719B e DD82-01720B",
+      "gruppo staffa regolatore sinistro/destro DD82-01717A e DD82-01718A",
+      "Nota: il modello DW6KM5031BB ha dei rulli (DD82-01667A) invece di un regolatore"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il cestello intermedio (per il rotore centrale vedere la sezione gruppo del rotore centrale)",
+      "Smontaggio 2) Rilasciare i 4 ganci del gruppo regolatore (su ogni lato) dal cestello intermedio (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni). Cautela: non rompere i ganci",
+      "Montaggio 1) Assemblare il cestello intermedio con il regolatore e il regolatore della staffa insieme (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni; cautela: non rompere i ganci)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cestello inferiore (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: gruppo cestello inferiore DD82-01498* (DW6*M6***) o DD82-01645A (DW6*M5***)",
+      "viti maniglia DD81-01330A (2 pezzi)",
+      "Il dente rimovibile è previsto solo per i modelli DW6*M605*/DW60M6070IB/DW60M6031"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il cestello inferiore",
+      "Smontaggio 2) Svitare le 2 viti per rimuovere la maniglia del cestello",
+      "Smontaggio 3) Rilasciare il gancio per rimuovere il rullo del cestello (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Smontaggio 4) Togliere il dente rimovibile rilasciando i ganci (solo DW6*M605*/DW60M6070IB/DW60M6031)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso rispetto allo smontaggio, verificando che il gancio del dente rimovibile sia inserito sotto il supporto del cestello inferiore"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione 3° cestello (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambio: gruppo 3° cestello DD82-01499A (DW6*M6***, eccetto DW6*M604*)",
+      "Il 3° cestello viene sostituito come prodotto assemblato (non sono fornite parti separate)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Aprire la porta ed estrarre il 3° cestello dalla guida del cestello",
+      "Smontaggio 2) Tirare il 3° cestello in avanti e poi rimuoverlo sollevandolo leggermente (cautela: non rimuoverlo con forza eccessiva, potrebbe danneggiarsi)",
+      "Montaggio 1) Rimontare seguendo l'ordine inverso allo smontaggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione guida del cestello / guida del supporto posteriore (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambi: guida del cestello SX, DX DD81-01379A e DD81-01413A",
+      "gruppo guida del 3° cestello DX, SX DD82-01169A e DD82-01170 (DW6*M6***, eccetto DW6*M604*)",
+      "fermo della guida posteriore DD81-01378A",
+      "fermo della guida posteriore 3° DD81-01674A (DW6*M6***, eccetto DW6*M604*)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere la guida del supporto posteriore tirandola indietro dopo aver rilasciato il gancio",
+      "Smontaggio 2) Estrarre la guida del cestello (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni)",
+      "Montaggio 1) Posizionare la guida del cestello sul rullo della guida (Avvertenza: non procedere senza guanti di protezione, gli spigoli vivi possono causare lesioni); cautela: la parte anteriore della guida deve essere rivolta verso l'alto",
+      "Montaggio 2) Montare la guida del supporto posteriore alla guida del cestello, bloccando il gancio nel foro della guida del cestello"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione cestello per le posate (DW60M604***/DW60M5050**/DW60M5070IB/DW6KM5031BB)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambio: gruppo del cestello per le posate DD82-01147A",
+      "Viene sostituito come prodotto assemblato (non sono fornite parti separate)"
+    ],
+    "soluzione": [
+      "Sostituire il cestello per le posate come prodotto assemblato (smontaggio/montaggio senza parti separate)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Sostituzione tappo dell'addolcitore (DW60M****)",
+    "descrizione": [
+      "Manuale DW60M**** (DW60M6050/6040/5050 Series e DW60M6070IB, DW60M5070IB). Ricambio: cassetto dell'addolcitore DD81-01678A"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rilasciare il tappo dell'addolcitore ruotandolo in senso antiorario",
+      "Riassemblaggio: rimontare seguendo l'ordine inverso rispetto allo smontaggio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavastoviglie",
+    "marca": "Samsung",
+    "errore": "Punti di controllo dopo aver completato la manutenzione/riparazione (DW50R40** e DW60M****)",
+    "descrizione": [
+      "Verifiche da eseguire a riparazione conclusa, identiche nei due manuali Samsung"
+    ],
+    "soluzione": [
+      "Verifica del dispositivo di sicurezza: controllare il funzionamento dell'interruttore del blocco della porta (bloccato mentre la lavastoviglie è in funzione, sbloccato quando si ferma)",
+      "Utilizzo di parti di ricambio originali: se una parte non è originale sostituirla con una originale",
+      "Manipolazione dei cavi: controllare che i fili non siano allentati o troppo tesi, siano collegati correttamente, ben legati con nastro e fissati",
+      "Stato di viti e dadi: verificare che siano serrati correttamente e con la coppia specificata",
+      "Rimozione di eventuali corpi estranei: controllare se nella lavastoviglie sono presenti terra, frammenti di filo e viti (anche attraverso il pozzetto nel dissipatore)",
+      "Verifica di perdite d'acqua: controllare il connettore del tubo, lo sportello, il pozzetto della scatola (motore di scarico, motore di circolazione, riscaldatore, termistore, motore del distributore) e i tubi di alimentazione/scarico dell'acqua",
+      "Verifica del cavo di alimentazione: controllare danni al cavo o alla presa e che la capacità di alimentazione sia appropriata",
+      "Verifica del livellamento: la lavastoviglie deve essere a livello",
+      "Verifica della posizione d'installazione: il luogo deve essere piatto e stabile"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Informazioni generali e precauzioni per la riparazione (frigoriferi Samsung RS54/52/50**3****, RS6*/RF6H*, RT5000/6000)",
+    "descrizione": [
+      "Valido per i tre manuali di manutenzione utente Samsung. Le parti riparabili dall'utente sono limitate a maniglie (solo in alcuni modelli), guarnizioni, cassetti e cerniere",
+      "Samsung non risponde di danni al prodotto, lesioni o problemi di sicurezza causati da riparazioni non eseguite da un fornitore certificato Samsung o senza seguire le istruzioni, e tali danni non sono coperti dalla garanzia",
+      "Il codice del modello è sull'etichetta con codice a barre in basso a sinistra del prodotto",
+      "Il nome del ricambio sul sito (samsung.com/support) può differire da quello del manuale",
+      "Le immagini e le parti possono variare in base al modello e al paese"
+    ],
+    "soluzione": [
+      "Indossare guanti protettivi durante la riparazione",
+      "Scegliere il ricambio con il nome corretto sul sito dei ricambi inserendo il codice del modello",
+      "La sostituzione delle cerniere richiede estrema attenzione perché comporta il distacco della porta"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della maniglia (RS54/RS52/RS50**3****)",
+    "descrizione": [
+      "Manuale RS54**3**** / RS52**3**** / RS50**3**** (es. RS54N3003EF); i simboli * indicano varianti del modello (0-9 o A-Z). Strumenti: cacciavite Phillips, cacciavite a testa piatta",
+      "La procedura si applica sia al comparto frigorifero sia al congelatore",
+      "Precauzioni: non rigare la parte anteriore della porta, premere saldamente le maniglie nei supporti senza spazio tra supporto e porta, serrare saldamente le viti, controllare che la maniglia sia ben fissata prima dell'uso"
+    ],
+    "soluzione": [
+      "Smontaggio 1) I gruppi maniglia sono situati sulla parte anteriore della porta del frigorifero",
+      "Smontaggio 2) Inserire il cacciavite piccolo a testa piatta nel foro nella parte inferiore del cappuccio del supporto della maniglia ed estrarre il gruppo della maniglia sul lato anteriore ruotando il cacciavite verso un lato (girare il gruppo maniglia su un lato per smontare la posizione inferiore)",
+      "Smontaggio 3) Svitare le 4 viti per smontare il cappuccio del supporto della maniglia e il supporto della maniglia",
+      "Smontaggio 4) Tirare il supporto della maniglia verso l'esterno usando la chiave esagonale o il cacciavite a testa piatta spingendo il lato posteriore",
+      "Montaggio: eseguire la procedura in ordine inverso"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della guarnizione della porta (RS54/RS52/RS50**3****)",
+    "descrizione": [
+      "Manuale RS54**3**** / RS52**3**** / RS50**3**** (es. RS54N3003EF); i simboli * indicano varianti del modello (0-9 o A-Z). Precauzione: applicare saldamente la guarnizione, altrimenti potrebbero verificarsi perdite di aria fredda dal frigorifero"
+    ],
+    "soluzione": [
+      "Rimozione 1) Tirare i 4 angoli della guarnizione",
+      "Rimozione 2) Tirare il centro della guarnizione",
+      "Montaggio 1) Spingere i 4 angoli della guarnizione",
+      "Montaggio 2) Spingere il centro della guarnizione"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione del cassetto (RS54/RS52/RS50**3****)",
+    "descrizione": [
+      "Manuale RS54**3**** / RS52**3**** / RS50**3**** (es. RS54N3003EF); i simboli * indicano varianti del modello (0-9 o A-Z). Precauzione: controllare che il cassetto sia inserito correttamente nel binario durante il montaggio"
+    ],
+    "soluzione": [
+      "Rimozione 1) Estrarre il cassetto fino a quando si ferma",
+      "Rimozione 2) Inclinare il cassetto verso l'alto ed estrarlo fino a rimozione completa",
+      "Reinserimento: seguire l'ordine inverso rispetto alla rimozione"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della cerniera superiore con rimozione della porta (RS54/RS52/RS50**3****)",
+    "descrizione": [
+      "Manuale RS54**3**** / RS52**3**** / RS50**3**** (es. RS54N3003EF); i simboli * indicano varianti del modello (0-9 o A-Z). Per sostituire le cerniere è necessario prima rimuovere la porta",
+      "Strumenti: cacciavite Phillips, cacciavite a testa piatta, chiave da 11 mm, chiave a brugola da 10 mm, chiave a brugola da 8 mm, chiave da 10 mm",
+      "Per i modelli con maniglie invertire prima le maniglie",
+      "Precauzioni: durante la rimozione delle porte prestare estrema attenzione perché sono pesanti",
+      "mettere una protezione morbida (cartone) sul pavimento per evitare graffi",
+      "le cerniere devono essere maneggiate e sostituite da due o più persone, si consiglia di chiamare l'assistenza tecnica professionale",
+      "rimuovendo la cerniera senza tenere la porta, la porta potrebbe cadere e causare infortuni",
+      "assicurarsi che l'alberino sia saldamente fissato sulla cerniera, che la cerniera sia saldamente attaccata al mobile e che i connettori dei cavi siano collegati correttamente",
+      "non danneggiare i cavi nel fissaggio della copertura superiore",
+      "l'inclinazione/posa del frigorifero richiede come minimo 2 persone",
+      "scollegare il cavo di alimentazione prima di invertire le porte"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Scollegare il cavo di alimentazione e rimuovere 1 vite della copertura con un cacciavite Phillips; aprire la porta del congelatore e tirare i ganci sui lati per allentare la copertura, quindi sollevare la copertura verso di sé per staccarla",
+      "Smontaggio 2) Scollegare i due alloggiamenti superiori",
+      "Smontaggio 3) Rimuovere i tre bulloni che tengono la cerniera",
+      "Smontaggio 4) Smontare la cerniera superiore",
+      "Montaggio: rimontare in ordine inverso, verificando i connettori e senza danneggiare i cavi"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione delle cerniere inferiori (RS54/RS52/RS50**3****)",
+    "descrizione": [
+      "Manuale RS54**3**** / RS52**3**** / RS50**3**** (es. RS54N3003EF); i simboli * indicano varianti del modello (0-9 o A-Z). Operazione da eseguire in almeno 2 persone dopo aver scollegato il cavo di alimentazione",
+      "Strumenti: chiave o chiave a tubo da 10 mm",
+      "Precauzioni: durante la rimozione delle porte prestare estrema attenzione perché sono pesanti",
+      "mettere una protezione morbida (cartone) sul pavimento per evitare graffi",
+      "le cerniere devono essere maneggiate e sostituite da due o più persone, si consiglia di chiamare l'assistenza tecnica professionale",
+      "rimuovendo la cerniera senza tenere la porta, la porta potrebbe cadere e causare infortuni",
+      "assicurarsi che l'alberino sia saldamente fissato sulla cerniera, che la cerniera sia saldamente attaccata al mobile e che i connettori dei cavi siano collegati correttamente",
+      "non danneggiare i cavi nel fissaggio della copertura superiore",
+      "l'inclinazione/posa del frigorifero richiede come minimo 2 persone",
+      "scollegare il cavo di alimentazione prima di invertire le porte"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Scollegare il cavo di alimentazione",
+      "Smontaggio 2) Posare l'insieme (almeno 2 persone)",
+      "Smontaggio 3) Scollegare il tubo (solo per la cerniera inferiore sinistra)",
+      "Smontaggio 4) Scaricare l'acqua nel tubo e tirare la guida e il tubo (solo cerniera inferiore sinistra)",
+      "Smontaggio 5) Rimuovere il bullone (3a) con chiave o chiave a tubo da 10 mm",
+      "Smontaggio 6) Rimuovere le cerniere inferiori sinistra e destra",
+      "Montaggio 1) Montare la cerniera inferiore alla base (chiave o chiave a tubo da 10 mm)",
+      "Montaggio 2) Collegare il tubo e spingere la guida e il tubo (solo cerniera inferiore sinistra)",
+      "Montaggio 3) Montare il tubo dell'acqua in ingresso",
+      "Montaggio 4) Montare le cerniere inferiori sinistra e destra",
+      "Montaggio 5) Mettere sopra l'insieme (almeno 2 persone; scollegare prima il cavo di alimentazione)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della guarnizione della porta (serie RS6*/RF6H*)",
+    "descrizione": [
+      "Manuale serie RF6H*, RS68A*, RS6GA*, RS67A*, RS66A*, RS68N*, RS67M*, RS66M*, RS6GN*, RS6JN*, RS6KN* (es. RS67A8810S9). Precauzione: fissare saldamente la guarnizione, altrimenti dal frigorifero potrebbe fuoriuscire aria fredda"
+    ],
+    "soluzione": [
+      "Rimozione: aprire la porta e rimuovere la guarnizione",
+      "Montaggio: montare la nuova guarnizione alla porta accertandosi che non vi sia spazio tra la nuova guarnizione e la porta"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione del cassetto (serie RS6*/RF6H*)",
+    "descrizione": [
+      "Manuale serie RF6H*, RS68A*, RS6GA*, RS67A*, RS66A*, RS68N*, RS67M*, RS66M*, RS6GN*, RS6JN*, RS6KN* (es. RS67A8810S9). Precauzione: verificare che il cassetto sia correttamente inserito nella guida durante il montaggio"
+    ],
+    "soluzione": [
+      "Cassetti: sollevare delicatamente la parte anteriore del cassetto ed estrarlo",
+      "Cassetto carne e verdure / cibi secchi (rimuovere il cassetto verdure dal frigorifero o il cassetto per alimenti secchi dal freezer) 1) Rimuovere prima i cassetti multifunzione se necessario",
+      "Cassetto carne e verdure / cibi secchi (rimuovere il cassetto verdure dal frigorifero o il cassetto per alimenti secchi dal freezer) 2) Se è presente un coperchio (A) per il cassetto verdura/cibi secchi, estrarre il cassetto per metà e tirare il coperchio premendo contemporaneamente i lati posteriori",
+      "Cassetto carne e verdure / cibi secchi (rimuovere il cassetto verdure dal frigorifero o il cassetto per alimenti secchi dal freezer) 3) Estrarre delicatamente il cassetto delle verdure/alimenti secchi",
+      "Rimontaggio: seguire l'ordine contrario seguito per la rimozione"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione delle cerniere: scollegamento del tubo dell'acqua e distacco delle porte (serie RS6*/RF6H*)",
+    "descrizione": [
+      "Manuale serie RF6H*, RS68A*, RS6GA*, RS67A*, RS66A*, RS68N*, RS67M*, RS66M*, RS6GN*, RS6JN*, RS6KN* (es. RS67A8810S9). Per sostituire le cerniere rimuovere prima la porta",
+      "Attenzione ai tubi dell'acqua (solo modelli con dispenser): collegarli rispettando le colorazioni, inserire ogni tubo fino al centro dell'accoppiatore trasparente per evitare perdite, verificare che la superficie del tubo non sia danneggiata",
+      "Precauzioni: durante la rimozione delle porte prestare estrema attenzione perché sono pesanti",
+      "appoggiare qualcosa di morbido o del cartone sul pavimento per evitare di graffiare la porta",
+      "le cerniere devono essere maneggiate e sostituite da due o più persone, si consiglia di chiamare un servizio di assistenza professionale",
+      "rimuovendo la cerniera senza trattenere la porta, la porta potrebbe cadere e ferire qualcuno",
+      "accertarsi che il perno sia saldamente fissato alla cerniera, che la cerniera sia fissata saldamente all'armadio e che i connettori siano collegati correttamente",
+      "non danneggiare i fili elettrici nel fissare il coperchio superiore",
+      "l'inclinazione del frigorifero richiede almeno due persone",
+      "scollegare il cavo di alimentazione prima di invertire le porte",
+      "Strumenti: cacciavite a croce, cacciavite piatto, chiave a bussola (10 mm), chiave a brugola (5 mm)",
+      "Le porte potrebbero cadere durante le fasi successive: massima cautela"
+    ],
+    "soluzione": [
+      "Scollegamento tubo dell'acqua 1) Dalla parte posteriore in fondo del frigorifero estrarre il tubo dell'acqua verso avanti (la tubazione collega la mandata dell'acqua con il sistema di filtraggio del frigorifero)",
+      "Scollegamento tubo dell'acqua 2) Per scollegare le tubazioni tenere premuto l'accoppiatore trasparente (A) e staccare la tubazione dell'acqua (B), senza forzare l'accoppiatore (potrebbe rompersi)",
+      "Distacco delle porte 1) Usare un cacciavite a croce per svitare i copri cerniera (A) sulla sommità di ogni porta",
+      "Distacco delle porte 2) Aprire le porte per allentare le cerniere e rimuoverne i coperchi, quindi chiudere le porte",
+      "Distacco delle porte 3) Scollegare i collegamenti elettrici",
+      "Distacco delle porte 4) Sollevare delicatamente il fermo (senza forza, per non danneggiarlo o ferirsi)",
+      "Distacco delle porte 5) Tirare il fermo per rimuoverlo",
+      "Distacco delle porte 6) Aprire la porta di 90 gradi e, trattenendo la porta, rimuovere la cerniera (senza trattenere la porta potrebbe cadere e ferire qualcuno)"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione delle cerniere inferiori e ricollegamento dei tubi dell'acqua (serie RS6*/RF6H*)",
+    "descrizione": [
+      "Manuale serie RF6H*, RS68A*, RS6GA*, RS67A*, RS66A*, RS68N*, RS67M*, RS66M*, RS6GN*, RS6JN*, RS6KN* (es. RS67A8810S9). Operazione da eseguire in due persone, dopo aver scollegato il cavo di alimentazione"
+    ],
+    "soluzione": [
+      "Cerniera inferiore 1) Appoggiare l'assieme (due persone, cavo di alimentazione scollegato)",
+      "Cerniera inferiore 2) Scollegare il tubo (solo cerniera inferiore sinistra)",
+      "Cerniera inferiore 3) Tirare la guida e il tubo di carico dell'acqua (solo cerniera inferiore sinistra)",
+      "Cerniera inferiore 4) Rimuovere il bullone (3 pz) usando una chiave inglese o una chiave a tubo da 10 mm",
+      "Cerniera inferiore 5) Rimuovere le cerniere inferiori sinistra e destra",
+      "Cerniera inferiore 6) Rimontare seguendo l'ordine opposto dopo aver sostituito le cerniere superiore, centrale e/o inferiore, assicurandosi che i connettori siano collegati correttamente e senza danneggiare i fili nel fissare il coperchio superiore",
+      "Ricollegamento tubi dell'acqua (dopo aver fatto passare il frigorifero dalla porta) 1) Collegare i tubi rispettando le colorazioni",
+      "Ricollegamento tubi dell'acqua (dopo aver fatto passare il frigorifero dalla porta) 2) Inserire ogni tubo completamente fino al centro (A) dell'accoppiatore trasparente per evitare perdite",
+      "Ricollegamento tubi dell'acqua (dopo aver fatto passare il frigorifero dalla porta) 3) Dopo il collegamento spingere i tubi sotto l'armadiatura e disporli sul gancio"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della maniglia (serie RT5000/RT6000)",
+    "descrizione": [
+      "Manuale serie RT5000 / RT6000 (es. RT53K6540EF). Precauzioni: non graffiare il frontale della porta, premere saldamente le maniglie sui supporti senza spazio tra supporto e porta, serrare con forza le viti, verificare che la maniglia sia fissata saldamente prima dell'uso",
+      "La procedura si applica sia al frigo sia al freezer"
+    ],
+    "soluzione": [
+      "Smontaggio: tirare la maniglia e inclinarla verticalmente; una volta sganciata la maniglia, tirarla a sé (non graffiarla; durante lo smontaggio accertarsi che l'unità sia spenta)",
+      "Montaggio: seguire la procedura in ordine inverso"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della guarnizione della porta (serie RT5000/RT6000)",
+    "descrizione": [
+      "Manuale serie RT5000 / RT6000 (es. RT53K6540EF). Precauzione: fissare saldamente la guarnizione, altrimenti dal frigorifero potrebbe fuoriuscire aria fredda"
+    ],
+    "soluzione": [
+      "Rimozione (frigorifero e freezer) 1) Estrarre i quattro angoli delle guarnizioni",
+      "Rimozione (frigorifero e freezer) 2) Estrarre il centro della guarnizione",
+      "Montaggio: montare la nuova guarnizione alla porta accertandosi che non vi sia spazio tra la nuova guarnizione e la porta"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione del cassetto (serie RT5000/RT6000)",
+    "descrizione": [
+      "Manuale serie RT5000 / RT6000 (es. RT53K6540EF). Precauzione: verificare che il cassetto sia correttamente inserito nella guida durante il montaggio"
+    ],
+    "soluzione": [
+      "Rimozione: estrarre il cassetto tirandolo verso di sé e sollevandolo leggermente verso l'alto",
+      "Rimontaggio: seguire l'ordine contrario seguito per la rimozione"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della cerniera superiore con rimozione della porta (serie RT5000/RT6000)",
+    "descrizione": [
+      "Manuale serie RT5000 / RT6000 (es. RT53K6540EF). Per sostituire le cerniere rimuovere prima la porta",
+      "Precauzioni: durante la rimozione delle porte prestare estrema attenzione perché sono pesanti",
+      "appoggiare qualcosa di morbido o del cartone sul pavimento",
+      "le cerniere devono essere maneggiate e sostituite da due o più persone, si consiglia di chiamare un servizio di assistenza professionale",
+      "rimuovendo la cerniera senza trattenere la porta, la porta potrebbe cadere e ferire qualcuno",
+      "accertarsi che il perno sia saldamente fissato alla cerniera e la cerniera fissata saldamente all'armadio",
+      "assicurarsi che i connettori siano collegati correttamente",
+      "non danneggiare i fili elettrici nel fissare il coperchio superiore",
+      "l'inclinazione del frigorifero richiede almeno due persone",
+      "scollegare il cavo di alimentazione prima di invertire le porte",
+      "Strumenti: cacciavite a croce, cacciavite piatto, chiave inglese da 11 mm, chiave a bussola da 10 mm, chiave a brugola (5 mm), chiave inglese da 10 mm"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere la vite (1 ea) del coperchio della cerniera con un cacciavite a croce e aprire",
+      "Smontaggio 2) Tirare i fermi e sollevare il coperchio della cerniera",
+      "Smontaggio 3) Scollegare il connettore della porta frigo (accertarsi prima di scollegare il cavo di alimentazione)",
+      "Smontaggio 4) Rimuovere i due dadi esagonali che trattengono la cerniera nella parte superiore del frigorifero con una chiave da 10 mm",
+      "Smontaggio 5) Rimuovere la cerniera S/D",
+      "Smontaggio 6) Rimuovere la porta (due persone: una deve afferrare la porta per evitarne la caduta)",
+      "Montaggio: rimontare in ordine opposto, con connettori collegati correttamente e senza danneggiare i fili"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della cerniera centrale (serie RT5000/RT6000)",
+    "descrizione": [
+      "Manuale serie RT5000 / RT6000 (es. RT53K6540EF). Operazione da eseguire in due persone, con cavo di alimentazione scollegato",
+      "Precauzioni: durante la rimozione delle porte prestare estrema attenzione perché sono pesanti",
+      "appoggiare qualcosa di morbido o del cartone sul pavimento",
+      "le cerniere devono essere maneggiate e sostituite da due o più persone, si consiglia di chiamare un servizio di assistenza professionale",
+      "rimuovendo la cerniera senza trattenere la porta, la porta potrebbe cadere e ferire qualcuno",
+      "accertarsi che il perno sia saldamente fissato alla cerniera e la cerniera fissata saldamente all'armadio",
+      "assicurarsi che i connettori siano collegati correttamente",
+      "non danneggiare i fili elettrici nel fissare il coperchio superiore",
+      "l'inclinazione del frigorifero richiede almeno due persone",
+      "scollegare il cavo di alimentazione prima di invertire le porte",
+      "Strumenti: cacciavite a croce, cacciavite piatto, chiave inglese da 11 mm, chiave a bussola da 10 mm, chiave a brugola (5 mm), chiave inglese da 10 mm"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere i due dadi esagonali che trattengono la cerniera con una chiave da 8 mm o con un cacciavite a croce",
+      "Smontaggio 2) Rimuovere la vite (1 ea) dalla cerniera con un cacciavite a croce",
+      "Smontaggio 3) Separare la cerniera centrale dalla porta",
+      "Montaggio: rimontare in ordine opposto"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Frigorifero",
+    "marca": "Samsung",
+    "errore": "Sostituzione della cerniera inferiore (serie RT5000/RT6000)",
+    "descrizione": [
+      "Manuale serie RT5000 / RT6000 (es. RT53K6540EF). Operazione da eseguire in due persone, con cavo di alimentazione scollegato",
+      "Precauzioni: durante la rimozione delle porte prestare estrema attenzione perché sono pesanti",
+      "appoggiare qualcosa di morbido o del cartone sul pavimento",
+      "le cerniere devono essere maneggiate e sostituite da due o più persone, si consiglia di chiamare un servizio di assistenza professionale",
+      "rimuovendo la cerniera senza trattenere la porta, la porta potrebbe cadere e ferire qualcuno",
+      "accertarsi che il perno sia saldamente fissato alla cerniera e la cerniera fissata saldamente all'armadio",
+      "assicurarsi che i connettori siano collegati correttamente",
+      "non danneggiare i fili elettrici nel fissare il coperchio superiore",
+      "l'inclinazione del frigorifero richiede almeno due persone",
+      "scollegare il cavo di alimentazione prima di invertire le porte",
+      "Strumenti: cacciavite a croce, cacciavite piatto, chiave inglese da 11 mm, chiave a bussola da 10 mm, chiave a brugola (5 mm), chiave inglese da 10 mm"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Sdraiare l'apparecchio su un panno morbido per proteggerlo da eventuali danni (due persone, cavo di alimentazione scollegato)",
+      "Smontaggio 2) Rimuovere i tre dadi esagonali che trattengono la cerniera con una chiave a bussola da 8 mm o con un cacciavite a croce",
+      "Smontaggio 3) Rimuovere la cerniera inferiore",
+      "Montaggio: rimontare in ordine opposto dopo aver sostituito le cerniere superiore, centrale e/o inferiore, con connettori collegati correttamente e senza danneggiare i fili nel fissare il coperchio superiore"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Istruzioni di sicurezza e utensili per la riparazione (lavatrici Samsung WF90H09C4ST2, WW10FG5U34AEET, WW90DG6U85LKU3)",
+    "descrizione": [
+      "Valido per i tre manuali di riparazione Samsung. Samsung declina ogni responsabilità per danni, lesioni o problemi di sicurezza causati da riparazioni non conformi alle istruzioni; la garanzia non copre danni o difetti causati da riparazioni o auto-riparazioni di fornitori non certificati o non professionisti",
+      "Le prestazioni del prodotto non sono garantite se riparato da utenti o personale non esperto",
+      "Lo schema di smontaggio è standard e può non coincidere con il prodotto effettivo"
+    ],
+    "soluzione": [
+      "Verificare di aver scollegato la spina",
+      "Riparare il prodotto in un luogo sicuro e fissato a una superficie piana",
+      "Indossare dispositivi di protezione come i guanti di sicurezza",
+      "Usare attrezzi smagnetizzati per riparare i piccoli componenti elettronici (sensibili alle forze elettromagnetiche)",
+      "Usare un cacciavite a croce di alta qualità, per non danneggiare le viti",
+      "Utilizzare ricambi originali (i ricambi non originali potrebbero non funzionare correttamente e causare incendi o lesioni)",
+      "Rimuovere completamente polvere e materiale estraneo da alloggiamento, cablaggio e componenti di collegamento",
+      "Collegare i cavi con i connettori corrispondenti e controllare che siano collegati correttamente",
+      "Con prodotti pesanti devono collaborare almeno due persone",
+      "Se serve posizionare la lavatrice sul dorso collocare sul pavimento uno o più supporti e appoggiarla con la parte laterale sul pavimento, mai sulla parte anteriore",
+      "Rivolgersi al centro di assistenza Samsung Electronics per individuare la causa del malfunzionamento o avere una diagnosi più dettagliata",
+      "Utensili: chiave a bussola 10 mm (resistenza, vasca, vite di fissaggio, motore, contrappeso), 13 mm (ammortizzatore, smorzatore), 19 mm (puleggia); chiave doppia 10/13/19 mm (gamba); pinze per evitare che i bulloni girino a vuoto; cacciavite, tronchesina, pinza a becchi lunghi; chiave dinamometrica per il montaggio di resistenza e vasca"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione complessivo diaframma (WF90H09C4ST2)",
+    "descrizione": [
+      "Manuale WF90H09C4ST2. Componente n. 1: complessivo diaframma (guarnizione dello sportello)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere 2 viti che fissano la parte superiore del coperchio sul retro con un cacciavite (+) e rimuovere il coperchio superiore sollevandolo dopo averlo tirato indietro di circa 15 mm e poi verso destra di circa 15 mm",
+      "Smontaggio 2) Aprire il cassetto a mano tenendo premuta la leva di rilascio all'interno del cassetto",
+      "Smontaggio 3) Rimuovere le viti che fissano il cassetto e il pannello e le 3 viti nella parte superiore del gruppo del pannello di controllo",
+      "Smontaggio 4) Con una pinza a becchi lunghi prendere uno degli anelli sul diaframma metallico che collega la molla e le estremità del filo, separare il diaframma metallico dalla parte anteriore del telaio e scollegare il diaframma",
+      "Smontaggio 5) Rimuovere le 2 viti che fissano la chiusura della porta",
+      "Smontaggio 6) Aprire a mano il coperchio del filtro e separare il tubo del filtro dalla linguetta nell'alloggiamento del filtro",
+      "Smontaggio 7) Rimuovere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Smontaggio 8) Sganciare il fermacavo dalla parte superiore del telaio, trattenere il cavo del display LCD mentre si libera il cavo e smontare il terminale premendo il gancio",
+      "Smontaggio 9) Afferrare il telaio anteriore e spingere leggermente l'alloggiamento del cassetto per rimuovere il gancio, tirare il pannello verso l'alto per smontarlo dal corpo (attenzione a non rompere il gancio)",
+      "Smontaggio 10) Rimuovere i 6 bulloni tenendo il contrappeso con una chiave a bussola da 13 mm (i contrappesi sono pesanti: attenzione a evitare lesioni)",
+      "Smontaggio 11) Separare il tubo e il fermatubo dall'ugello della guarnizione e rimuovere l'ugello dalla guarnizione dello sportello",
+      "Smontaggio 12) Rimuovere il diaframma metallico con un cacciavite (+) e poi il diaframma",
+      "Rimontaggio 1) Montare il diaframma metallico e il diaframma con un cacciavite (+), rispettando la direzione indicata dai triangoli disegnati sulla vasca e sul diaframma",
+      "Rimontaggio 2) Montare l'ugello della guarnizione e la guarnizione dello sportello, quindi montare il tubo e il fermatubo dell'ugello",
+      "Rimontaggio 3) Montare i 6 bulloni tenendo i contrappesi con chiave a bussola da 13 mm (contrappesi pesanti)",
+      "Rimontaggio 4) Abbassare il telaio anteriore per montarlo collegandolo alla parte superiore del telaio, facendo passare il cavo del display LCD attraverso l'apertura verso l'interno",
+      "Rimontaggio 5) Collegare il tubo flessibile al coperchio della guida del filtro",
+      "Rimontaggio 6) Stringere nella posizione corretta le 2 viti di fissaggio della chiusura della porta",
+      "Rimontaggio 7) Stringere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Rimontaggio 8) Montare il diaframma metallico e il telaio anteriore (se il diaframma metallico resta allentato o non è nella posizione corretta, a ore 5 o a ore 7, possono verificarsi perdite d'acqua)",
+      "Rimontaggio 9) Inserire il diaframma nelle nervature del telaio anteriore",
+      "Rimontaggio 10) Inserire l'anello di montaggio del diaframma nella direzione a ore 10-11 della scanalatura intorno al giunto anteriore del diaframma e del telaio, verificando che la molla sia rivolta a ore 7",
+      "Rimontaggio 11) Fissato il componente a ore 7, tirare la molla dell'anello per allungarla leggermente e inserire l'anello nella giunzione tra diaframma e parte anteriore del telaio",
+      "Rimontaggio 12) Avvitare le 3 viti nella parte superiore del gruppo del pannello di controllo e le viti che fissano il cassetto e il pannello",
+      "Rimontaggio 13) Montare la guida quando si rimonta il complessivo del cassetto",
+      "Rimontaggio 14) Rimontare il coperchio superiore (inserire l'aletta di plastica nel foro sul telaio anteriore), inserirlo spingendolo davanti e stringere le 2 viti sul retro dell'unità"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione chiusura porta (WF90H09C4ST2)",
+    "descrizione": [
+      "Manuale WF90H09C4ST2. Componente n. 2: chiusura porta"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere 2 viti che fissano la parte superiore del coperchio sul retro con un cacciavite (+) e rimuovere il coperchio superiore sollevandolo dopo averlo tirato indietro di circa 15 mm e poi verso destra di circa 15 mm",
+      "Smontaggio 2) Aprire il cassetto a mano tenendo premuta la leva di rilascio all'interno del cassetto",
+      "Smontaggio 3) Rimuovere le viti che fissano il cassetto e il pannello e le 3 viti nella parte superiore del gruppo del pannello di controllo",
+      "Smontaggio 4) Con una pinza a becchi lunghi prendere uno degli anelli sul diaframma metallico che collega la molla e le estremità del filo, separare il diaframma metallico dalla parte anteriore del telaio e scollegare il diaframma",
+      "Smontaggio 5) Rimuovere le 2 viti che fissano la chiusura della porta",
+      "Smontaggio 6) Aprire a mano il coperchio del filtro e separare il tubo del filtro dalla linguetta nell'alloggiamento del filtro",
+      "Smontaggio 7) Rimuovere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Smontaggio 8) Sganciare il fermacavo dalla parte superiore del telaio, trattenere il cavo del display LCD mentre si libera il cavo e smontare il terminale premendo il gancio",
+      "Smontaggio 9) Afferrare il telaio anteriore e spingere leggermente l'alloggiamento del cassetto per rimuovere il gancio, tirare il pannello verso l'alto per smontarlo dal corpo (attenzione a non rompere il gancio)",
+      "Smontaggio 10) Rimuovere la chiusura della porta premendo delicatamente la parte nel riquadro rosso con un cacciavite (-)",
+      "Smontaggio 11) Smontare i morsetti (2 unità)",
+      "Rimontaggio 1) Montare i terminali (2)",
+      "Rimontaggio 2) Montare la chiusura della porta premendo delicatamente con la mano la parte nel riquadro rosso",
+      "Rimontaggio 3) Abbassare il telaio anteriore per montarlo collegandolo alla parte superiore del telaio, facendo passare il cavo del display LCD attraverso l'apertura verso l'interno",
+      "Rimontaggio 4) Collegare il tubo flessibile al coperchio della guida del filtro",
+      "Rimontaggio 5) Stringere nella posizione corretta le 2 viti di fissaggio della chiusura della porta",
+      "Rimontaggio 6) Stringere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Rimontaggio 7) Montare il diaframma metallico e il telaio anteriore (se il diaframma metallico resta allentato o non è nella posizione corretta, a ore 5 o a ore 7, possono verificarsi perdite d'acqua)",
+      "Rimontaggio 8) Inserire il diaframma nelle nervature del telaio anteriore",
+      "Rimontaggio 9) Inserire l'anello di montaggio del diaframma nella direzione a ore 10-11 della scanalatura intorno al giunto anteriore del diaframma e del telaio, verificando che la molla sia rivolta a ore 7",
+      "Rimontaggio 10) Fissato il componente a ore 7, tirare la molla dell'anello per allungarla leggermente e inserire l'anello nella giunzione tra diaframma e parte anteriore del telaio",
+      "Rimontaggio 11) Avvitare le 3 viti nella parte superiore del gruppo del pannello di controllo e le viti che fissano il cassetto e il pannello",
+      "Rimontaggio 12) Montare la guida quando si rimonta il complessivo del cassetto",
+      "Rimontaggio 13) Rimontare il coperchio superiore (inserire l'aletta di plastica nel foro sul telaio anteriore), inserirlo spingendolo davanti e stringere le 2 viti sul retro dell'unità"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione complessivo pompa di scarico (WF90H09C4ST2)",
+    "descrizione": [
+      "Manuale WF90H09C4ST2. Componente n. 3: complessivo pompa di scarico (comprende anche il collegamento della pompa dell'aria)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere 2 viti che fissano la parte superiore del coperchio sul retro con un cacciavite (+) e rimuovere il coperchio superiore sollevandolo dopo averlo tirato indietro di circa 15 mm e poi verso destra di circa 15 mm",
+      "Smontaggio 2) Aprire il cassetto a mano tenendo premuta la leva di rilascio all'interno del cassetto",
+      "Smontaggio 3) Rimuovere le viti che fissano il cassetto e il pannello e le 3 viti nella parte superiore del gruppo del pannello di controllo",
+      "Smontaggio 4) Con una pinza a becchi lunghi prendere uno degli anelli sul diaframma metallico che collega la molla e le estremità del filo, separare il diaframma metallico dalla parte anteriore del telaio e scollegare il diaframma",
+      "Smontaggio 5) Rimuovere le 2 viti che fissano la chiusura della porta",
+      "Smontaggio 6) Aprire a mano il coperchio del filtro e separare il tubo del filtro dalla linguetta nell'alloggiamento del filtro",
+      "Smontaggio 7) Rimuovere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Smontaggio 8) Sganciare il fermacavo dalla parte superiore del telaio, trattenere il cavo del display LCD mentre si libera il cavo e smontare il terminale premendo il gancio",
+      "Smontaggio 9) Afferrare il telaio anteriore e spingere leggermente l'alloggiamento del cassetto per rimuovere il gancio, tirare il pannello verso l'alto per smontarlo dal corpo (attenzione a non rompere il gancio)",
+      "Smontaggio 10) La pompa si trova nel riquadro blu: rimuovere l'acqua residua attraverso il tubo di drenaggio, posizionando una bacinella sotto il tubo per raccogliere l'acqua",
+      "Smontaggio 11) Rimuovere le 2 viti che fissano la pompa di scarico",
+      "Smontaggio 12) Separare il tubo e il fermatubo dal complessivo della pompa di scarico",
+      "Smontaggio 13) Rimuovere le 8 viti che fissano il coperchio inferiore e la piastra del telaio inferiore",
+      "Smontaggio 14) Separare il tubo e il fermatubo dal complessivo della pompa di scarico ed estrarre leggermente la pompa dal telaio",
+      "Smontaggio 15) Separare il filo cerchiato in rosso dalla pompa dell'aria e aprire l'alloggiamento per separare i 2 fili dalla pompa dell'aria",
+      "Smontaggio 16) Separare il filo cerchiato in rosso dalla pompa di scarico e aprire l'alloggiamento per separare i 2 fili dalla pompa di scarico",
+      "Rimontaggio 1) Collegare i 2 fili alla pompa di scarico, chiudere l'alloggiamento e collegare il filo cerchiato in rosso alla pompa di scarico",
+      "Rimontaggio 2) Collegare i 2 fili della pompa dell'aria, chiudere la custodia e collegare il filo cerchiato in rosso alla pompa dell'aria",
+      "Rimontaggio 3) Collegare il tubo e il fermatubo al complessivo della pompa di scarico",
+      "Rimontaggio 4) Stringere le 8 viti che fissano il coperchio inferiore e la piastra del telaio inferiore",
+      "Rimontaggio 5) Montare la pompa nella posizione corretta tirando il tubo di scarico verso di sé e collegare il tubo e il fermatubo",
+      "Rimontaggio 6) Stringere le 2 viti che fissano la pompa di scarico e montare il tubo di scarico",
+      "Rimontaggio 7) Abbassare il telaio anteriore per montarlo collegandolo alla parte superiore del telaio, facendo passare il cavo del display LCD attraverso l'apertura verso l'interno",
+      "Rimontaggio 8) Collegare il tubo flessibile al coperchio della guida del filtro",
+      "Rimontaggio 9) Stringere nella posizione corretta le 2 viti di fissaggio della chiusura della porta",
+      "Rimontaggio 10) Stringere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Rimontaggio 11) Montare il diaframma metallico e il telaio anteriore (se il diaframma metallico resta allentato o non è nella posizione corretta, a ore 5 o a ore 7, possono verificarsi perdite d'acqua)",
+      "Rimontaggio 12) Inserire il diaframma nelle nervature del telaio anteriore",
+      "Rimontaggio 13) Inserire l'anello di montaggio del diaframma nella direzione a ore 10-11 della scanalatura intorno al giunto anteriore del diaframma e del telaio, verificando che la molla sia rivolta a ore 7",
+      "Rimontaggio 14) Fissato il componente a ore 7, tirare la molla dell'anello per allungarla leggermente e inserire l'anello nella giunzione tra diaframma e parte anteriore del telaio",
+      "Rimontaggio 15) Avvitare le 3 viti nella parte superiore del gruppo del pannello di controllo e le viti che fissano il cassetto e il pannello",
+      "Rimontaggio 16) Montare la guida quando si rimonta il complessivo del cassetto",
+      "Rimontaggio 17) Rimontare il coperchio superiore (inserire l'aletta di plastica nel foro sul telaio anteriore), inserirlo spingendolo davanti e stringere le 2 viti sul retro dell'unità"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione resistenza lavaggio (WF90H09C4ST2)",
+    "descrizione": [
+      "Manuale WF90H09C4ST2. Componente n. 4: resistenza lavaggio (si trova nel riquadro blu dopo aver rimosso il coperchio posteriore)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere le 4 viti con un cacciavite (+) e separare il coperchio posteriore",
+      "Smontaggio 2) Scollegare l'alloggiamento dei collegamenti (4 unità) e il supporto, verificando che il cablaggio non rimanga incastrato in altre parti",
+      "Smontaggio 3) Smontare la resistenza e il dado che la trattiene con una chiave a bussola da 10 mm",
+      "Rimontaggio 1) Montare la resistenza e il dado con chiave a bussola da 10 mm",
+      "Rimontaggio 2) Collegare l'alloggiamento dei collegamenti (4 unità) e il supporto, verificando che il cablaggio non rimanga incastrato",
+      "Rimontaggio 3) Inserire il coperchio posteriore e fissare le viti nei 4 punti"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione complessivo PBA (WF90H09C4ST2)",
+    "descrizione": [
+      "Manuale WF90H09C4ST2. Componente n. 5: complessivo PBA (scheda elettronica)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere 2 viti che fissano la parte superiore del coperchio sul retro con un cacciavite (+) e rimuovere il coperchio superiore sollevandolo dopo averlo tirato indietro di circa 15 mm e poi verso destra di circa 15 mm",
+      "Smontaggio 2) Aprire il cassetto a mano tenendo premuta la leva di rilascio all'interno del cassetto",
+      "Smontaggio 3) Rimuovere le viti che fissano il cassetto e il pannello e le 3 viti nella parte superiore del gruppo del pannello di controllo",
+      "Smontaggio 4) Con una pinza a becchi lunghi prendere uno degli anelli sul diaframma metallico che collega la molla e le estremità del filo, separare il diaframma metallico dalla parte anteriore del telaio e scollegare il diaframma",
+      "Smontaggio 5) Rimuovere le 2 viti che fissano la chiusura della porta",
+      "Smontaggio 6) Aprire a mano il coperchio del filtro e separare il tubo del filtro dalla linguetta nell'alloggiamento del filtro",
+      "Smontaggio 7) Rimuovere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Smontaggio 8) Sganciare il fermacavo dalla parte superiore del telaio, trattenere il cavo del display LCD mentre si libera il cavo e smontare il terminale premendo il gancio",
+      "Smontaggio 9) Afferrare il telaio anteriore e spingere leggermente l'alloggiamento del cassetto per rimuovere il gancio, tirare il pannello verso l'alto per smontarlo dal corpo (attenzione a non rompere il gancio)",
+      "Smontaggio 10) Rimuovere le 2 viti che fissano il complessivo PBA alla parte superiore del telaio dell'unità",
+      "Smontaggio 11) Con il coperchio del PBA aperto premere i 2 ganci del complessivo PBA con un cacciavite (-), senza rompere il gancio",
+      "Smontaggio 12) Scollegare l'alloggiamento dei collegamenti (7 unità) e il supporto e smontare il complessivo PBA",
+      "Rimontaggio 1) Collegare l'alloggiamento dei collegamenti (7 unità) e il supporto",
+      "Rimontaggio 2) Montare il coperchio del PBA sul complessivo PBA usando i ganci",
+      "Rimontaggio 3) Avvitare le 2 viti che fissano il complessivo PBA alla parte superiore del telaio",
+      "Rimontaggio 4) Abbassare il telaio anteriore per montarlo collegandolo alla parte superiore del telaio, facendo passare il cavo del display LCD attraverso l'apertura verso l'interno",
+      "Rimontaggio 5) Collegare il tubo flessibile al coperchio della guida del filtro",
+      "Rimontaggio 6) Stringere nella posizione corretta le 2 viti di fissaggio della chiusura della porta",
+      "Rimontaggio 7) Stringere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Rimontaggio 8) Montare il diaframma metallico e il telaio anteriore (se il diaframma metallico resta allentato o non è nella posizione corretta, a ore 5 o a ore 7, possono verificarsi perdite d'acqua)",
+      "Rimontaggio 9) Inserire il diaframma nelle nervature del telaio anteriore",
+      "Rimontaggio 10) Inserire l'anello di montaggio del diaframma nella direzione a ore 10-11 della scanalatura intorno al giunto anteriore del diaframma e del telaio, verificando che la molla sia rivolta a ore 7",
+      "Rimontaggio 11) Fissato il componente a ore 7, tirare la molla dell'anello per allungarla leggermente e inserire l'anello nella giunzione tra diaframma e parte anteriore del telaio",
+      "Rimontaggio 12) Avvitare le 3 viti nella parte superiore del gruppo del pannello di controllo e le viti che fissano il cassetto e il pannello",
+      "Rimontaggio 13) Montare la guida quando si rimonta il complessivo del cassetto",
+      "Rimontaggio 14) Rimontare il coperchio superiore (inserire l'aletta di plastica nel foro sul telaio anteriore), inserirlo spingendolo davanti e stringere le 2 viti sul retro dell'unità"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione complessivo diaframma (WW10FG5U34AEET / WW90DG6U85LKU3)",
+    "descrizione": [
+      "Manuale WW10FG5U34AEET / WW90DG6U85LKU3 (stesso testo per i due modelli). Componente n. 1: complessivo diaframma (guarnizione dello sportello)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere 2 viti che fissano la parte superiore del coperchio sul retro con un cacciavite (+) e rimuovere il coperchio superiore sollevandolo dopo averlo tirato indietro di circa 15 mm",
+      "Smontaggio 2) Aprire il cassetto a mano tenendo premuta la leva di rilascio all'interno del cassetto",
+      "Smontaggio 3) Rimuovere le viti che fissano il cassetto e il pannello e le 3 viti nella parte superiore del gruppo del pannello di controllo",
+      "Smontaggio 4) Afferrare il gruppo del pannello e spingere leggermente l'alloggiamento del cassetto per rimuovere il gancio, tirare il pannello verso l'alto per smontarlo con il corpo (attenzione a non rompere il gancio)",
+      "Smontaggio 5) Tenere il complessivo pannello di controllo mentre si sbloccano i ganci e smontare il terminale premendo il gancio",
+      "Smontaggio 6) Con una pinza a becchi lunghi prendere uno degli anelli sul diaframma metallico che collega la molla e le estremità del filo, separare il diaframma metallico dalla parte anteriore del telaio e scollegare il diaframma",
+      "Smontaggio 7) Rimuovere le 2 viti che fissano la chiusura della porta",
+      "Smontaggio 8) Rimuovere le 2 viti che fissano il telaio anteriore",
+      "Smontaggio 9) Rimuovere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Smontaggio 10) Sollevare il telaio anteriore verso l'alto per smontarlo",
+      "Smontaggio 11) Rimuovere i 6 bulloni tenendo il contrappeso con una chiave a bussola da 13 mm (i contrappesi sono pesanti: attenzione a evitare lesioni)",
+      "Smontaggio 12) Rimuovere il diaframma metallico con un cacciavite (+) e poi il diaframma",
+      "Rimontaggio 1) Montare il diaframma metallico e il diaframma con un cacciavite (+), rispettando la direzione indicata dai triangoli disegnati sulla vasca e sul diaframma",
+      "Rimontaggio 2) Montare i 6 bulloni tenendo i contrappesi con chiave a bussola da 13 mm (contrappesi pesanti)",
+      "Rimontaggio 3) Abbassare il telaio anteriore per il montaggio",
+      "Rimontaggio 4) Collegare il tubo flessibile al coperchio della guida del filtro",
+      "Rimontaggio 5) Stringere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Rimontaggio 6) Stringere le 2 viti che fissano il telaio anteriore",
+      "Rimontaggio 7) Stringere nella posizione corretta le 2 viti di fissaggio della chiusura della porta",
+      "Rimontaggio 8) Montare il diaframma metallico e il telaio anteriore (se il diaframma metallico resta allentato o non è nella posizione corretta, a ore 5 o a ore 7, possono verificarsi perdite d'acqua)",
+      "Rimontaggio 9) Inserire il diaframma nelle nervature del telaio anteriore",
+      "Rimontaggio 10) Inserire l'anello di montaggio del diaframma nella direzione a ore 10-11 della scanalatura intorno al giunto anteriore del diaframma e del telaio, verificando che la molla sia rivolta a ore 7",
+      "Rimontaggio 11) Fissato il componente a ore 7, tirare la molla dell'anello per allungarla leggermente e inserire l'anello nella giunzione tra diaframma e parte anteriore del telaio",
+      "Rimontaggio 12) Montare la guida quando si rimonta il complessivo del cassetto, posizionando il cassetto nella direzione corretta",
+      "Rimontaggio 13) Inserire il coperchio superiore spingendolo davanti e stringere le 2 viti sul retro dell'unità"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione chiusura porta (WW10FG5U34AEET / WW90DG6U85LKU3)",
+    "descrizione": [
+      "Manuale WW10FG5U34AEET / WW90DG6U85LKU3 (stesso testo per i due modelli). Componente n. 2: chiusura porta"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere 2 viti che fissano la parte superiore del coperchio sul retro con un cacciavite (+) e rimuovere il coperchio superiore sollevandolo dopo averlo tirato indietro di circa 15 mm",
+      "Smontaggio 2) Aprire il cassetto a mano tenendo premuta la leva di rilascio all'interno del cassetto",
+      "Smontaggio 3) Rimuovere le viti che fissano il cassetto e il pannello e le 3 viti nella parte superiore del gruppo del pannello di controllo",
+      "Smontaggio 4) Afferrare il gruppo del pannello e spingere leggermente l'alloggiamento del cassetto per rimuovere il gancio, tirare il pannello verso l'alto per smontarlo con il corpo (attenzione a non rompere il gancio)",
+      "Smontaggio 5) Tenere il complessivo pannello di controllo mentre si sbloccano i ganci e smontare il terminale premendo il gancio",
+      "Smontaggio 6) Con una pinza a becchi lunghi prendere uno degli anelli sul diaframma metallico che collega la molla e le estremità del filo, separare il diaframma metallico dalla parte anteriore del telaio e scollegare il diaframma",
+      "Smontaggio 7) Rimuovere le 2 viti che fissano la chiusura della porta",
+      "Smontaggio 8) Rimuovere le 2 viti che fissano il telaio anteriore",
+      "Smontaggio 9) Rimuovere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Smontaggio 10) Sollevare il telaio anteriore verso l'alto per smontarlo",
+      "Smontaggio 11) Rimuovere la chiusura della porta premendo delicatamente la parte nel riquadro rosso con un cacciavite (-)",
+      "Smontaggio 12) Smontare i morsetti (2 unità)",
+      "Rimontaggio 1) Montare i terminali (2)",
+      "Rimontaggio 2) Montare la chiusura della porta premendo delicatamente con la mano la parte nel riquadro rosso",
+      "Rimontaggio 3) Abbassare il telaio anteriore per il montaggio",
+      "Rimontaggio 4) Collegare il tubo flessibile al coperchio della guida del filtro",
+      "Rimontaggio 5) Stringere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Rimontaggio 6) Stringere le 2 viti che fissano il telaio anteriore",
+      "Rimontaggio 7) Stringere nella posizione corretta le 2 viti di fissaggio della chiusura della porta",
+      "Rimontaggio 8) Montare il diaframma metallico e il telaio anteriore (se il diaframma metallico resta allentato o non è nella posizione corretta, a ore 5 o a ore 7, possono verificarsi perdite d'acqua)",
+      "Rimontaggio 9) Inserire il diaframma nelle nervature del telaio anteriore",
+      "Rimontaggio 10) Inserire l'anello di montaggio del diaframma nella direzione a ore 10-11 della scanalatura intorno al giunto anteriore del diaframma e del telaio, verificando che la molla sia rivolta a ore 7",
+      "Rimontaggio 11) Fissato il componente a ore 7, tirare la molla dell'anello per allungarla leggermente e inserire l'anello nella giunzione tra diaframma e parte anteriore del telaio",
+      "Rimontaggio 12) Montare la guida quando si rimonta il complessivo del cassetto, posizionando il cassetto nella direzione corretta",
+      "Rimontaggio 13) Inserire il coperchio superiore spingendolo davanti e stringere le 2 viti sul retro dell'unità"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione complessivo pompa di scarico (WW10FG5U34AEET / WW90DG6U85LKU3)",
+    "descrizione": [
+      "Manuale WW10FG5U34AEET / WW90DG6U85LKU3 (stesso testo per i due modelli). Componente n. 3: complessivo pompa di scarico (comprende anche il collegamento della pompa dell'aria)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere 2 viti che fissano la parte superiore del coperchio sul retro con un cacciavite (+) e rimuovere il coperchio superiore sollevandolo dopo averlo tirato indietro di circa 15 mm",
+      "Smontaggio 2) Aprire il cassetto a mano tenendo premuta la leva di rilascio all'interno del cassetto",
+      "Smontaggio 3) Rimuovere le viti che fissano il cassetto e il pannello e le 3 viti nella parte superiore del gruppo del pannello di controllo",
+      "Smontaggio 4) Afferrare il gruppo del pannello e spingere leggermente l'alloggiamento del cassetto per rimuovere il gancio, tirare il pannello verso l'alto per smontarlo con il corpo (attenzione a non rompere il gancio)",
+      "Smontaggio 5) Tenere il complessivo pannello di controllo mentre si sbloccano i ganci e smontare il terminale premendo il gancio",
+      "Smontaggio 6) Con una pinza a becchi lunghi prendere uno degli anelli sul diaframma metallico che collega la molla e le estremità del filo, separare il diaframma metallico dalla parte anteriore del telaio e scollegare il diaframma",
+      "Smontaggio 7) Rimuovere le 2 viti che fissano la chiusura della porta",
+      "Smontaggio 8) Rimuovere le 2 viti che fissano il telaio anteriore",
+      "Smontaggio 9) Rimuovere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Smontaggio 10) Sollevare il telaio anteriore verso l'alto per smontarlo",
+      "Smontaggio 11) La pompa si trova nel riquadro blu: rimuovere l'acqua residua attraverso il tubo di drenaggio, posizionando una bacinella sotto il tubo per raccogliere l'acqua",
+      "Smontaggio 12) Rimuovere le 2 viti che fissano la pompa di scarico",
+      "Smontaggio 13) Separare il tubo e il fermatubo dal complessivo della pompa di scarico",
+      "Smontaggio 14) Rimuovere le 8 viti che fissano il coperchio inferiore e la piastra del telaio inferiore",
+      "Smontaggio 15) Separare il tubo e il fermatubo dal complessivo della pompa di scarico ed estrarre leggermente la pompa dal telaio",
+      "Smontaggio 16) Separare il filo cerchiato in rosso dalla pompa dell'aria e aprire l'alloggiamento per separare i 2 fili dalla pompa dell'aria",
+      "Smontaggio 17) Separare il filo cerchiato in rosso dalla pompa di scarico e aprire l'alloggiamento per separare i 2 fili dalla pompa di scarico",
+      "Rimontaggio 1) Collegare i 2 fili alla pompa di scarico, chiudere l'alloggiamento e collegare il filo cerchiato in rosso alla pompa di scarico",
+      "Rimontaggio 2) Collegare i 2 fili della pompa dell'aria, chiudere la custodia e collegare il filo cerchiato in rosso alla pompa dell'aria",
+      "Rimontaggio 3) Collegare il tubo e il fermatubo al complessivo della pompa di scarico",
+      "Rimontaggio 4) Stringere le 8 viti che fissano il coperchio inferiore e la piastra del telaio inferiore",
+      "Rimontaggio 5) Montare la pompa nella posizione corretta tirando il tubo di scarico verso di sé e collegare il tubo e il fermatubo",
+      "Rimontaggio 6) Stringere le 2 viti che fissano la pompa di scarico e montare il tubo di scarico",
+      "Rimontaggio 7) Abbassare il telaio anteriore per il montaggio",
+      "Rimontaggio 8) Collegare il tubo flessibile al coperchio della guida del filtro",
+      "Rimontaggio 9) Stringere le 3 viti che fissano la parte inferiore del telaio anteriore",
+      "Rimontaggio 10) Stringere le 2 viti che fissano il telaio anteriore",
+      "Rimontaggio 11) Stringere nella posizione corretta le 2 viti di fissaggio della chiusura della porta",
+      "Rimontaggio 12) Montare il diaframma metallico e il telaio anteriore (se il diaframma metallico resta allentato o non è nella posizione corretta, a ore 5 o a ore 7, possono verificarsi perdite d'acqua)",
+      "Rimontaggio 13) Inserire il diaframma nelle nervature del telaio anteriore",
+      "Rimontaggio 14) Inserire l'anello di montaggio del diaframma nella direzione a ore 10-11 della scanalatura intorno al giunto anteriore del diaframma e del telaio, verificando che la molla sia rivolta a ore 7",
+      "Rimontaggio 15) Fissato il componente a ore 7, tirare la molla dell'anello per allungarla leggermente e inserire l'anello nella giunzione tra diaframma e parte anteriore del telaio",
+      "Rimontaggio 16) Montare la guida quando si rimonta il complessivo del cassetto, posizionando il cassetto nella direzione corretta",
+      "Rimontaggio 17) Inserire il coperchio superiore spingendolo davanti e stringere le 2 viti sul retro dell'unità"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione resistenza lavaggio (WW10FG5U34AEET / WW90DG6U85LKU3)",
+    "descrizione": [
+      "Manuale WW10FG5U34AEET / WW90DG6U85LKU3 (stesso testo per i due modelli). Componente n. 4: resistenza lavaggio (si trova nel riquadro blu dopo aver rimosso il coperchio posteriore)"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere le 6 viti con un cacciavite (+) e separare il coperchio posteriore",
+      "Smontaggio 2) Scollegare l'alloggiamento dei collegamenti (4 unità) e il supporto, verificando che il cablaggio non rimanga incastrato in altre parti",
+      "Smontaggio 3) Smontare la resistenza e il dado che la trattiene con una chiave a bussola da 10 mm",
+      "Rimontaggio 1) Montare la resistenza e il dado con chiave a bussola da 10 mm",
+      "Rimontaggio 2) Collegare l'alloggiamento dei collegamenti (4 unità) e il supporto, verificando che il cablaggio non rimanga incastrato",
+      "Rimontaggio 3) Inserire il coperchio posteriore e fissare le viti nei 6 punti"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  },
+  {
+    "elettrodomestico": "Lavatrice",
+    "marca": "Samsung",
+    "errore": "Sostituzione complessivo PBA e motore (WW10FG5U34AEET / WW90DG6U85LKU3)",
+    "descrizione": [
+      "Manuale WW10FG5U34AEET / WW90DG6U85LKU3 (stesso testo per i due modelli). Componente n. 5: complessivo PBA (scheda elettronica principale), con smontaggio di cinghia e motore dal retro della lavatrice"
+    ],
+    "soluzione": [
+      "Smontaggio 1) Rimuovere le 6 viti con un cacciavite (+) e separare il coperchio posteriore",
+      "Smontaggio 2) Separare la cinghia tirandola verso di sé e ruotare lentamente la puleggia",
+      "Smontaggio 3) Separare manualmente l'alloggiamento del cavo dal motore (osservare il gancio per reinstallarlo nella posizione corretta)",
+      "Smontaggio 4) Rimuovere i 2 bulloni che fissano il motore, sul retro della lavatrice, con una chiave a bussola da 10 mm e separare il motore tirandolo verso di sé",
+      "Smontaggio 5) Rimuovere il filo guida togliendo i ganci con una pinza a becchi lunghi e rimuovere le 2 viti che fissano il kit del complessivo con un cacciavite (+) sulla destra, quindi estrarlo",
+      "Smontaggio 6) Separare la scheda elettronica principale dal telaio",
+      "Rimontaggio 1) Collegare la scheda elettronica principale al telaio e stringere le 2 viti che la fissano; assemblare il kit con il cacciavite (+) sulla destra e rimuovere il filo guida togliendo i ganci con una pinza a becco lungo",
+      "Rimontaggio 2) Collegare il motore e la vasca e montare i 2 bulloni che fissano il motore, sul retro della lavatrice, con la chiave a bussola da 10 mm",
+      "Rimontaggio 3) Collegare l'alloggiamento del filo e il motore e collegare il filo del riquadro rosso al filo guida",
+      "Rimontaggio 4) Montare la cinghia tirandola verso di sé e ruotando lentamente la puleggia; sulla puleggia del motore la parte inferiore della cinghia deve trovarsi sul secondo dente",
+      "Rimontaggio 5) Serrare le 6 viti e rimontare il coperchio posteriore"
+    ],
+    "numero_assistenza": "800-SAMSUNG (800 726 7864)"
+  }
+]
